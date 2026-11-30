@@ -4,8 +4,8 @@
   {
    "source": "Marijuana Moment",
    "url": "https://www.marijuanamoment.net/feed/",
-   "status": "ok",
-   "items": 10
+   "status": "unavailable",
+   "error": "curl 28"
   },
   {
    "source": "MJBizDaily",
@@ -28,8 +28,8 @@
   {
    "source": "StratCann (Canada)",
    "url": "https://stratcann.com/feed/",
-   "status": "ok",
-   "items": 12
+   "status": "unavailable",
+   "error": "not well-formed (invalid token): line 1, column 119"
   },
   {
    "source": "Google News: intl cannabis",
@@ -38,116 +38,101 @@
    "items": 12
   }
  ],
- "total": 104,
+ "total": 82,
  "by_category": {
   "US federal": [
    {
-    "source": "Marijuana Moment",
-    "title": "Minnesota Will Allow Continued Hemp THC Product Sales Even If Federal Ban Takes Effect, Top Cannabis Official Says",
-    "link": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-    "summary": "\u201cEvery business is going to make a series of calculations about what risk they\u2019re willing to tolerate.\u201d By Matt DeLong, Minnesota Reformer With just three weeks until a strict new federal definition of hemp takes effect, business owners and consumers are scram",
-    "ts": 1795874541.0,
-    "date": "2026-11-28 09:02",
+    "source": "MJBizDaily",
+    "title": "Rescheduling\u2019s two tracks: Why state program design may decide who gets DEA registration",
+    "link": "https://mjbizdaily.com/sponsored/reschedulings-two-tracks-why-state-program-design-may-decide-who-gets-dea-registration/619268/",
+    "summary": "The Justice Department\u2019s April 23 order moved only part of the cannabis market to Schedule III: marijuana covered by a state medical marijuana license. Recent DEA actions suggest the line between the two tracks may be drawn less by the operator than by the sta",
+    "ts": 1795621735.0,
+    "date": "2026-11-25 10:48",
+    "category": "US federal",
+    "is_law": true,
+    "states": []
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "Trump administration asks Congress to save CBD, hemp THC still at risk",
+    "link": "https://mjbizdaily.com/news/trump-administration-asks-congress-to-save-cbd-hemp-thc-still-at-risk/619353/",
+    "summary": "President Donald Trump asked Congress this week to tweak an upcoming federal hemp ban to keep nontoxicating full-spectrum CBD products legal. Trump administration asks Congress to save CBD, hemp THC still at risk is a post from: MJBizDaily: Financial, Legal & ",
+    "ts": 1795561217.0,
+    "date": "2026-11-24 18:00",
+    "category": "US federal",
+    "is_law": true,
+    "states": []
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "\u2018This is prohibition\u2019: Hemp THC retailers empty shelves ahead of federal ban",
+    "link": "https://mjbizdaily.com/news/this-is-what-prohibition-looks-like-hemp-thc-retailers-empty-shelves-as-federal-ban-approaches/619320/",
+    "summary": "Effects of the looming hemp THC ban are already being felt as retailers sell through their remaining stock of products. \u2018This is prohibition\u2019: Hemp THC retailers empty shelves ahead of federal ban is a post from: MJBizDaily: Financial, Legal & Cannabusiness ne",
+    "ts": 1795474182.0,
+    "date": "2026-11-23 17:49",
+    "category": "US federal",
+    "is_law": true,
+    "states": []
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "The federal hemp ban will create a pet-safety problem \u2013 and no one is talking about it",
+    "link": "https://mjbizdaily.com/news/the-federal-hemp-ban-will-create-a-pet-safety-problem-and-no-one-is-talking-about-it/619298/",
+    "summary": "Hemp-derived CBD products for pets are popular, and are at risk of going away thanks to the federal hemp ban. The federal hemp ban will create a pet-safety problem \u2013 and no one is talking about it is a post from: MJBizDaily: Financial, Legal & Cannabusiness ne",
+    "ts": 1795204358.0,
+    "date": "2026-11-20 14:52",
+    "category": "US federal",
+    "is_law": true,
+    "states": []
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "Cannabis operators ask court to block DEA supply rules",
+    "link": "https://mjbizdaily.com/news/cannabis-operators-ask-court-to-block-dea-supply-rules/619303/",
+    "summary": "Four Pennsylvania medical cannabis companies asked the D.C. Circuit to block DEA guidance that bars growers from supplying their own stores after Nov. 29. Cannabis operators ask court to block DEA supply rules is a post from: MJBizDaily: Financial, Legal & Can",
+    "ts": 1795191154.0,
+    "date": "2026-11-20 11:12",
     "category": "US federal",
     "is_law": true,
     "states": [
-     "Minnesota"
+     "Pennsylvania"
     ]
    },
    {
-    "source": "StratCann (Canada)",
-    "title": "Toronto retailer launches federal petition to replace $1-a-gram flower excise floor with flat 10% rate",
-    "link": "https://stratcann.com/news/toronto-retailer-launches-federal-petition-to-replace-1-a-gram-flower-excise-floor-with-flat-10-rate/",
-    "summary": "A cannabis retailer in Toronto has submitted a new e-petition calling for the federal government to change cannabis excise taxes to a flat 10% rate. The post Toronto retailer launches federal petition to replace $1-a-gram flower excise floor with flat 10% rate",
-    "ts": 1795819153.0,
-    "date": "2026-11-27 17:39",
+    "source": "Business of Cannabis (intl)",
+    "title": "French Senate Demands Answers on Medical Cannabis Delays",
+    "link": "https://businessofcannabis.com/french-senate-demands-answers-on-medical-cannabis-delays/",
+    "summary": "France\u2019s government may soon be held accountable for the continuous delays to the rollout of its permanent national medical cannabis framework, as pressure builds to finalise implementation. On November 16, the Senate ordered the government to justify why the ",
+    "ts": 1795183431.0,
+    "date": "2026-11-20 09:03",
     "category": "US federal",
     "is_law": false,
     "states": []
    },
    {
-    "source": "Marijuana Moment",
-    "title": "Anti-Hemp GOP Senators Float \u2018Carveouts\u2019 For Veterans And Seniors To Keep Legal Access As Compromise To Outright Ban",
-    "link": "https://www.marijuanamoment.net/anti-hemp-gop-senators-float-carveouts-for-veterans-and-seniors-to-keep-legal-access-as-compromise-to-outright-ban/",
-    "summary": "Republican senators who have been leading a push to ban hemp THC products appear to be offering a compromise that would keep some products legal for certain populations as the White House is calling on Congress to include cannabinoid-related provisions in an e",
-    "ts": 1795789325.0,
-    "date": "2026-11-27 09:22",
+    "source": "MJBizDaily",
+    "title": "Bipartisan bill seeks to replace hemp THC ban with federal regulations",
+    "link": "https://mjbizdaily.com/news/bipartisan-bill-seeks-to-replace-hemp-thc-ban-with-federal-regulations/619241/",
+    "summary": "The Hemp Guardrails Act would ban delta-8, delta-10 and THC-O products and keep qualifying CBD products on the market. Bipartisan bill seeks to replace hemp THC ban with federal regulations is a post from: MJBizDaily: Financial, Legal & Cannabusiness news for ",
+    "ts": 1795042650.0,
+    "date": "2026-11-18 17:57",
     "category": "US federal",
     "is_law": true,
     "states": []
    },
    {
-    "source": "Marijuana Moment",
-    "title": "Court blocks DEA medical cannabis restrictions (Newsletter: November 27, 2026)",
-    "link": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/",
-    "summary": "Rescheduling opponents file brief; SC officials pledge medical marijuana response; Firefighter\u2019s medical cannabis lawsuit Subscribe to receive Marijuana Moment\u2019s newsletter in your inbox every weekday morning. It\u2019s the best way to make sure you know which cann",
-    "ts": 1795777966.0,
-    "date": "2026-11-27 06:12",
+    "source": "Business of Cannabis (intl)",
+    "title": "Cannabis News Today \u2014 Friday, 13 November 2026: Hemp Enforcement Spreads to the States as Auxly Posts Record Quarter",
+    "link": "https://businessofcannabis.com/cannabis-news-today-friday-13-november-2026-hemp-enforcement-spreads-to-the-states-as-auxly-posts-record-quarter/",
+    "summary": "This week, the first phase of the federal ban on intoxicating hemp took effect. In August, a provision titled \u2018Section 781 Extension\u2019 was passed, giving certain products a month\u2019s reprieve before being criminalised. Synthetic cannabinoids, defined in the bill ",
+    "ts": 1794583916.0,
+    "date": "2026-11-13 10:31",
     "category": "US federal",
     "is_law": true,
     "states": []
-   },
-   {
-    "source": "Marijuana Moment",
-    "title": "Federal Court Pauses DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
-    "link": "https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
-    "summary": "A federal court is blocking the Drug Enforcement Administration (DEA) from enforcing new restrictions it is seeking to place on medical marijuana companies seeking federal registration and protections under the Trump administration\u2019s cannabis rescheduling move",
-    "ts": 1795650470.0,
-    "date": "2026-11-25 18:47",
-    "category": "US federal",
-    "is_law": true,
-    "states": []
-   },
-   {
-    "source": "Marijuana Moment",
-    "title": "If DEA Wants Medical Marijuana Operators To Get Serious Under Rescheduling, It Should Go First (Op-Ed)",
-    "link": "https://www.marijuanamoment.net/if-dea-wants-medical-marijuana-operators-to-get-serious-under-rescheduling-it-should-go-first-op-ed/",
-    "summary": "\u201cAn uncertain, inconsistent, ad hoc enforcement posture isn\u2019t meaningfully better than the world operators lived in before rescheduling; it\u2019s just a different flavor of unpredictable.\u201d By Whitt Steineker, Bradley Arant Boult Cummings LLP I\u2019m old enough to reme",
-    "ts": 1795630222.0,
-    "date": "2026-11-25 13:10",
-    "category": "US federal",
-    "is_law": true,
-    "states": []
-   },
-   {
-    "source": "StratCann (Canada)",
-    "title": "BC Vape Recycling Mandate Targets Cannabis E-Waste by 2027",
-    "link": "https://stratcann.com/news/bc-vape-recycling-mandate-targets-cannabis-e-waste-by-2027/",
-    "summary": "British Columbia (BC) is expanding its electronics recycling regulations to include cannabis and nicotine vapes, creating new responsibilities for producers and a safer disposal option... The post BC Vape Recycling Mandate Targets Cannabis E-Waste by 2027 appe",
-    "ts": 1795628580.0,
-    "date": "2026-11-25 12:43",
-    "category": "US federal",
-    "is_law": true,
-    "states": []
-   },
-   {
-    "source": "Marijuana Moment",
-    "title": "Marijuana Companies File New Briefs In Challenges To DEA\u2019s Rescheduling Restrictions",
-    "link": "https://www.marijuanamoment.net/marijuana-companies-file-new-briefs-in-challenges-to-deas-rescheduling-restrictions/",
-    "summary": "Marijuana companies that are challenging restrictions the Drug Enforcement Administration (DEA) is placing on medical cannabis operators in conjunction with the Trump administration\u2019s federal rescheduling move have filed new briefs pushing back against the age",
-    "ts": 1795623276.0,
-    "date": "2026-11-25 11:14",
-    "category": "US federal",
-    "is_law": true,
-    "states": [
-     "New"
-    ]
    }
   ],
   "US states": [
-   {
-    "source": "Marijuana Moment",
-    "title": "Legalizing Marijuana In Wisconsin Is Essential\u2014But It\u2019s Far From The Only Criminal Justice Reform The State Needs (Op-Ed)",
-    "link": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
-    "summary": "\u201cTreating cannabis legalization as the primary\u2014or only\u2014priority for transforming the system would represent a profound failure of political courage.\u201d By Mark Rice, WISDOM via Wisconsin Watch For years, many politicians in Wisconsin have championed one centerpi",
-    "ts": 1795965377.0,
-    "date": "2026-11-29 10:16",
-    "category": "US states",
-    "is_law": true,
-    "states": [
-     "Wisconsin"
-    ]
-   },
    {
     "source": "Google News: intl cannabis",
     "title": "Spanish Police Find a Vast Marijuana Bunker Beneath a Backyard Playground - The New York Times",
@@ -157,46 +142,6 @@
     "date": "2026-11-27 12:41",
     "category": "US states",
     "is_law": false,
-    "states": [
-     "New"
-    ]
-   },
-   {
-    "source": "Marijuana Moment",
-    "title": "What Terps USA\u2019s Trademark Dispute With The University Of Maryland Means For Cannabis Branding (Op-Ed)",
-    "link": "https://www.marijuanamoment.net/what-terps-usas-trademark-dispute-with-the-university-of-maryland-means-for-cannabis-branding-op-ed/",
-    "summary": "\u201cThe situation provides a practical lesson for any business in the cannabis industry seeking to establish its brand identity.\u201d By Sharon Urias, Greenspoon Marder The time and effort involved in choosing a brand name should never be taken lightly, given its imp",
-    "ts": 1795792509.0,
-    "date": "2026-11-27 10:15",
-    "category": "US states",
-    "is_law": false,
-    "states": [
-     "Maryland"
-    ]
-   },
-   {
-    "source": "Marijuana Moment",
-    "title": "Bipartisan New Hampshire Lawmakers File Marijuana Legalization And Psychedelics Bill Requests For 2027",
-    "link": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/",
-    "summary": "New Hampshire lawmakers are taking steps toward legalizing recreational marijuana, expanding the state\u2019s existing medical cannabis program and enacting new psychedelics-focused reforms in the 2027 legislative session. Although prohibitionist Gov. Kelly Ayotte ",
-    "ts": 1795786551.0,
-    "date": "2026-11-27 08:35",
-    "category": "US states",
-    "is_law": true,
-    "states": [
-     "Hampshire",
-     "New"
-    ]
-   },
-   {
-    "source": "Marijuana Moment",
-    "title": "Firefighter Suing City For Medical Marijuana Rights Wins Key Court Victory (Op-Ed)",
-    "link": "https://www.marijuanamoment.net/firefighter-suing-city-for-medical-marijuana-rights-wins-key-court-victory-op-ed/",
-    "summary": "\u201cNo patient should have to choose between lawful medical treatment and the career they have spent years building.\u201d By Ryan Quinn I recently won a significant court victory against the City of Utica, New York after challenging its decision to withhold my salary",
-    "ts": 1795700167.0,
-    "date": "2026-11-26 08:36",
-    "category": "US states",
-    "is_law": true,
     "states": [
      "New"
     ]
@@ -239,6 +184,58 @@
     "states": [
      "Massachusetts"
     ]
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "California cannabis sales recovering after tax hike stumble",
+    "link": "https://mjbizdaily.com/news/california-cannabis-sales-recovering-after-tax-hike-stumble/619278/",
+    "summary": "California cannabis sales are on an upward trajectory more than a year after the repeal of a short-lived tax hike. California cannabis sales recovering after tax hike stumble is a post from: MJBizDaily: Financial, Legal & Cannabusiness news for cannabis entrep",
+    "ts": 1795130559.0,
+    "date": "2026-11-19 18:22",
+    "category": "US states",
+    "is_law": false,
+    "states": [
+     "California"
+    ]
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "Nebraska medical marijuana market launch date still unknown more than two years after legalization",
+    "link": "https://mjbizdaily.com/news/nebraska-medical-marijuana-market-launch-date-still-unknown-more-than-two-years-after-legalization/619254/",
+    "summary": "Moving the launch of Nebraska medical cannabis sales forward is now in the hands of state officials whom advocates believe want to thwart the process. Nebraska medical marijuana market launch date still unknown more than two years after legalization is a post ",
+    "ts": 1795043595.0,
+    "date": "2026-11-18 18:13",
+    "category": "US states",
+    "is_law": true,
+    "states": [
+     "Nebraska"
+    ]
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "Georgia medical cannabis shipped via US mails as market continues rapid growth",
+    "link": "https://mjbizdaily.com/news/georgia-medical-cannabis-shipped-via-us-mails-as-market-continues-rapid-growth/619224/",
+    "summary": "Medical cannabis shipments via the USPS are happening in Georgia. Georgia medical cannabis shipped via US mails as market continues rapid growth is a post from: MJBizDaily: Financial, Legal & Cannabusiness news for cannabis entrepreneurs",
+    "ts": 1794961002.0,
+    "date": "2026-11-17 19:16",
+    "category": "US states",
+    "is_law": false,
+    "states": [
+     "Georgia"
+    ]
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "The best thing to happen to New York cannabis retailers",
+    "link": "https://mjbizdaily.com/news/the-best-thing-to-happen-to-new-york-cannabis-retailers/619196/",
+    "summary": "New York's new list of cannabis defaulters is both a warning sign and a how-to guide for retailers around the country. All stores should order smaller and smarter. The best thing to happen to New York cannabis retailers is a post from: MJBizDaily: Financial, L",
+    "ts": 1794611813.0,
+    "date": "2026-11-13 18:16",
+    "category": "US states",
+    "is_law": false,
+    "states": [
+     "New"
+    ]
    }
   ],
   "International": [
@@ -254,34 +251,23 @@
     "states": []
    },
    {
-    "source": "StratCann (Canada)",
-    "title": "Week in Weed \u2013 November 28, 2026",
-    "link": "https://stratcann.com/news/week-in-weed-november-28-2026/",
-    "summary": "StratCann\u2019s weekly round-up of cannabis industry news for the week ending November 28, 2026. The post Week in Weed \u2013 November 28, 2026 appeared first on StratCann .",
-    "ts": 1795864800.0,
-    "date": "2026-11-28 06:20",
-    "category": "International",
-    "is_law": false,
-    "states": []
-   },
-   {
-    "source": "StratCann (Canada)",
-    "title": "OPP Dismantle Illegal Cannabis Production Site in Leeds County",
-    "link": "https://stratcann.com/enforcement/opp-dismantle-illegal-cannabis-production-site-leeds-county/",
-    "summary": "Two individuals have been charged following the seizure of hundreds of cannabis plants and hundreds of kilograms of processed flower and the dismantling of a... The post OPP Dismantle Illegal Cannabis Production Site in Leeds County appeared first on StratCann",
-    "ts": 1795811799.0,
-    "date": "2026-11-27 15:36",
+    "source": "Google News: intl cannabis",
+    "title": "Aurora Cannabis Inc. (ACB.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SVWFjUE1hT2xZV0N3ZVI3b24zQ3JpTE1GWlJPRFFpU1JhTmY1b08wdXpSU3liUkR4RE1uWWRueTVoTmlVdWdieUZDdDU1UEdBZ2hxSg?oc=5",
+    "summary": "",
+    "ts": 1795910975.0,
+    "date": "2026-11-28 19:09",
     "category": "International",
     "is_law": false,
     "states": []
    },
    {
     "source": "Google News: intl cannabis",
-    "title": "Organigram, Aurora File Joint Management Information Circular in Support of Arrangement Agreement to Establish a Global Cannabis Leader - Cannabis Business Times",
-    "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNcThYRkZlV3NnelFTMkNLdFAtWDBjQVlZanpLT1hYRHpaM3BwUTg3OTEtdGV2M0plV09FdXlIdXlhYURpcFBzNi14aXBQcW41Y0FzY2ZfYnhCd1RXcXFiR2VtUTE1Ulc4YTc2WUw0dHBSeG9Sd0RDNXFzbW51ek1ibkFKcGxhUkJVZWxGeURCR2hkVVJpUzVfd0w0dy0td3J5M1R0QmtRWmpqNFpzdjJvajNOU1NTTDdZV2xpVHUwZklmaUtTbFp3QWxxeUlkakRCNzhOZVNKOHY5NHN6TUR3bmd5RmZLQV9Kd21oRVN5ekZHUkRVcVk1d0g0bmM4SC1XbHUtNjNGLUJERVhqSmpaWENDd2pramxwcW5TNTdvMjY1RUhRUXFHR1JJRFl6RkxiZThmYTNrcUZleno3Tk50QWVUTDhMazhEUEZEQjdaY19vcDNQbGN6UUJR?oc=5",
+    "title": "Two charged after $1 million cannabis bust across border in Canada - nny360.com",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeDd4bDk3SWxqQkxGYmV4M21jbjRqUDBFbWRxU3NWUGhxS1BaZmhPdmNjWk9EODFwbjRSNWNxYW1UbnBQUkVTRW04clVXS2wzWnlwaTh2eUZRRVY2SW8yblk2eDlkZDhoUV9GemRoWUJlVkgxOVNNU2F5cmh6MnBISkYxbkxmWGtldWN1bl9lcTFWSzU2bXJFV3h6NXkybVJZMzhzVFk0YW4wV3NpNjM5ekJNTjBvTldNOWkzT2x4U1BKRkRXelMxVjFnQjU5T3RpRGRXanU2RndOVGYyZjktTThlQQ?oc=5",
     "summary": "",
-    "ts": 1795804564.0,
-    "date": "2026-11-27 13:36",
+    "ts": 1795810455.0,
+    "date": "2026-11-27 15:14",
     "category": "International",
     "is_law": false,
     "states": []
@@ -309,29 +295,51 @@
     "states": []
    },
    {
-    "source": "StratCann (Canada)",
-    "title": "Australia\u2019s Cannatrek Group Agrees to Multi-Million Penalty for Unlawful Medical Cannabis Advertising",
-    "link": "https://stratcann.com/news/australias-cannatrek-group-agrees-to-multi-million-penalty-for-unlawful-medical-cannabis-advertising/",
-    "summary": "An Australian medicinal cannabis corporate group and its former CEO have agreed to a nearly A$8 million fine for unlawful advertising. The post Australia\u2019s Cannatrek Group Agrees to Multi-Million Penalty for Unlawful Medical Cannabis Advertising appeared first",
-    "ts": 1795795075.0,
-    "date": "2026-11-27 10:57",
+    "source": "Business of Cannabis (intl)",
+    "title": "Cannabis Health Symposium: London 2026 \u2013 Key Takeaways Part 1",
+    "link": "https://businessofcannabis.com/cannabis-health-symposium-london-2026-key-takeaways-part-1/",
+    "summary": "Almost a year to the day after the launch of the Cannabis Health Symposium, the event returned to London\u2019s Conway Hall on Thursday (November 26, 2026) for a sold-out congregation of the UK\u2019s leading cannabis scientists, prescribers and patient advocates, and m",
+    "ts": 1795705910.0,
+    "date": "2026-11-26 10:11",
     "category": "International",
     "is_law": false,
     "states": []
    },
    {
-    "source": "StratCann (Canada)",
-    "title": "How \u201cData Deals\u201d Limit What Cannabis You Can Buy",
-    "link": "https://stratcann.com/news/are-data-deals-narrowing-what-cannabis-shoppers-can-buy/",
-    "summary": "The stakes change when buying the data becomes a condition of getting shelf space. A producer that declines the deal may lose a place to... The post How \u201cData Deals\u201d Limit What Cannabis You Can Buy appeared first on StratCann .",
-    "ts": 1795787940.0,
-    "date": "2026-11-27 08:59",
+    "source": "Google News: intl cannabis",
+    "title": "CTA warns THCA controls could hit UK hemp ingredient suppliers - Nutraceutical Business Review",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONDB4OVB4bTNoMVBVU3J2OTI2cVBqcGwxWHozdzhfUFdWZW8yS0JYLUhudndyaXpQeVctU1hlaFhQaF9fX1JDNXFkWENZcUxpcjZFeVBnenk4Zk5rRllBQzFEMDRQXzB1cFlaVDg0WEM2Z0dyTWhXVE1qR3poa3dhSnA0M3htLThlbGducnNNaw?oc=5",
+    "summary": "",
+    "ts": 1795705152.0,
+    "date": "2026-11-26 09:59",
     "category": "International",
     "is_law": false,
+    "states": []
+   },
+   {
+    "source": "Google News: intl cannabis",
+    "title": "Germany's Cannabis Legalization Not Linked To Higher Use, Study Finds - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXdwMTdKN1FZR2JBZkdmWnhxaWhtQll5N2tXaUIxVDdlellNYzkzUmFSMnFUeUR5aEFJRjlzT2Fnb2I1VVBXX3ZwYWZCYWNRRVo1Nnk3VkJ6ajRyRHJzdUQwb1VTNU5lM0tUWUswMkk2ZGNmRGJ6Q1QyNV83RS1BaWNLT0x4NzcxOHV0Wnl5VXdoQ1llTFNscFJiSWtDZkxSTnRkU3ZpX1RBbkVEc3VGS1ZXdXgzaEktVzhuQ3l3?oc=5",
+    "summary": "",
+    "ts": 1795690838.0,
+    "date": "2026-11-26 06:00",
+    "category": "International",
+    "is_law": true,
     "states": []
    }
   ],
   "Industry": [
+   {
+    "source": "MJBizDaily",
+    "title": "How to make the most of MJBizCon 2026: The best events and afterparties",
+    "link": "https://mjbizdaily.com/news/how-to-make-the-most-of-mjbizcon-2026-the-best-events-and-afterparties/619372/",
+    "summary": "Newly arrived at MJBizCon 2026 and unsure how to maximize your time in Las Vegas? Last-minute cancellation free up your schedule? No matter who you are and what you need, here's how to get the most out of MJBizCon. How to make the most of MJBizCon 2026: The be",
+    "ts": 1796038237.0,
+    "date": "2026-11-30 06:30",
+    "category": "Industry",
+    "is_law": false,
+    "states": []
+   },
    {
     "source": "MJBizDaily",
     "title": "Is cannabis inflation-proof? Why retailers continue to sell cheap weed as all other costs increase.",
@@ -408,33 +416,20 @@
     "category": "Industry",
     "is_law": false,
     "states": []
-   },
-   {
-    "source": "New Cannabis Ventures",
-    "title": "Financial Advisors Should Get to Know Hazel",
-    "link": "https://www.newcannabisventures.com/financial-advisors-should-get-to-know-hazel/",
-    "summary": "Investing can be helped by artificial intelligence in many ways, and this can be good for investors. It can also good for the investment profession. A company that we have featured here before, Altruist, which was acquired by Vanguard in August, has been invol",
-    "ts": 1791642915.0,
-    "date": "2026-10-10 10:35",
-    "category": "Industry",
-    "is_law": false,
-    "states": []
    }
   ]
  },
  "latest": [
   {
-   "source": "Marijuana Moment",
-   "title": "Legalizing Marijuana In Wisconsin Is Essential\u2014But It\u2019s Far From The Only Criminal Justice Reform The State Needs (Op-Ed)",
-   "link": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
-   "summary": "\u201cTreating cannabis legalization as the primary\u2014or only\u2014priority for transforming the system would represent a profound failure of political courage.\u201d By Mark Rice, WISDOM via Wisconsin Watch For years, many politicians in Wisconsin have championed one centerpi",
-   "ts": 1795965377.0,
-   "date": "2026-11-29 10:16",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "Wisconsin"
-   ]
+   "source": "MJBizDaily",
+   "title": "How to make the most of MJBizCon 2026: The best events and afterparties",
+   "link": "https://mjbizdaily.com/news/how-to-make-the-most-of-mjbizcon-2026-the-best-events-and-afterparties/619372/",
+   "summary": "Newly arrived at MJBizCon 2026 and unsure how to maximize your time in Las Vegas? Last-minute cancellation free up your schedule? No matter who you are and what you need, here's how to get the most out of MJBizCon. How to make the most of MJBizCon 2026: The be",
+   "ts": 1796038237.0,
+   "date": "2026-11-30 06:30",
+   "category": "Industry",
+   "is_law": false,
+   "states": []
   },
   {
    "source": "Google News: intl cannabis",
@@ -448,58 +443,23 @@
    "states": []
   },
   {
-   "source": "Marijuana Moment",
-   "title": "Minnesota Will Allow Continued Hemp THC Product Sales Even If Federal Ban Takes Effect, Top Cannabis Official Says",
-   "link": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "summary": "\u201cEvery business is going to make a series of calculations about what risk they\u2019re willing to tolerate.\u201d By Matt DeLong, Minnesota Reformer With just three weeks until a strict new federal definition of hemp takes effect, business owners and consumers are scram",
-   "ts": 1795874541.0,
-   "date": "2026-11-28 09:02",
-   "category": "US federal",
-   "is_law": true,
-   "states": [
-    "Minnesota"
-   ]
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Week in Weed \u2013 November 28, 2026",
-   "link": "https://stratcann.com/news/week-in-weed-november-28-2026/",
-   "summary": "StratCann\u2019s weekly round-up of cannabis industry news for the week ending November 28, 2026. The post Week in Weed \u2013 November 28, 2026 appeared first on StratCann .",
-   "ts": 1795864800.0,
-   "date": "2026-11-28 06:20",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Toronto retailer launches federal petition to replace $1-a-gram flower excise floor with flat 10% rate",
-   "link": "https://stratcann.com/news/toronto-retailer-launches-federal-petition-to-replace-1-a-gram-flower-excise-floor-with-flat-10-rate/",
-   "summary": "A cannabis retailer in Toronto has submitted a new e-petition calling for the federal government to change cannabis excise taxes to a flat 10% rate. The post Toronto retailer launches federal petition to replace $1-a-gram flower excise floor with flat 10% rate",
-   "ts": 1795819153.0,
-   "date": "2026-11-27 17:39",
-   "category": "US federal",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "OPP Dismantle Illegal Cannabis Production Site in Leeds County",
-   "link": "https://stratcann.com/enforcement/opp-dismantle-illegal-cannabis-production-site-leeds-county/",
-   "summary": "Two individuals have been charged following the seizure of hundreds of cannabis plants and hundreds of kilograms of processed flower and the dismantling of a... The post OPP Dismantle Illegal Cannabis Production Site in Leeds County appeared first on StratCann",
-   "ts": 1795811799.0,
-   "date": "2026-11-27 15:36",
+   "source": "Google News: intl cannabis",
+   "title": "Aurora Cannabis Inc. (ACB.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SVWFjUE1hT2xZV0N3ZVI3b24zQ3JpTE1GWlJPRFFpU1JhTmY1b08wdXpSU3liUkR4RE1uWWRueTVoTmlVdWdieUZDdDU1UEdBZ2hxSg?oc=5",
+   "summary": "",
+   "ts": 1795910975.0,
+   "date": "2026-11-28 19:09",
    "category": "International",
    "is_law": false,
    "states": []
   },
   {
    "source": "Google News: intl cannabis",
-   "title": "Organigram, Aurora File Joint Management Information Circular in Support of Arrangement Agreement to Establish a Global Cannabis Leader - Cannabis Business Times",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNcThYRkZlV3NnelFTMkNLdFAtWDBjQVlZanpLT1hYRHpaM3BwUTg3OTEtdGV2M0plV09FdXlIdXlhYURpcFBzNi14aXBQcW41Y0FzY2ZfYnhCd1RXcXFiR2VtUTE1Ulc4YTc2WUw0dHBSeG9Sd0RDNXFzbW51ek1ibkFKcGxhUkJVZWxGeURCR2hkVVJpUzVfd0w0dy0td3J5M1R0QmtRWmpqNFpzdjJvajNOU1NTTDdZV2xpVHUwZklmaUtTbFp3QWxxeUlkakRCNzhOZVNKOHY5NHN6TUR3bmd5RmZLQV9Kd21oRVN5ekZHUkRVcVk1d0g0bmM4SC1XbHUtNjNGLUJERVhqSmpaWENDd2pramxwcW5TNTdvMjY1RUhRUXFHR1JJRFl6RkxiZThmYTNrcUZleno3Tk50QWVUTDhMazhEUEZEQjdaY19vcDNQbGN6UUJR?oc=5",
+   "title": "Two charged after $1 million cannabis bust across border in Canada - nny360.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeDd4bDk3SWxqQkxGYmV4M21jbjRqUDBFbWRxU3NWUGhxS1BaZmhPdmNjWk9EODFwbjRSNWNxYW1UbnBQUkVTRW04clVXS2wzWnlwaTh2eUZRRVY2SW8yblk2eDlkZDhoUV9GemRoWUJlVkgxOVNNU2F5cmh6MnBISkYxbkxmWGtldWN1bl9lcTFWSzU2bXJFV3h6NXkybVJZMzhzVFk0YW4wV3NpNjM5ekJNTjBvTldNOWkzT2x4U1BKRkRXelMxVjFnQjU5T3RpRGRXanU2RndOVGYyZjktTThlQQ?oc=5",
    "summary": "",
-   "ts": 1795804564.0,
-   "date": "2026-11-27 13:36",
+   "ts": 1795810455.0,
+   "date": "2026-11-27 15:14",
    "category": "International",
    "is_law": false,
    "states": []
@@ -540,110 +500,6 @@
    "states": []
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "Australia\u2019s Cannatrek Group Agrees to Multi-Million Penalty for Unlawful Medical Cannabis Advertising",
-   "link": "https://stratcann.com/news/australias-cannatrek-group-agrees-to-multi-million-penalty-for-unlawful-medical-cannabis-advertising/",
-   "summary": "An Australian medicinal cannabis corporate group and its former CEO have agreed to a nearly A$8 million fine for unlawful advertising. The post Australia\u2019s Cannatrek Group Agrees to Multi-Million Penalty for Unlawful Medical Cannabis Advertising appeared first",
-   "ts": 1795795075.0,
-   "date": "2026-11-27 10:57",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "What Terps USA\u2019s Trademark Dispute With The University Of Maryland Means For Cannabis Branding (Op-Ed)",
-   "link": "https://www.marijuanamoment.net/what-terps-usas-trademark-dispute-with-the-university-of-maryland-means-for-cannabis-branding-op-ed/",
-   "summary": "\u201cThe situation provides a practical lesson for any business in the cannabis industry seeking to establish its brand identity.\u201d By Sharon Urias, Greenspoon Marder The time and effort involved in choosing a brand name should never be taken lightly, given its imp",
-   "ts": 1795792509.0,
-   "date": "2026-11-27 10:15",
-   "category": "US states",
-   "is_law": false,
-   "states": [
-    "Maryland"
-   ]
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Anti-Hemp GOP Senators Float \u2018Carveouts\u2019 For Veterans And Seniors To Keep Legal Access As Compromise To Outright Ban",
-   "link": "https://www.marijuanamoment.net/anti-hemp-gop-senators-float-carveouts-for-veterans-and-seniors-to-keep-legal-access-as-compromise-to-outright-ban/",
-   "summary": "Republican senators who have been leading a push to ban hemp THC products appear to be offering a compromise that would keep some products legal for certain populations as the White House is calling on Congress to include cannabinoid-related provisions in an e",
-   "ts": 1795789325.0,
-   "date": "2026-11-27 09:22",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "How \u201cData Deals\u201d Limit What Cannabis You Can Buy",
-   "link": "https://stratcann.com/news/are-data-deals-narrowing-what-cannabis-shoppers-can-buy/",
-   "summary": "The stakes change when buying the data becomes a condition of getting shelf space. A producer that declines the deal may lose a place to... The post How \u201cData Deals\u201d Limit What Cannabis You Can Buy appeared first on StratCann .",
-   "ts": 1795787940.0,
-   "date": "2026-11-27 08:59",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Bipartisan New Hampshire Lawmakers File Marijuana Legalization And Psychedelics Bill Requests For 2027",
-   "link": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/",
-   "summary": "New Hampshire lawmakers are taking steps toward legalizing recreational marijuana, expanding the state\u2019s existing medical cannabis program and enacting new psychedelics-focused reforms in the 2027 legislative session. Although prohibitionist Gov. Kelly Ayotte ",
-   "ts": 1795786551.0,
-   "date": "2026-11-27 08:35",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "Hampshire",
-    "New"
-   ]
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Court blocks DEA medical cannabis restrictions (Newsletter: November 27, 2026)",
-   "link": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/",
-   "summary": "Rescheduling opponents file brief; SC officials pledge medical marijuana response; Firefighter\u2019s medical cannabis lawsuit Subscribe to receive Marijuana Moment\u2019s newsletter in your inbox every weekday morning. It\u2019s the best way to make sure you know which cann",
-   "ts": 1795777966.0,
-   "date": "2026-11-27 06:12",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Canadian Authorities Seize Nearly 600 kg of Cannabis Destined for UK, Replace with Synthetic Substitute",
-   "link": "https://stratcann.com/enforcement/canadian-authorities-seize-nearly-600-kg-of-cannabis-destined-for-uk-replace-with-synthetic-substitute/",
-   "summary": "Law enforcement in the UK say they, with help from Canadian authorities, have disrupted an organized crime gang from attempting to import cannabis into the... The post Canadian Authorities Seize Nearly 600 kg of Cannabis Destined for UK, Replace with Synthetic",
-   "ts": 1795731751.0,
-   "date": "2026-11-26 17:22",
-   "category": "International",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Shatter Recalled Due to Labelling Issue Related to Botanical Terps",
-   "link": "https://stratcann.com/recall/shatter-recalled-due-to-labelling-issue-related-to-botanical-terps/",
-   "summary": "While the printed label listed the ingredients in the product as cannabis extract, the actual content should have also included botanical terpenes. The label also... The post Shatter Recalled Due to Labelling Issue Related to Botanical Terps appeared first on ",
-   "ts": 1795726372.0,
-   "date": "2026-11-26 15:52",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Border Officers and RCMP Intercept Illegal Cannabis in Ontario",
-   "link": "https://stratcann.com/enforcement/border-officers-and-rcmp-intercept-illegal-cannabis-ontario/",
-   "summary": "The RCMP alleges that several individuals attempted to smuggle unstamped cigarettes, nicotine pouches, dried cannabis, cannabis edibles, cannabis plants, and THC vape products. The post Border Officers and RCMP Intercept Illegal Cannabis in Ontario appeared fi",
-   "ts": 1795713771.0,
-   "date": "2026-11-26 12:22",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
    "source": "Business of Cannabis (intl)",
    "title": "Cannabis Health Symposium: London 2026 \u2013 Key Takeaways Part 1",
    "link": "https://businessofcannabis.com/cannabis-health-symposium-london-2026-key-takeaways-part-1/",
@@ -664,19 +520,6 @@
    "category": "International",
    "is_law": false,
    "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Firefighter Suing City For Medical Marijuana Rights Wins Key Court Victory (Op-Ed)",
-   "link": "https://www.marijuanamoment.net/firefighter-suing-city-for-medical-marijuana-rights-wins-key-court-victory-op-ed/",
-   "summary": "\u201cNo patient should have to choose between lawful medical treatment and the career they have spent years building.\u201d By Ryan Quinn I recently won a significant court victory against the City of Utica, New York after challenging its decision to withhold my salary",
-   "ts": 1795700167.0,
-   "date": "2026-11-26 08:36",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "New"
-   ]
   },
   {
    "source": "Google News: intl cannabis",
@@ -703,84 +546,233 @@
    ]
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "BC Gang Unit Seizes Cannabis in Abbotsford",
-   "link": "https://stratcann.com/enforcement/bc-gang-unit-seizes-cannabis-in-abbotsford/",
-   "summary": "Police in British Columbia have seized several kilograms of cannabis after observing two vehicles deemed suspicious along isolated railway tracks in Abbotsford. The post BC Gang Unit Seizes Cannabis in Abbotsford appeared first on StratCann .",
-   "ts": 1795654542.0,
-   "date": "2026-11-25 19:55",
+   "source": "MJBizDaily",
+   "title": "Is cannabis inflation-proof? Why retailers continue to sell cheap weed as all other costs increase.",
+   "link": "https://mjbizdaily.com/news/is-cannabis-inflation-proof-why-retailers-continue-to-sell-cheap-weed-as-all-other-costs-increase/619366/",
+   "summary": "Cannabis shoppers on Green Wednesday are scooping up more cannabis for less money even as the cost of everything else increases. Here's why - and here's what might make cannabis less immune to inflation. Is cannabis inflation-proof? Why retailers continue to s",
+   "ts": 1795627989.0,
+   "date": "2026-11-25 12:33",
+   "category": "Industry",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "MJBizDaily",
+   "title": "Rescheduling\u2019s two tracks: Why state program design may decide who gets DEA registration",
+   "link": "https://mjbizdaily.com/sponsored/reschedulings-two-tracks-why-state-program-design-may-decide-who-gets-dea-registration/619268/",
+   "summary": "The Justice Department\u2019s April 23 order moved only part of the cannabis market to Schedule III: marijuana covered by a state medical marijuana license. Recent DEA actions suggest the line between the two tracks may be drawn less by the operator than by the sta",
+   "ts": 1795621735.0,
+   "date": "2026-11-25 10:48",
+   "category": "US federal",
+   "is_law": true,
+   "states": []
+  },
+  {
+   "source": "Business of Cannabis (intl)",
+   "title": "CIC Calls for Expanded Nursing Roles in UK Medical Cannabis Ahead of London Symposium",
+   "link": "https://businessofcannabis.com/cic-calls-for-expanded-nursing-roles-in-uk-medical-cannabis-ahead-of-london-symposium/",
+   "summary": "Ahead of the Cannabis Health Symposium: London conference tomorrow, the UK Cannabis Industry Council (CIC) has published a policy paper arguing that trained nurses are the UK medical cannabis sector\u2019s most underused clinical resource. The paper, Nurses in Cann",
+   "ts": 1795607164.0,
+   "date": "2026-11-25 06:46",
+   "category": "International",
+   "is_law": true,
+   "states": []
+  },
+  {
+   "source": "Business of Cannabis (intl)",
+   "title": "Where Does the UK Medical Cannabis Journey Actually Break Down?",
+   "link": "https://businessofcannabis.com/where-does-the-uk-medical-cannabis-journey-actually-break-down/",
+   "summary": "\u201cPatients rarely stop because of the medicine. They stop because of the experience,\u201d Cyrus Sadaghiani, Chief Revenue Officer of Retail North, told Business of Cannabis. A poor patient experience, he argues, is the key reason why too many UK patients quietly en",
+   "ts": 1795602927.0,
+   "date": "2026-11-25 05:35",
+   "category": "International",
+   "is_law": false,
+   "states": [
+    "North"
+   ]
+  },
+  {
+   "source": "Google News: intl cannabis",
+   "title": "Where Does the UK Medical Cannabis Journey Actually Break Down? - Business of Cannabis",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFlNZDVwZ3RZczZUM01ialRZZU1vV180eUR5MTItcC10Q2djcjNta2lab09ZSTZkTklmRGFtdzFkb3ROeXVFQ01QZ1hiZjFKdHdZU3djWFJ2OUNFOVhqOXZtYi1nM0NaaTdxaThqdnVoenltbnRVbjJ3STctVUxIVnppUGFCckRUZnpFczlVTmdGSzBYell2dUhR?oc=5",
+   "summary": "",
+   "ts": 1795602927.0,
+   "date": "2026-11-25 05:35",
    "category": "International",
    "is_law": false,
    "states": []
   },
   {
-   "source": "Marijuana Moment",
-   "title": "Federal Court Pauses DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
-   "link": "https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
-   "summary": "A federal court is blocking the Drug Enforcement Administration (DEA) from enforcing new restrictions it is seeking to place on medical marijuana companies seeking federal registration and protections under the Trump administration\u2019s cannabis rescheduling move",
-   "ts": 1795650470.0,
-   "date": "2026-11-25 18:47",
+   "source": "MJBizDaily",
+   "title": "US cannabis retail licenses post largest quarterly gain in two years",
+   "link": "https://mjbizdaily.com/news/us-cannabis-retail-licenses-post-largest-quarterly-gain-in-two-years/619343/",
+   "summary": "Retail added 205 active cannabis licenses in Q3 as cultivation shed 322. Active licenses fell just 0.4%, the smallest drop in eight quarters. US cannabis retail licenses post largest quarterly gain in two years is a post from: MJBizDaily: Financial, Legal & Ca",
+   "ts": 1795569005.0,
+   "date": "2026-11-24 20:10",
+   "category": "Industry",
+   "is_law": true,
+   "states": []
+  },
+  {
+   "source": "MJBizDaily",
+   "title": "Trump administration asks Congress to save CBD, hemp THC still at risk",
+   "link": "https://mjbizdaily.com/news/trump-administration-asks-congress-to-save-cbd-hemp-thc-still-at-risk/619353/",
+   "summary": "President Donald Trump asked Congress this week to tweak an upcoming federal hemp ban to keep nontoxicating full-spectrum CBD products legal. Trump administration asks Congress to save CBD, hemp THC still at risk is a post from: MJBizDaily: Financial, Legal & ",
+   "ts": 1795561217.0,
+   "date": "2026-11-24 18:00",
    "category": "US federal",
    "is_law": true,
    "states": []
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "Aurora and Organigram Schedule December Vote on Acquisition",
-   "link": "https://stratcann.com/financials/aurora-and-organigram-schedule-december-vote-on-acquisition/",
-   "summary": "Organigram Global Inc. and Aurora Cannabis Inc. have filed a Joint Management Information Circular for upcoming special shareholder meetings scheduled for December 23, 2026. The post Aurora and Organigram Schedule December Vote on Acquisition appeared first on",
-   "ts": 1795649083.0,
-   "date": "2026-11-25 18:24",
+   "source": "Google News: intl cannabis",
+   "title": "Flying for the holidays in WA? See guidelines for traveling with cannabis - Bellingham Herald",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEtWa0xfUXRMaDdnZTR2bWVzNElIZHFJUWNZYi1sUzlYR2dwYTd3OHUyWmRMMnNkcFpET1lTMTdQcjZxemxCOE94ZkRPQ2R4SkNwWE50ZW5Rb2lCZzZsM0U5eGF4Uks4NnpLUFNrZkZxX2hTQXpUaHh5RjRLTGR4YzZR0gGCAUFVX3lxTE9ZcDNMT2NUc3JHYko4X0d0UVlIUkxBd2x5dnN5elN3dnNnekwwSGcyTlVKTDV0bTRiUVNqVmpoaUQzOExlNWVpSjVibHh1dlB1OERqYnNxZDlpZlM1QXgtZURTOWRGWWVGMmY1ckpsSExfVUR6Rng3Z1I2SWxSeTVwdHc?oc=5",
+   "summary": "",
+   "ts": 1795554564.0,
+   "date": "2026-11-24 16:09",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "MJBizDaily",
+   "title": "Voice of the Plant: The New York cannabis nursery controversy \u2013 and an opportunity to become the genetics capital of the world",
+   "link": "https://mjbizdaily.com/news/voice-of-the-plant-the-new-york-cannabis-nursery-controversy-and-an-opportunity-to-become-the-genetics-capital-of-the-world/619346/",
+   "summary": "New York has an opportunity to become a global leader in cannabis genetics. The foundation of that future deserves more than eight minutes. Voice of the Plant: The New York cannabis nursery controversy \u2013 and an opportunity to become the genetics capital of the",
+   "ts": 1795553085.0,
+   "date": "2026-11-24 15:44",
+   "category": "International",
+   "is_law": false,
+   "states": [
+    "New"
+   ]
+  },
+  {
+   "source": "Business of Cannabis (intl)",
+   "title": "Is Cannabis Legal in Thailand? Boom, Backlash and the Medical-Only Bill",
+   "link": "https://businessofcannabis.com/is-cannabis-legal-in-thailand-boom-backlash-and-the-medical-only-bill/",
+   "summary": "Is cannabis legal in Thailand in 2026? Cannabis is decriminalised in Thailand but no longer freely sold. On June 26, 2025, a ministerial notification significantly restricted access to cannabis flower, in theory requiring a prescription to obtain it. In practi",
+   "ts": 1795519519.0,
+   "date": "2026-11-24 06:25",
    "category": "International",
    "is_law": true,
    "states": []
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "Simply Solventless Secures CCAA Extension to February",
-   "link": "https://stratcann.com/financials/simply-solventless-secures-ccaa-extension-to-february/",
-   "summary": "The Court of King's Bench of Alberta has extended the stay of proceedings under the Companies' Creditors Arrangement Act (CCAA) for Simply Solventless Concentrates Ltd.... The post Simply Solventless Secures CCAA Extension to February appeared first on StratCa",
-   "ts": 1795643288.0,
-   "date": "2026-11-25 16:48",
+   "source": "Google News: intl cannabis",
+   "title": "Cannabis use a \u2018pressing public health issue\u2019 in Canada - HealthExec",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb3VHblhIcEpWVmJFSk9nd0VydHRpRGRRSS1QTzBwV2FzS0JNRWxvbVVIS0Q0UzJOVjhocDYtM3dSZF9ncmpaV3ZXNFBHaXB3b1U2MXJVcXRjWXdXWG5ZNTlMaUJ0ci1MZkFBZ2Fza3dGMHhrajZWQmJ6OG5jckxCbGRpdnZWSkN0Rk1MeUV2QV9qMFNRN0ZZaDc5TDhKd243aGQyV1U5WTgzZVNtaTdOYVp3YmdxSkpjN1E?oc=5",
+   "summary": "",
+   "ts": 1795485040.0,
+   "date": "2026-11-23 20:50",
    "category": "International",
-   "is_law": true,
+   "is_law": false,
    "states": []
   },
   {
-   "source": "Marijuana Moment",
-   "title": "If DEA Wants Medical Marijuana Operators To Get Serious Under Rescheduling, It Should Go First (Op-Ed)",
-   "link": "https://www.marijuanamoment.net/if-dea-wants-medical-marijuana-operators-to-get-serious-under-rescheduling-it-should-go-first-op-ed/",
-   "summary": "\u201cAn uncertain, inconsistent, ad hoc enforcement posture isn\u2019t meaningfully better than the world operators lived in before rescheduling; it\u2019s just a different flavor of unpredictable.\u201d By Whitt Steineker, Bradley Arant Boult Cummings LLP I\u2019m old enough to reme",
-   "ts": 1795630222.0,
-   "date": "2026-11-25 13:10",
+   "source": "MJBizDaily",
+   "title": "Daily cannabis use exceeds alcohol consumption in Canada, study finds",
+   "link": "https://mjbizdaily.com/news/daily-cannabis-use-exceeds-alcohol-consumption-in-canada-study-finds/619327/",
+   "summary": "New CMAJ research finds 5.7% of Canadians, about 1.8 million people, use cannabis daily, compared with 5.2% who drink alcohol daily. Daily cannabis use exceeds alcohol consumption in Canada, study finds is a post from: MJBizDaily: Financial, Legal & Cannabusin",
+   "ts": 1795477642.0,
+   "date": "2026-11-23 18:47",
+   "category": "International",
+   "is_law": false,
+   "states": [
+    "New"
+   ]
+  },
+  {
+   "source": "MJBizDaily",
+   "title": "\u2018This is prohibition\u2019: Hemp THC retailers empty shelves ahead of federal ban",
+   "link": "https://mjbizdaily.com/news/this-is-what-prohibition-looks-like-hemp-thc-retailers-empty-shelves-as-federal-ban-approaches/619320/",
+   "summary": "Effects of the looming hemp THC ban are already being felt as retailers sell through their remaining stock of products. \u2018This is prohibition\u2019: Hemp THC retailers empty shelves ahead of federal ban is a post from: MJBizDaily: Financial, Legal & Cannabusiness ne",
+   "ts": 1795474182.0,
+   "date": "2026-11-23 17:49",
    "category": "US federal",
    "is_law": true,
    "states": []
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "BC Vape Recycling Mandate Targets Cannabis E-Waste by 2027",
-   "link": "https://stratcann.com/news/bc-vape-recycling-mandate-targets-cannabis-e-waste-by-2027/",
-   "summary": "British Columbia (BC) is expanding its electronics recycling regulations to include cannabis and nicotine vapes, creating new responsibilities for producers and a safer disposal option... The post BC Vape Recycling Mandate Targets Cannabis E-Waste by 2027 appe",
-   "ts": 1795628580.0,
-   "date": "2026-11-25 12:43",
-   "category": "US federal",
-   "is_law": true,
+   "source": "Business of Cannabis (intl)",
+   "title": "Cannabis Has an Innovation Problem, and Consumers Deserve Better",
+   "link": "https://businessofcannabis.com/cannabis-has-an-innovation-problem-and-consumers-deserve-better/",
+   "summary": "Written by Sean McLean, CEO and Co-Founder, Peregrine Precision Systems. Seven years after the cannabis market bubble burst, the industry remains heavily dependent on the same products, the same consumers, and the same growth strategies. Its next chapter will ",
+   "ts": 1795450298.0,
+   "date": "2026-11-23 11:11",
+   "category": "International",
+   "is_law": false,
    "states": []
+  },
+  {
+   "source": "Business of Cannabis (intl)",
+   "title": "Notes from a Scaling Healthcare Business: Clinical Responsibility",
+   "link": "https://businessofcannabis.com/notes-from-a-scaling-healthcare-business-clinical-responsibility/",
+   "summary": "In the second of our three-part \u2018Notes from a Scaling Health Care Business\u2019 series, Graham Woodward, Chief Medical Officer at Releaf, takes Business of Cannabis inside what scaling a UK medical cannabis clinic from three patients to tens of thousands has requi",
+   "ts": 1795447685.0,
+   "date": "2026-11-23 10:28",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "Google News: intl cannabis",
+   "title": "Boots is moving into medical cannabis \u2013 will pharmacies make it mainstream? - The Conversation",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREFsZEdJX295aG5IWkt3dlViZlpjRm9ZRjV0QXRvRXl1YUNMOHNkTUdZeGg1c0VJbkFVUXdmVmJkMzZtRUhMRkd6UEtoaHZUNElFUjBzaUJ5bk9IUXJkYTFkQ25VRUhicGRrc01MdUFWMGpmV0JhaEZzcndNeVpkUGlmQXY1NWFkLUtlVUZHd2xnbTVGZEI4ZVA3QnFBTC1LTUVkeV95R1UwRDA?oc=5",
+   "summary": "",
+   "ts": 1795445907.0,
+   "date": "2026-11-23 09:58",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "Business of Cannabis (intl)",
+   "title": "Cannabis Stocks Today \u2014 Monday 23 November 2026: Tilray sits below $2",
+   "link": "https://businessofcannabis.com/cannabis-stocks-today-monday-23-november-2026-tilray-sits-below-2/",
+   "summary": "The US session is in pre-market, so the quotes tracked by Business of Cannabis reflect the last completed trade, and OTC names can lag by a further day. Cannabis stocks sit lower before Monday\u2019s US open, with Tilray Brands (TLRY) at $1.89, down 8.7% against it",
+   "ts": 1795442469.0,
+   "date": "2026-11-23 09:01",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "Google News: intl cannabis",
+   "title": "Thailand revokes 24 cannabis licences, suspends 105 after FY2026 inspections - MMJDaily",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNExoNVNTb0FLNEhtcTNSd25KU05GczZrbmVMWGJ4NndrQjBDYVNrcU90ckgxN09nVjFIVjlWdDlYTTN3dXQxNE1RdUM4RVpJTnR3VWdYNGttaVU3Q3FMMWJIRVBpOEFLS201eWlyVkNKV21CeGFtTmhPRENXZkl6eTZiOFRpa1ZORk9NVExkRFF2c1VXMV91b016dWZhTWR2Rnl4c2M1WWU1dXE4alNSMFhrVmUxaW9t?oc=5",
+   "summary": "",
+   "ts": 1795440552.0,
+   "date": "2026-11-23 08:29",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "MJBizDaily",
+   "title": "The smell test: Class-action lawsuit against California cannabis cultivator goes to trial",
+   "link": "https://mjbizdaily.com/news/the-smell-test-class-action-lawsuit-against-california-cannabis-cultivator-goes-to-trial/619306/",
+   "summary": "Hundreds of local residents in Santa Barbara County will go to trial next month in a class-action lawsuit brought against cannabis cultivators over the alleged smell. The smell test: Class-action lawsuit against California cannabis cultivator goes to trial is ",
+   "ts": 1795212111.0,
+   "date": "2026-11-20 17:01",
+   "category": "US states",
+   "is_law": true,
+   "states": [
+    "California"
+   ]
   }
  ],
  "all": [
   {
-   "source": "Marijuana Moment",
-   "title": "Legalizing Marijuana In Wisconsin Is Essential\u2014But It\u2019s Far From The Only Criminal Justice Reform The State Needs (Op-Ed)",
-   "link": "https://www.marijuanamoment.net/legalizing-marijuana-in-wisconsin-is-essential-but-its-far-from-the-only-criminal-justice-reform-the-state-needs-op-ed/",
-   "ts": 1795965377.0,
-   "date": "2026-11-29 10:16",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "Wisconsin"
-   ]
+   "source": "MJBizDaily",
+   "title": "How to make the most of MJBizCon 2026: The best events and afterparties",
+   "link": "https://mjbizdaily.com/news/how-to-make-the-most-of-mjbizcon-2026-the-best-events-and-afterparties/619372/",
+   "ts": 1796038237.0,
+   "date": "2026-11-30 06:30",
+   "category": "Industry",
+   "is_law": false,
+   "states": []
   },
   {
    "source": "Google News: intl cannabis",
@@ -793,53 +785,21 @@
    "states": []
   },
   {
-   "source": "Marijuana Moment",
-   "title": "Minnesota Will Allow Continued Hemp THC Product Sales Even If Federal Ban Takes Effect, Top Cannabis Official Says",
-   "link": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "ts": 1795874541.0,
-   "date": "2026-11-28 09:02",
-   "category": "US federal",
-   "is_law": true,
-   "states": [
-    "Minnesota"
-   ]
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Week in Weed \u2013 November 28, 2026",
-   "link": "https://stratcann.com/news/week-in-weed-november-28-2026/",
-   "ts": 1795864800.0,
-   "date": "2026-11-28 06:20",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Toronto retailer launches federal petition to replace $1-a-gram flower excise floor with flat 10% rate",
-   "link": "https://stratcann.com/news/toronto-retailer-launches-federal-petition-to-replace-1-a-gram-flower-excise-floor-with-flat-10-rate/",
-   "ts": 1795819153.0,
-   "date": "2026-11-27 17:39",
-   "category": "US federal",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "OPP Dismantle Illegal Cannabis Production Site in Leeds County",
-   "link": "https://stratcann.com/enforcement/opp-dismantle-illegal-cannabis-production-site-leeds-county/",
-   "ts": 1795811799.0,
-   "date": "2026-11-27 15:36",
+   "source": "Google News: intl cannabis",
+   "title": "Aurora Cannabis Inc. (ACB.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SVWFjUE1hT2xZV0N3ZVI3b24zQ3JpTE1GWlJPRFFpU1JhTmY1b08wdXpSU3liUkR4RE1uWWRueTVoTmlVdWdieUZDdDU1UEdBZ2hxSg?oc=5",
+   "ts": 1795910975.0,
+   "date": "2026-11-28 19:09",
    "category": "International",
    "is_law": false,
    "states": []
   },
   {
    "source": "Google News: intl cannabis",
-   "title": "Organigram, Aurora File Joint Management Information Circular in Support of Arrangement Agreement to Establish a Global Cannabis Leader - Cannabis Business Times",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNcThYRkZlV3NnelFTMkNLdFAtWDBjQVlZanpLT1hYRHpaM3BwUTg3OTEtdGV2M0plV09FdXlIdXlhYURpcFBzNi14aXBQcW41Y0FzY2ZfYnhCd1RXcXFiR2VtUTE1Ulc4YTc2WUw0dHBSeG9Sd0RDNXFzbW51ek1ibkFKcGxhUkJVZWxGeURCR2hkVVJpUzVfd0w0dy0td3J5M1R0QmtRWmpqNFpzdjJvajNOU1NTTDdZV2xpVHUwZklmaUtTbFp3QWxxeUlkakRCNzhOZVNKOHY5NHN6TUR3bmd5RmZLQV9Kd21oRVN5ekZHUkRVcVk1d0g0bmM4SC1XbHUtNjNGLUJERVhqSmpaWENDd2pramxwcW5TNTdvMjY1RUhRUXFHR1JJRFl6RkxiZThmYTNrcUZleno3Tk50QWVUTDhMazhEUEZEQjdaY19vcDNQbGN6UUJR?oc=5",
-   "ts": 1795804564.0,
-   "date": "2026-11-27 13:36",
+   "title": "Two charged after $1 million cannabis bust across border in Canada - nny360.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeDd4bDk3SWxqQkxGYmV4M21jbjRqUDBFbWRxU3NWUGhxS1BaZmhPdmNjWk9EODFwbjRSNWNxYW1UbnBQUkVTRW04clVXS2wzWnlwaTh2eUZRRVY2SW8yblk2eDlkZDhoUV9GemRoWUJlVkgxOVNNU2F5cmh6MnBISkYxbkxmWGtldWN1bl9lcTFWSzU2bXJFV3h6NXkybVJZMzhzVFk0YW4wV3NpNjM5ekJNTjBvTldNOWkzT2x4U1BKRkRXelMxVjFnQjU5T3RpRGRXanU2RndOVGYyZjktTThlQQ?oc=5",
+   "ts": 1795810455.0,
+   "date": "2026-11-27 15:14",
    "category": "International",
    "is_law": false,
    "states": []
@@ -877,101 +837,6 @@
    "states": []
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "Australia\u2019s Cannatrek Group Agrees to Multi-Million Penalty for Unlawful Medical Cannabis Advertising",
-   "link": "https://stratcann.com/news/australias-cannatrek-group-agrees-to-multi-million-penalty-for-unlawful-medical-cannabis-advertising/",
-   "ts": 1795795075.0,
-   "date": "2026-11-27 10:57",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "What Terps USA\u2019s Trademark Dispute With The University Of Maryland Means For Cannabis Branding (Op-Ed)",
-   "link": "https://www.marijuanamoment.net/what-terps-usas-trademark-dispute-with-the-university-of-maryland-means-for-cannabis-branding-op-ed/",
-   "ts": 1795792509.0,
-   "date": "2026-11-27 10:15",
-   "category": "US states",
-   "is_law": false,
-   "states": [
-    "Maryland"
-   ]
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Anti-Hemp GOP Senators Float \u2018Carveouts\u2019 For Veterans And Seniors To Keep Legal Access As Compromise To Outright Ban",
-   "link": "https://www.marijuanamoment.net/anti-hemp-gop-senators-float-carveouts-for-veterans-and-seniors-to-keep-legal-access-as-compromise-to-outright-ban/",
-   "ts": 1795789325.0,
-   "date": "2026-11-27 09:22",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "How \u201cData Deals\u201d Limit What Cannabis You Can Buy",
-   "link": "https://stratcann.com/news/are-data-deals-narrowing-what-cannabis-shoppers-can-buy/",
-   "ts": 1795787940.0,
-   "date": "2026-11-27 08:59",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Bipartisan New Hampshire Lawmakers File Marijuana Legalization And Psychedelics Bill Requests For 2027",
-   "link": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/",
-   "ts": 1795786551.0,
-   "date": "2026-11-27 08:35",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "Hampshire",
-    "New"
-   ]
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Court blocks DEA medical cannabis restrictions (Newsletter: November 27, 2026)",
-   "link": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/",
-   "ts": 1795777966.0,
-   "date": "2026-11-27 06:12",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Canadian Authorities Seize Nearly 600 kg of Cannabis Destined for UK, Replace with Synthetic Substitute",
-   "link": "https://stratcann.com/enforcement/canadian-authorities-seize-nearly-600-kg-of-cannabis-destined-for-uk-replace-with-synthetic-substitute/",
-   "ts": 1795731751.0,
-   "date": "2026-11-26 17:22",
-   "category": "International",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Shatter Recalled Due to Labelling Issue Related to Botanical Terps",
-   "link": "https://stratcann.com/recall/shatter-recalled-due-to-labelling-issue-related-to-botanical-terps/",
-   "ts": 1795726372.0,
-   "date": "2026-11-26 15:52",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Border Officers and RCMP Intercept Illegal Cannabis in Ontario",
-   "link": "https://stratcann.com/enforcement/border-officers-and-rcmp-intercept-illegal-cannabis-ontario/",
-   "ts": 1795713771.0,
-   "date": "2026-11-26 12:22",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
    "source": "Business of Cannabis (intl)",
    "title": "Cannabis Health Symposium: London 2026 \u2013 Key Takeaways Part 1",
    "link": "https://businessofcannabis.com/cannabis-health-symposium-london-2026-key-takeaways-part-1/",
@@ -990,18 +855,6 @@
    "category": "International",
    "is_law": false,
    "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Firefighter Suing City For Medical Marijuana Rights Wins Key Court Victory (Op-Ed)",
-   "link": "https://www.marijuanamoment.net/firefighter-suing-city-for-medical-marijuana-rights-wins-key-court-victory-op-ed/",
-   "ts": 1795700167.0,
-   "date": "2026-11-26 08:36",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "New"
-   ]
   },
   {
    "source": "Google News: intl cannabis",
@@ -1026,66 +879,6 @@
    ]
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "BC Gang Unit Seizes Cannabis in Abbotsford",
-   "link": "https://stratcann.com/enforcement/bc-gang-unit-seizes-cannabis-in-abbotsford/",
-   "ts": 1795654542.0,
-   "date": "2026-11-25 19:55",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Federal Court Pauses DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
-   "link": "https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
-   "ts": 1795650470.0,
-   "date": "2026-11-25 18:47",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Aurora and Organigram Schedule December Vote on Acquisition",
-   "link": "https://stratcann.com/financials/aurora-and-organigram-schedule-december-vote-on-acquisition/",
-   "ts": 1795649083.0,
-   "date": "2026-11-25 18:24",
-   "category": "International",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Simply Solventless Secures CCAA Extension to February",
-   "link": "https://stratcann.com/financials/simply-solventless-secures-ccaa-extension-to-february/",
-   "ts": 1795643288.0,
-   "date": "2026-11-25 16:48",
-   "category": "International",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "If DEA Wants Medical Marijuana Operators To Get Serious Under Rescheduling, It Should Go First (Op-Ed)",
-   "link": "https://www.marijuanamoment.net/if-dea-wants-medical-marijuana-operators-to-get-serious-under-rescheduling-it-should-go-first-op-ed/",
-   "ts": 1795630222.0,
-   "date": "2026-11-25 13:10",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "BC Vape Recycling Mandate Targets Cannabis E-Waste by 2027",
-   "link": "https://stratcann.com/news/bc-vape-recycling-mandate-targets-cannabis-e-waste-by-2027/",
-   "ts": 1795628580.0,
-   "date": "2026-11-25 12:43",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
    "source": "MJBizDaily",
    "title": "Is cannabis inflation-proof? Why retailers continue to sell cheap weed as all other costs increase.",
    "link": "https://mjbizdaily.com/news/is-cannabis-inflation-proof-why-retailers-continue-to-sell-cheap-weed-as-all-other-costs-increase/619366/",
@@ -1096,18 +889,6 @@
    "states": []
   },
   {
-   "source": "Marijuana Moment",
-   "title": "Marijuana Companies File New Briefs In Challenges To DEA\u2019s Rescheduling Restrictions",
-   "link": "https://www.marijuanamoment.net/marijuana-companies-file-new-briefs-in-challenges-to-deas-rescheduling-restrictions/",
-   "ts": 1795623276.0,
-   "date": "2026-11-25 11:14",
-   "category": "US federal",
-   "is_law": true,
-   "states": [
-    "New"
-   ]
-  },
-  {
    "source": "MJBizDaily",
    "title": "Rescheduling\u2019s two tracks: Why state program design may decide who gets DEA registration",
    "link": "https://mjbizdaily.com/sponsored/reschedulings-two-tracks-why-state-program-design-may-decide-who-gets-dea-registration/619268/",
@@ -1115,16 +896,6 @@
    "date": "2026-11-25 10:48",
    "category": "US federal",
    "is_law": true,
-   "states": []
-  },
-  {
-   "source": "Google News: intl cannabis",
-   "title": "Germany Needs Cannabis Pilot Trials To Curb The Unregulated Market - International Cannabis Business Conference",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeExxM292eUxObGt6NGFKLXVxeGR1ZWViZ1hOZGQzVkd5Wmh6WUozRUFxMGRtcktuejZIS19Genk2VVQzVjdHOTFlOURZT2hDREJGamJaMXRzXzBCdU00Zm53MXNvQnluOTltZG5Na2JzM1hUcEowaVQxNVUySUhYRGFWUWk2Q3BOdEJ6S1E1S083U2FldVU4ZXdmZEM?oc=5",
-   "ts": 1795619639.0,
-   "date": "2026-11-25 10:13",
-   "category": "International",
-   "is_law": false,
    "states": []
   },
   {
@@ -1264,6 +1035,16 @@
    "states": []
   },
   {
+   "source": "Google News: intl cannabis",
+   "title": "Boots is moving into medical cannabis \u2013 will pharmacies make it mainstream? - The Conversation",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREFsZEdJX295aG5IWkt3dlViZlpjRm9ZRjV0QXRvRXl1YUNMOHNkTUdZeGg1c0VJbkFVUXdmVmJkMzZtRUhMRkd6UEtoaHZUNElFUjBzaUJ5bk9IUXJkYTFkQ25VRUhicGRrc01MdUFWMGpmV0JhaEZzcndNeVpkUGlmQXY1NWFkLUtlVUZHd2xnbTVGZEI4ZVA3QnFBTC1LTUVkeV95R1UwRDA?oc=5",
+   "ts": 1795445907.0,
+   "date": "2026-11-23 09:58",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
    "source": "Business of Cannabis (intl)",
    "title": "Cannabis Stocks Today \u2014 Monday 23 November 2026: Tilray sits below $2",
    "link": "https://businessofcannabis.com/cannabis-stocks-today-monday-23-november-2026-tilray-sits-below-2/",
@@ -1279,16 +1060,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNExoNVNTb0FLNEhtcTNSd25KU05GczZrbmVMWGJ4NndrQjBDYVNrcU90ckgxN09nVjFIVjlWdDlYTTN3dXQxNE1RdUM4RVpJTnR3VWdYNGttaVU3Q3FMMWJIRVBpOEFLS201eWlyVkNKV21CeGFtTmhPRENXZkl6eTZiOFRpa1ZORk9NVExkRFF2c1VXMV91b016dWZhTWR2Rnl4c2M1WWU1dXE4alNSMFhrVmUxaW9t?oc=5",
    "ts": 1795440552.0,
    "date": "2026-11-23 08:29",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "Google News: intl cannabis",
-   "title": "Daily cannabis use exceeds alcohol consumption in Canada, study finds - MJBizDaily",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVRCVjFWd3pYa1NhWUNkNTNseFRPTG5sZDJNV2ZLUjAycHFiQzVIczFnN09lSVE5V0RxVzA1VjdrVWpHeDlMZzhmWmhralZWNlkwVkU1ZWIwWUNCQW1LR2tUcFpGSnhVSnpVNXpaeHdLRTlCaW9Uc0hJZEI5RXpfWmR2dy1OTU1WZE9LMDZMdmpYMVRRcTJoSy1JaElval9QNm1kdExwaw?oc=5",
-   "ts": 1795420800.0,
-   "date": "2026-11-23 03:00",
    "category": "International",
    "is_law": false,
    "states": []
@@ -1753,16 +1524,6 @@
    "states": []
   },
   {
-   "source": "MJBizDaily",
-   "title": "Medical cannabis dispensary rejected for DEA registration as more federal marijuana rescheduling details emerge",
-   "link": "https://mjbizdaily.com/news/medical-cannabis-dispensary-rejected-for-dea-registration-as-more-federal-marijuana-rescheduling-details-emerge/619130/",
-   "ts": 1794005828.0,
-   "date": "2026-11-06 17:57",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
    "source": "New Cannabis Ventures",
    "title": "Financial Advisors Can Use Claude",
    "link": "https://www.newcannabisventures.com/financial-advisors-can-use-claude/",
@@ -1867,5 +1628,5 @@
    "states": []
   }
  ],
- "generated": "2026-11-29 10:18 EST"
+ "generated": "2026-11-30 06:33 EST"
 }
