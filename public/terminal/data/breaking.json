@@ -1,8 +1,8 @@
 {
  "agent": "news-wire",
  "about": "Items the News Wire saw for the first time in the last 48 hours, newest first. first_seen = when our 5-minute check first saw it; published = the feed's own pubDate. Older stories that a feed re-surfaces are not listed.",
- "generated": "2026-11-30T08:23:14-0500",
- "generated_ts": 1796044995,
+ "generated": "2026-11-30T09:13:15-0500",
+ "generated_ts": 1796047995,
  "window_hours": 48,
  "check_every_minutes": 5,
  "sources": [
@@ -28,8 +28,8 @@
   },
   {
    "source": "StratCann (Canada)",
-   "status": "unavailable",
-   "items": 0
+   "status": "ok",
+   "items": 12
   },
   {
    "source": "Google News: intl cannabis",
@@ -39,6 +39,21 @@
  ],
  "new_this_run": 1,
  "items": [
+  {
+   "id": "indianasenatorpreviewsbilltolegalizemedicalmarijuanain2027",
+   "title": "Indiana Senator Previews Bill To Legalize Medical Marijuana In 2027",
+   "link": "https://www.marijuanamoment.net/indiana-senator-previews-bill-to-legalize-medical-marijuana-in-2027/",
+   "source": "Marijuana Moment",
+   "category": "US states",
+   "is_law": true,
+   "states": [
+    "Indiana"
+   ],
+   "published": "2026-11-30T09:08:12-0500",
+   "published_ts": 1796047692.0,
+   "first_seen": "2026-11-30T09:13:15-0500",
+   "first_seen_ts": 1796047995
+  },
   {
    "id": "wisconsindemocratsweighoptionsformarijuanaandhemplegislation",
    "title": "Wisconsin Democrats Weigh Options For Marijuana And Hemp Legislation In Caucus Meeting",
@@ -120,21 +135,6 @@
    "published_ts": 1795931844.0,
    "first_seen": "2026-11-29T04:58:12-0500",
    "first_seen_ts": 1795946293
-  },
-  {
-   "id": "minnesotawillallowcontinuedhempthcproductsaleseveniffederalb",
-   "title": "Minnesota Will Allow Continued Hemp THC Product Sales Even If Federal Ban Takes Effect, Top Cannabis Official Says",
-   "link": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/",
-   "source": "Marijuana Moment",
-   "category": "US federal",
-   "is_law": true,
-   "states": [
-    "Minnesota"
-   ],
-   "published": "2026-11-28T09:02:21-0500",
-   "published_ts": 1795874541.0,
-   "first_seen": "2026-11-28T09:03:12-0500",
-   "first_seen_ts": 1795874592
   }
  ]
 }
