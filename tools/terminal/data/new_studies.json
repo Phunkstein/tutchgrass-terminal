@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30 05:45 EST",
+ "generated": "2026-11-30 11:45 EST",
  "window": {
   "start": "2026-10-31",
   "end": "2026-11-30",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "1bfe0f22e14a2be2",
+ "fingerprint": "2f050dc634ae4561",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -63,8 +63,7 @@
    "43015371",
    "43047344",
    "43060641",
-   "42997636",
-   "43079676"
+   "42997636"
   ],
   "pain": [
    "43064628",
@@ -120,6 +119,7 @@
   ],
   "focus": [
    "42997626",
+   "43110068",
    "43079910",
    "42997000",
    "42971927"
@@ -141,16 +141,16 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 26,
+  "sleep": 27,
   "pain": 28,
-  "anxiety": 43,
-  "mood": 50,
+  "anxiety": 44,
+  "mood": 51,
   "ptsd": 14,
   "arthritis": 4,
   "inflammation": 13,
   "nausea": 12,
   "appetite": 3,
-  "focus": 11,
+  "focus": 12,
   "fibromyalgia": 2,
   "ms": 7,
   "epilepsy": 17,
@@ -158,7 +158,7 @@
   "ibd": 3
  },
  "newest": {
-  "sleep": "2026-11-25",
+  "sleep": "2026-11-20",
   "pain": "2026-11-26",
   "anxiety": "2026-11-25",
   "mood": "2026-11-27",
@@ -167,7 +167,7 @@
   "inflammation": "2026-11-27",
   "nausea": "2026-11-18",
   "appetite": "2026-11-19",
-  "focus": "2026-11-25",
+  "focus": "2026-11-30",
   "fibromyalgia": null,
   "ms": "2026-11-18",
   "epilepsy": "2026-11-19",
@@ -175,6 +175,26 @@
   "ibd": "2026-11-28"
  },
  "papers": [
+  {
+   "pmid": "43110068",
+   "title": "Effects of Phytocannabinoid-Rich Hemp Extracts from Turkish Industrial Cannabis Cultivars on Scopolamine-Induced Cognitive Impairment in Rats.",
+   "journal": "J Ethnopharmacol",
+   "date": "2026-11-30",
+   "pubdate": "2026-11-28",
+   "first_author": "Balpinar et al.",
+   "doi": "10.1016/j.jep.2026.122706",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "The findings of this study demonstrate that hemp extracts and CBD inhibit acetylcholinesterase enzyme activity but do not increase acetylcholine levels. It is thought that extracts obtained from local hemp varieties can be evaluated as potential therapeutic agents in targeting cognitive dysfunction.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43110068/",
+   "conditions": [
+    "focus"
+   ]
+  },
   {
    "pmid": "43103175",
    "title": "Trends in reimbursement authorizations for cannabis for medical purposes and profiles of Canadian Veterans: A population-based repeated cross-sectional study.",
@@ -312,7 +332,6 @@
    },
    "url": "https://pubmed.ncbi.nlm.nih.gov/43079676/",
    "conditions": [
-    "sleep",
     "pain",
     "arthritis"
    ]
