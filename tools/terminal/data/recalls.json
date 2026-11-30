@@ -1,6 +1,6 @@
 {
  "agent": "Recall & Safety",
- "checked": "2026-11-30 06:20 EST",
+ "checked": "2026-11-30 10:20 EST",
  "sources_ok": 11,
  "sources_total": 11,
  "sources": [
@@ -73,7 +73,7 @@
    "name": "FDA enforcement reports (openFDA)",
    "url": "https://open.fda.gov/apis/food/enforcement/",
    "status": "ok",
-   "items": 19
+   "items": 15
   },
   {
    "source": "FDA-WL",
@@ -109,7 +109,7 @@
    "why": "DCP cannabis program URL returns 404"
   }
  ],
- "count": 163,
+ "count": 159,
  "items": [
   {
    "date": "2026-11-24",
@@ -916,32 +916,6 @@
    "kind": "advisory",
    "tier": "thc",
    "src": "NV"
-  },
-  {
-   "date": "2025-10-01",
-   "state": "CO",
-   "agency": "FDA enforcement report (Class II, Terminated)",
-   "product": "Blue Razz 20mg Gummies Brand Name: None - unlabeled bulk (private-label consignee) Generic Name: Dietary Supplement   Strength: 20mg CBD and 20mg D9 THC per gu\u2026",
-   "brand": "Extract Labs, Inc.",
-   "issue": "Potential peanut protein cross-contact.",
-   "lot": "Lot: 25JD082307A  EXP: 07/2027 Printed on bulk bag identifier adhesive",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0623-2025%22",
-   "tier": "thc",
-   "kind": "FDA recall",
-   "src": "FDA"
-  },
-  {
-   "date": "2025-10-01",
-   "state": "CO",
-   "agency": "FDA enforcement report (Class II, Terminated)",
-   "product": "Sugar-free Mixed Berry Gummies Brand Name: Extract Labs  Generic Name: Dietary Supplement  Strength: 10mg CBD and 10mg D9 THC per gummy  Dosage: 1 gummy  Form\u2026",
-   "brand": "Extract Labs, Inc.",
-   "issue": "Potential peanut protein cross-contact.",
-   "lot": "Lot: 25E5082907A (we call this a batch ID)  EXP: 07/2027 Printed on the bottom of the bottle",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0621-2025%22",
-   "tier": "thc",
-   "kind": "FDA recall",
-   "src": "FDA"
   },
   {
    "date": "2025-10-01",
@@ -2143,37 +2117,11 @@
    "date": "2019-10-30",
    "state": "TX",
    "agency": "FDA enforcement report (Class II, Terminated)",
-   "product": "Sugar Mill Farms Focused Energy 25 mg Hemp Extract Berry Flavor 7.25 g  5 blast cap count",
-   "brand": "Hall Global, LLC",
-   "issue": "Yellow #6  is not declared on ingredient label. The label lists Green Coffee Beans as an ingredient, but Guarana Seeds were used instead. The label lists the flavor as  berry boost , but orange flavor was used.",
-   "lot": "10096902",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0071-2020%22",
-   "tier": "hemp",
-   "kind": "FDA recall",
-   "src": "FDA"
-  },
-  {
-   "date": "2019-10-30",
-   "state": "TX",
-   "agency": "FDA enforcement report (Class II, Terminated)",
    "product": "OXZGEN Performance 25 mg Hemp Derived CBD + Teacrine + BCAA Orange Flavored, 5 blast caps, 2.2 FL OZ",
    "brand": "Hall Global, LLC",
    "issue": "Yellow #6 is not declared on ingredient label. Label claim for B2 is incorrect (contains 5 mg not 10 mg as stated).",
    "lot": "10097902, 10186904, 10235905, and 10278906",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0070-2020%22",
-   "tier": "hemp",
-   "kind": "FDA recall",
-   "src": "FDA"
-  },
-  {
-   "date": "2019-05-22",
-   "state": "WA",
-   "agency": "FDA enforcement report (Class III, Terminated)",
-   "product": "Item FG 10190, Barleans Full Spectrum Hemp Extract, 60 Softgels per bottle.  UPC 7 05875 80113 3.    Item FG 10193, Barleans Full Spectrum Hemp Extract, 30 Sof\u2026",
-   "brand": "Barlean's Llc",
-   "issue": "Barlean's dietary supplement product is recalled due to undeclared Sulfites.  Sulfite levels of finished goods does not exceed 10 ppm.",
-   "lot": "Best By of January 2021 and earlier",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1368-2019%22",
    "tier": "hemp",
    "kind": "FDA recall",
    "src": "FDA"
@@ -2232,5 +2180,5 @@
   }
  ],
  "what_to_do": "If you have a product that matches a listed batch/lot, stop using it and follow the instructions in the official notice (usually return it to the retailer or dispose of it). Check the official link for exact batch numbers.",
- "generated": "2026-11-30 06:20 EST"
+ "generated": "2026-11-30 10:20 EST"
 }
