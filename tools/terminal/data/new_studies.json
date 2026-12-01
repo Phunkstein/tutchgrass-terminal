@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30 18:44 EST",
+ "generated": "2026-12-01 00:00 EST",
  "window": {
-  "start": "2026-10-31",
-  "end": "2026-11-30",
+  "start": "2026-11-01",
+  "end": "2026-12-01",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "4cf7c1a5f9a1eaab",
+ "fingerprint": "ccd0983067a8155b",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -63,7 +63,8 @@
    "43015371",
    "43047344",
    "43060641",
-   "42997636"
+   "42997636",
+   "43079676"
   ],
   "pain": [
    "43064628",
@@ -74,17 +75,17 @@
    "43047344",
    "43066616",
    "42968604",
-   "42966277",
-   "42965212",
    "43086949",
    "43079676",
    "43058948",
-   "43035804"
+   "43035804",
+   "42972429"
   ],
   "anxiety": [
    "42977215",
    "43079000",
-   "43015371"
+   "43015371",
+   "42968604"
   ],
   "mood": [
    "43102452",
@@ -141,14 +142,14 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 27,
-  "pain": 28,
-  "anxiety": 44,
-  "mood": 51,
-  "ptsd": 14,
+  "sleep": 26,
+  "pain": 26,
+  "anxiety": 39,
+  "mood": 47,
+  "ptsd": 13,
   "arthritis": 4,
   "inflammation": 13,
-  "nausea": 12,
+  "nausea": 11,
   "appetite": 4,
   "focus": 12,
   "fibromyalgia": 2,
@@ -158,7 +159,7 @@
   "ibd": 3
  },
  "newest": {
-  "sleep": "2026-11-20",
+  "sleep": "2026-11-25",
   "pain": "2026-11-26",
   "anxiety": "2026-11-25",
   "mood": "2026-11-27",
@@ -332,6 +333,7 @@
    },
    "url": "https://pubmed.ncbi.nlm.nih.gov/43079676/",
    "conditions": [
+    "sleep",
     "pain",
     "arthritis"
    ]
@@ -924,6 +926,26 @@
    ]
   },
   {
+   "pmid": "42972429",
+   "title": "Potential reverse spin bias of cannabinoids versus pharmaceutical analgesics for pain treatment: a systematic review based critical interpretive synthesis of meta-analyses.",
+   "journal": "Res Integr Peer Rev",
+   "date": "2026-11-03",
+   "pubdate": "2026-08-05",
+   "first_author": "Aviram et al.",
+   "doi": "10.1186/s41073-026-00243-w",
+   "grade": "meta",
+   "grade_label": "Meta-analysis / systematic review",
+   "plain": {
+    "did": "Researchers searched for and pooled the results of earlier studies.",
+    "found": "Cannabinoid and pharmaceutical analgesic meta-analyses showed similar pooled analgesic efficacy but different interpretive framing.",
+    "caveat": "Pools earlier studies. Only as strong as the studies it includes."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42972429/",
+   "conditions": [
+    "pain"
+   ]
+  },
+  {
    "pmid": "42977215",
    "title": "Cannabidiol alleviates anxiety-like behaviors via \u03b13-containing glycine receptors in the lateral habenula.",
    "journal": "Neuropharmacology",
@@ -960,7 +982,8 @@
    },
    "url": "https://pubmed.ncbi.nlm.nih.gov/42968604/",
    "conditions": [
-    "pain"
+    "pain",
+    "anxiety"
    ]
   },
   {
@@ -1022,47 +1045,7 @@
    "conditions": [
     "epilepsy"
    ]
-  },
-  {
-   "pmid": "42966277",
-   "title": "Sense of coherence and health-related outcomes in medical cannabis patients with chronic pain: A cross-sectional study.",
-   "journal": "J Psychiatr Res",
-   "date": "2026-10-31",
-   "pubdate": "2026-10-29",
-   "first_author": "Din et al.",
-   "doi": "10.1016/j.jpsychires.2026.10.030",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at data on 156 people (nobody was assigned a treatment).",
-    "found": "Among patients using medical cannabis, stronger SOC was associated with better health-related outcomes, particularly in mental health domains, even in the context of chronic stressors such as chronic pain.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42966277/",
-   "conditions": [
-    "pain"
-   ]
-  },
-  {
-   "pmid": "42965212",
-   "title": "Normal on the Inside: A Case of Recurrent Abdominal Pain, Equivocal CT Appendicitis, and Histologically Normal Appendix in an Adolescent With Chronic Cannabis Use.",
-   "journal": "Cureus",
-   "date": "2026-10-31",
-   "pubdate": "2026-09-30",
-   "first_author": "Abdelgabar et al.",
-   "doi": "10.7759/cureus.117214",
-   "grade": "case",
-   "grade_label": "Case report",
-   "plain": {
-    "did": "A report on one or a few patients.",
-    "found": "Faecal calprotectin was 159 microg/g. When CT findings, operative appearances, and histology point in different directions, the underlying diagnosis is not resolved by surgery; it has to be reconsidered from the beginning.",
-    "caveat": "One or a few patients. Useful for safety signals, not for effect."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42965212/",
-   "conditions": [
-    "pain"
-   ]
   }
  ],
- "week_start": "2026-11-23"
+ "week_start": "2026-11-24"
 }
