@@ -2,10 +2,10 @@
  "schema": "deals/3",
  "test": true,
  "region": "United States (all legal markets)",
- "checked": "2026-12-01 12:46 EST",
- "count": 606,
- "chains": 60,
- "states_with_deals": 28,
+ "checked": "2026-12-01 18:46 EST",
+ "count": 575,
+ "chains": 56,
+ "states_with_deals": 27,
  "by_state": {
   "AK": 3,
   "AL": 0,
@@ -26,11 +26,11 @@
   "MA": 34,
   "MD": 16,
   "ME": 3,
-  "MI": 228,
+  "MI": 218,
   "MN": 0,
-  "MO": 29,
+  "MO": 20,
   "MS": 6,
-  "MT": 22,
+  "MT": 20,
   "ND": 0,
   "NH": 0,
   "NJ": 11,
@@ -39,7 +39,7 @@
   "NY": 13,
   "OH": 14,
   "OK": 0,
-  "OR": 10,
+  "OR": 0,
   "PA": 10,
   "RI": 1,
   "SD": 7,
@@ -59,7 +59,6 @@
   "Planet Jane": 2,
   "420 Dank": 6,
   "House of Dank": 160,
-  "Wayne Releaf": 10,
   "Flavors Detroit": 1,
   "Catalyst Cannabis Co.": 3,
   "Good Day Farm": 10,
@@ -89,12 +88,10 @@
   "Green Truck Farm": 3,
   "Greenlight": 20,
   "Codes": 10,
-  "Proper Cannabis": 9,
   "Star Buds": 6,
   "The Hi-Line Co.": 3,
   "Mission Mountain Organics": 10,
   "Spark1": 7,
-  "Top Shelf Botanicals": 2,
   "Earth & Ivy": 10,
   "Valley Wellness": 1,
   "1UP Dispensary": 8,
@@ -103,7 +100,6 @@
   "Green Genius": 3,
   "Housing Works Cannabis Co.": 10,
   "Pure Ohio Wellness": 4,
-  "Bridge City Collective": 10,
   "Vytal Options": 10,
   "Slater Center": 1,
   "Good Company Cannabis": 7,
@@ -113,7 +109,7 @@
   "Mary Mart": 10
  },
  "by_city": {
-  "Detroit, MI": 60,
+  "Detroit, MI": 50,
   "Ferndale, MI": 10,
   "Inkster, MI": 2,
   "Monroe, MI": 15,
@@ -178,10 +174,8 @@
   "Kansas City, MO": 10,
   "Oxford, MS": 6,
   "Whitefish, MT": 10,
-  "Helena, MT": 12,
+  "Helena, MT": 10,
   "Missoula, MT": 7,
-  "Bozeman, MT": 2,
-  "Great Falls, MT": 2,
   "New Brunswick, NJ": 10,
   "Lakehurst, NJ": 10,
   "Raritan, NJ": 1,
@@ -191,7 +185,6 @@
   "Dayton, OH": 4,
   "London, OH": 4,
   "Tallmadge, OH": 4,
-  "Portland, OR": 10,
   "Harrisburg, PA": 10,
   "Kennett Square, PA": 10,
   "State College, PA": 10,
@@ -346,7 +339,7 @@
    "code": "MI",
    "name": "Michigan",
    "market": "adult-use + medical",
-   "deals": 228,
+   "deals": 218,
    "sources": 35
   },
   {
@@ -367,14 +360,14 @@
    "code": "MO",
    "name": "Missouri",
    "market": "adult-use + medical",
-   "deals": 29,
+   "deals": 20,
    "sources": 3
   },
   {
    "code": "MT",
    "name": "Montana",
    "market": "adult-use + medical",
-   "deals": 22,
+   "deals": 20,
    "sources": 5
   },
   {
@@ -437,7 +430,7 @@
    "code": "OR",
    "name": "Oregon",
    "market": "adult-use + medical",
-   "deals": 10,
+   "deals": 0,
    "sources": 2
   },
   {
@@ -592,7 +585,7 @@
    "name": "Fluresh",
    "url": "https://fluresh.com/deals/",
    "robots": "allowed",
-   "status": "ok, but no current deals parsed (none stated, or layout changed)",
+   "status": "error: HTTP 403",
    "deals": 0
   },
   {
@@ -686,7 +679,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 54
+   "more": 55
   },
   {
    "state": "MI",
@@ -695,7 +688,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 32
+   "more": 33
   },
   {
    "state": "MI",
@@ -722,7 +715,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 28
+   "more": 29
   },
   {
    "state": "MI",
@@ -792,9 +785,8 @@
    "name": "Wayne Releaf",
    "url": "https://waynereleaf.com/specials/",
    "robots": "allowed",
-   "status": "ok",
-   "deals": 10,
-   "more": 7
+   "status": "error: HTTP 403",
+   "deals": 0
   },
   {
    "state": "MI",
@@ -828,7 +820,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 63
+   "more": 51
   },
   {
    "state": "AZ",
@@ -845,7 +837,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 43
+   "more": 44
   },
   {
    "state": "AZ",
@@ -888,7 +880,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 108
+   "more": 124
   },
   {
    "state": "CA",
@@ -962,7 +954,7 @@
    "name": "Cookies D.C.",
    "url": "https://dc.cookies.co/specials/",
    "robots": "allowed",
-   "status": "error: page is headed \u201cNovember Cannabis Deals\u201d, not this month; not used",
+   "status": "ok, but no current deals parsed (none stated, or layout changed)",
    "deals": 0
   },
   {
@@ -980,7 +972,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 1
+   "more": 2
   },
   {
    "state": "IL",
@@ -1030,7 +1022,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 10
+   "more": 14
   },
   {
    "state": "MA",
@@ -1128,15 +1120,15 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 7
+   "more": 4
   },
   {
    "state": "MO",
    "name": "Proper Cannabis \u2013 Proper Cannabis (all locations)",
    "url": "https://propercannabis.com/specials",
    "robots": "allowed",
-   "status": "ok",
-   "deals": 9
+   "status": "error: HTTP 403",
+   "deals": 0
   },
   {
    "state": "MS",
@@ -1184,8 +1176,8 @@
    "name": "Top Shelf Botanicals",
    "url": "https://topshelfbotanicals.com/daily-deals/",
    "robots": "allowed",
-   "status": "ok",
-   "deals": 2
+   "status": "error: HTTP 403",
+   "deals": 0
   },
   {
    "state": "NJ",
@@ -1219,7 +1211,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 5
+   "more": 6
   },
   {
    "state": "NV",
@@ -1285,8 +1277,8 @@
    "name": "Bridge City Collective",
    "url": "https://bridgecitycollective.com/deals",
    "robots": "allowed",
-   "status": "ok",
-   "deals": 10
+   "status": "error: HTTP 403",
+   "deals": 0
   },
   {
    "state": "OR",
@@ -1748,7 +1740,7 @@
    ],
    "state": "MI",
    "deal": "Amnesia - 40% OFF",
-   "valid": "page said \u201c10 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -1767,7 +1759,7 @@
     "Detroit"
    ],
    "state": "MI",
-   "deal": "Creekside Farms - 28g Prepack Shake - 2 for $30 (Buy 2 for $30 Bootleggers - 28g Prepack - 2/$50 Buy 2 for $50 Local Grove - 3.5g Prepacks - 2/$50 Buy 2 for $50 Society C - 3.5g Prepack - 2/$33 Buy 2 for $33 Creme Cultivation - 3.5g Prepacks - 2/$35 Buy 2 for $35 Shake N' Bake 28g Prepack Shake - 2/$36 Buy 2 for $36 Grown Rogue - Prepacked 3.5g - 2/$25 (Excludes Blue Runtz) Buy 2 for $25 Top5 Prepacked 3.5g 2/$50 Buy 2 for $50 Hytek 3.5g Prepack - 2/$45 Buy 2 for $45 Michigander Fire 3.5g Prepacked 2/$55 Buy 2 for $55 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria (SPECIAL RESERVE) 28g Prepacks 2 for $170 Buy 2 for $170 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 19 ) Amnesia - 40% OFF 40% Off Secert Stash - 1g Disposable - BOGO Buy 1, Get 1 Free MKX - 2g Live Resin Disposable - (Deep Sleep) - 2 for $35 Buy 2 for $35 Muha Meds - 1g Cart - 5/$33 Buy 5 for $33 Muha Meds - 1g Cart - 5/$55 Buy 5 for $55 Local Grove - .5g Hash Rosin - 2/$55 Buy 2 for $55 Peninsula Gardens - .5g Rosin Disposables - 2/$50 Buy 2 for $50 Freshy Fine - 1g Live Resin Disposables - 2/$50 Buy 2 for $50 The 8th - 3g Disposable - 2/$35 Buy 2 for $35 Gas Hunters 2g Disposables - 2/$20 Buy 2 for $20 Superfire - 2g Disposables - 2/$30 Buy 2 for $30 Superfire - 1g Carts - 3/$15 Buy 3 for $15 No Bad Days - 1g Carts - 2/$10 Buy 2 for $10 Mitten Extracts 2g Disposable - 2/$36 Buy 2 for $36 Good Good - 3g Disposables - 2/$28 Buy 2 for $28 MKX 2g Disposables - 2/$28 Buy 2 for $28 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Muha Med - 2g Disposable - 2/$36 Buy 2 for $36 Pre Rolls Deals ( 39 ) Pro Gro 1g Preroll - Buy 5 Get 5 FREE DEAL Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Alien Brainz - 1.2g Infused Preroll - 10/$25 Buy 10 for $25 Mix N' Match - Fly AND Good Good - 1.2g Infused Prerolls - 10/$23 Buy 10 for $23 Zaaz - 1.2g Infused Prerolls - 3/$20 Buy 3 for $20 Zaaz - 5-Pack .8g Infused Prerolls - 2/$40 Buy 2 for $40 Mac Pharms - 1g Hash Hole - 2/$35 Buy 2 for $35 Hyman - .7g Infused Eclair - 2/$20 Buy 2 for $20 Candela - 1.5g Double Glazed Donut - 2/$50 Buy 2 for $50 Flower Power - 1g Rosin Infused Donut - 2/$40 Buy 2 for $40 Cali-Blaze - 5-Pack 1g Infused Donut Blunts - 2/$60 Buy 2 for $60 Dope Smoke - 1.2g Liquid Diamond Infused Prerolls - 3/$10 Buy 3 for $10 Mitten Extracts - 1.25g Live Sauce Infused Prerolls - 2/$20 Buy 2 for $20 Mitten Extracts - 5-Pack .7g Live Sauce Infused Prerolls - 2/$50 Buy 2 for $50 Tokers Choice - 1.5g Liquid Diamond Infused Rocket - 5/$15 Buy 5 for $15 Tokers Choice - 5-Pack 1g Tarantulas - 2/$30 Buy 2 for $30 Tokers Choice - 10-Pack .7g Infused Prerolls - 2/$20 Buy 2 for $20 Superfire - 1.2g Infused Preroll - 10/$25 Buy 10 for $25 No Bad Days - 1.2g Infused Preroll - 10/$25 Buy 10 for $25 Top Smoke - 1g Infused Prerolls - 10/$25 Buy 10 for $25 Top Smoke - 1g Prerolls - 10/$15 Buy 10 for $15 Mix N' Match - Freedom Green and Lowtek 1g Prerolls - 10/$23 Buy 10 for $23 Mix N' Match - LG/ Seed Junky/ PG/ Flower Power/ Mad Packs 1g Prerolls - 3 DEAL Mix N' Match - Tip Top Crop AND Freshy Fine 1g Prerolls - 4/$24 Buy 4 for $24 Thunder Canna - 14-Pack 1g Prerolls - 2/$25 Buy 2 for $25 Mix N' Match - Boom Chaka Laka 1.3g/ Cali-Blaze 1.2g/ Jesters 1.5g Infused Buy 3 for $23 Dragon Slayer - 1.2g Infused Prerolls - 5/$15 Buy 5 for $15 HI-LO 1.2g/Homiez 1.3g Infused Prerolls - 3/$12 Buy 3 for $12 Presidential 3pk Blunts - 2/$50 Buy 2 for $50 Presidential Prerolls - 2/$25 Buy 2 for $25 MIx N' Match - Pro Gro 1g Prerolls AND M.I Jane 1.2g Prerolls - 5/$28 Buy 5 for $28 STIIIZY 5pk Infused Prerolls 3/$60 Buy 3 for $60 STIIIZY 5pk Infused Blunts 3/$62 Buy 3 for $62 Dragonfly - 1g Infused Preroll - 10/$22 Buy 10 for $22 Exotic Genetix 1g Infused Prerolls 10/$20 Buy 10 for $20 Goodlyfe - 1g Infused Prerolls - 12/$28 Buy 12 for $28 Swisher 1.5 Infused Blunt 2pk 2/$50 Buy 2 for $50 Edibles Deals ( 21 ) Bow House)",
+   "deal": "Creekside Farms - 28g Prepack Shake - 2 for $30 (Buy 2 for $30 Bootleggers - 28g Prepack - 2/$50 Buy 2 for $50 Local Grove - 3.5g Prepacks - 2/$50 Buy 2 for $50 Local Grove - 3.5g Prepacks - 4/$90 Buy 4 for $90 Society C - 3.5g Prepack - 2/$33 Buy 2 for $33 Creme Cultivation - 3.5g Prepacks - 2/$35 Buy 2 for $35 Shake N' Bake 28g Prepack Shake - 2/$36 Buy 2 for $36 Grown Rogue - Prepacked 3.5g - 2/$25 (Excludes Blue Runtz) Buy 2 for $25 Top5 Prepacked 3.5g 2/$50 Buy 2 for $50 Hytek 3.5g Prepack - 2/$45 Buy 2 for $45 Michigander Fire 3.5g Prepacked 2/$55 Buy 2 for $55 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria (SPECIAL RESERVE) 28g Prepacks 2 for $170 Buy 2 for $170 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 19 ) Amnesia - 40% OFF 40% Off Secert Stash - 1g Disposable - BOGO Buy 1, Get 1 Free MKX - 2g Live Resin Disposable - (Deep Sleep) - 2 for $35 Buy 2 for $35 Muha Meds - 1g Cart - 5/$33 Buy 5 for $33 Muha Meds - 1g Cart - 5/$55 Buy 5 for $55 Local Grove - .5g Hash Rosin - 2/$55 Buy 2 for $55 Peninsula Gardens - .5g Rosin Disposables - 2/$50 Buy 2 for $50 Freshy Fine - 1g Live Resin Disposables - 2/$50 Buy 2 for $50 The 8th - 3g Disposable - 2/$35 Buy 2 for $35 Gas Hunters 2g Disposables - 2/$20 Buy 2 for $20 Superfire - 2g Disposables - 2/$30 Buy 2 for $30 Superfire - 1g Carts - 3/$15 Buy 3 for $15 No Bad Days - 1g Carts - 2/$10 Buy 2 for $10 Mitten Extracts 2g Disposable - 2/$36 Buy 2 for $36 Good Good - 3g Disposables - 2/$28 Buy 2 for $28 MKX 2g Disposables - 2/$28 Buy 2 for $28 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Muha Med - 2g Disposable - 2/$36 Buy 2 for $36 Pre Rolls Deals ( 39 ) Pro Gro 1g Preroll - Buy 5 Get 5 FREE DEAL Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Alien Brainz - 1.2g Infused Preroll - 10/$25 Buy 10 for $25 Mix N' Match - Fly AND Good Good - 1.2g Infused Prerolls - 10/$23 Buy 10 for $23 Zaaz - 1.2g Infused Prerolls - 3/$20 Buy 3 for $20 Zaaz - 5-Pack .8g Infused Prerolls - 2/$40 Buy 2 for $40 Mac Pharms - 1g Hash Hole - 2/$35 Buy 2 for $35 Hyman - .7g Infused Eclair - 2/$20 Buy 2 for $20 Candela - 1.5g Double Glazed Donut - 2/$50 Buy 2 for $50 Flower Power - 1g Rosin Infused Donut - 2/$40 Buy 2 for $40 Cali-Blaze - 5-Pack 1g Infused Donut Blunts - 2/$60 Buy 2 for $60 Dope Smoke - 1.2g Liquid Diamond Infused Prerolls - 3/$10 Buy 3 for $10 Mitten Extracts - 1.25g Live Sauce Infused Prerolls - 2/$20 Buy 2 for $20 Mitten Extracts - 5-Pack .7g Live Sauce Infused Prerolls - 2/$50 Buy 2 for $50 Tokers Choice - 1.5g Liquid Diamond Infused Rocket - 5/$15 Buy 5 for $15 Tokers Choice - 5-Pack 1g Tarantulas - 2/$30 Buy 2 for $30 Tokers Choice - 10-Pack .7g Infused Prerolls - 2/$20 Buy 2 for $20 Superfire - 1.2g Infused Preroll - 10/$25 Buy 10 for $25 No Bad Days - 1.2g Infused Preroll - 10/$25 Buy 10 for $25 Top Smoke - 1g Infused Prerolls - 10/$25 Buy 10 for $25 Top Smoke - 1g Prerolls - 10/$15 Buy 10 for $15 Mix N' Match - Freedom Green and Lowtek 1g Prerolls - 10/$23 Buy 10 for $23 Mix N' Match - LG/ Seed Junky/ PG/ Flower Power/ Mad Packs 1g Prerolls - 3 DEAL Mix N' Match - Tip Top Crop AND Freshy Fine 1g Prerolls - 4/$24 Buy 4 for $24 Thunder Canna - 14-Pack 1g Prerolls - 2/$25 Buy 2 for $25 Mix N' Match - Boom Chaka Laka 1.3g/ Cali-Blaze 1.2g/ Jesters 1.5g Infused Buy 3 for $23 Dragon Slayer - 1.2g Infused Prerolls - 5/$15 Buy 5 for $15 HI-LO 1.2g/Homiez 1.3g Infused Prerolls - 3/$12 Buy 3 for $12 Presidential 3pk Blunts - 2/$50 Buy 2 for $50 Presidential Prerolls - 2/$25 Buy 2 for $25 MIx N' Match - Pro Gro 1g Prerolls AND M.I Jane 1.2g Prerolls - 5/$28 Buy 5 for $28 STIIIZY 5pk Infused Prerolls 3/$60 Buy 3 for $60 STIIIZY 5pk Infused Blunts 3/$62 Buy 3 for $62 Dragonfly - 1g Infused Preroll - 10/$22 Buy 10 for $22 Exotic Genetix 1g Infused Prerolls 10/$20 Buy 10 for $20 Goodlyfe - 1g Infused Prerolls - 12/$28 Buy 12 for $28 Swisher 1.5 Infused Blunt 2pk 2/$50 Buy 2 for $50 Edibles Deals ( 21 ) Bow House)",
    "valid": "page said \u201c10 for $10\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -1808,7 +1800,7 @@
    ],
    "state": "MI",
    "deal": "Amnesia - 40% OFF",
-   "valid": "page said \u201c10 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2008,7 +2000,7 @@
    ],
    "state": "MI",
    "deal": "Amnesia - 40% OFF",
-   "valid": "page said \u201c10 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2048,7 +2040,7 @@
    ],
    "state": "MI",
    "deal": "Amnesia - 40% OFF",
-   "valid": "page said \u201c10 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2127,7 +2119,7 @@
     "Monroe"
    ],
    "state": "MI",
-   "deal": "Thunder Canna Gummies 10/$12 (Buy 10 for $12 Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Mother Puckers OG 200mg Edibles Buy 3 for $15 Mother Puckers SUPER CHARGED 200mg - 3 for $16 Buy 3 for $16 Barracuda Premium Bars 2/$40 Buy 2 for $40 Chill Syrup 2/$16 Buy 2 for $16 Alien Brainz 10 For $28 Buy 10 for $28 Afternoon Delite Gummies 10 For $22 Buy 10 for $22 Choice Chews 5 For $16 Buy 5 for $16 MKX Gummies 6 For $22 Buy 6 for $22 Concentrates Deals ( 6 ) Afternoon Delite 1g Rosin 2/$30 Buy 2 for $30 Afternoon Delite 5g Rosin 2/$115 Buy 2 for $115 Anarchy 1g Concentrate 14/$85 Buy 14 for $85 Cannalicious 7g Live Resin Baller Jar - 2 for 80$ DEAL Fresh Canna AND Stickee 1g Live Resin 14/$108 Buy 14 for $108 Peachy 1G Live Rosin 2 For $71 Buy 2 for $71 Visit our Monroe dispensary or browse all King of Budz locations . Get deals delivered . More Ways to Save at King of Budz Monroe FREE)",
+   "deal": "Thunder Canna Gummies 10/$12 (Buy 10 for $12 Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Mother Puckers OG 200mg Edibles Buy 3 for $15 Mother Puckers SUPER CHARGED 200mg - 3 for $16 Buy 3 for $16 Barracuda Premium Bars 2/$40 Buy 2 for $40 Chill Syrup 2/$16 Buy 2 for $16 Alien Brainz 10 For $28 Buy 10 for $28 Afternoon Delite Gummies 10 For $22 Buy 10 for $22 Choice Chews 5 For $16 Buy 5 for $16 MKX Gummies 6 For $22 Buy 6 for $22 Concentrates Deals ( 7 ) Afternoon Delite 1g Rosin 2/$30 Buy 2 for $30 Afternoon Delite 1g Resin 5/$25 Buy 5 for $25 Afternoon Delite 5g Rosin 2/$115 Buy 2 for $115 Anarchy 1g Concentrate 14/$85 Buy 14 for $85 Cannalicious 7g Live Resin Baller Jar - 2 for 80$ DEAL Fresh Canna AND Stickee 1g Live Resin 14/$108 Buy 14 for $108 Peachy 1G Live Rosin 2 For $71 Buy 2 for $71 Visit our Monroe dispensary or browse all King of Budz locations . Get deals delivered . More Ways to Save at King of Budz Monroe FREE)",
    "valid": "page said \u201cFirst-Time Goodie Bag\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -2148,7 +2140,7 @@
    ],
    "state": "MI",
    "deal": "Amnesia - 40% OFF",
-   "valid": "page said \u201c10 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2187,7 +2179,7 @@
     "New Buffalo"
    ],
    "state": "MI",
-   "deal": "Creme Cultivation 3.5g 3/$45 (Buy 3 for $45 Endo 3.5g Pre-pack 4/$80 Buy 4 for $80 Doob Squad 28g Prepack Shake - 2 for $72 Buy 2 for $72 Local Grove 3.5g 4/$100 Buy 4 for $100 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Kai 3.5g Prepack 2 for 40 Buy 2 for $40 Vaporizers Deals ( 23 ) Amnesia - 40% OFF 40% Off Society C)",
+   "deal": "Creme Cultivation 3.5g 3/$45 (Buy 3 for $45 Endo 3.5g Pre-pack 4/$80 Buy 4 for $80 Doob Squad 28g Prepack Shake - 2 for $72 Buy 2 for $72 Local Grove 3.5g 4/$100 Buy 4 for $100 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Kai 3.5g Prepack 2 for 40 Buy 2 for $40 Vaporizers Deals ( 22 ) Amnesia - 40% OFF 40% Off Society C)",
    "valid": "page said \u201c5 for $45\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -2207,7 +2199,7 @@
     "New Buffalo"
    ],
    "state": "MI",
-   "deal": "Society C Live Resin Cart 5/$45 (Buy 5 for $45 Pressure Pack - 2g Disposable (Non Collabs) - 2 for $25 Buy 2 for $25 Berry Green Carts 5/$25 Buy 5 for $25 Crude Boys 2g Disposable 2/$35 Buy 2 for $35 MKX - 2g Live Resin Disposable - (Deep Sleep) - 2 for $35 Buy 2 for $35 Sauce Live Resin Disposables 2/$52 Buy 2 for $52 Sauce 1g Disposable 4/$56 Buy 4 for $56 No Bad Days 1g Carts 5/$24 Buy 5 for $24 Boutiq - 2g Liquid Live Diamonds Disposable - 2 for $45 Buy 2 for $45 Mac Pharms Carts 10/$50 Buy 10 for $50 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Giggles 1g Live Rosin Cart - 15 for 75$ Buy 15 for $75 Party Favors - 1g Cart - 15 for 69$ DEAL Amnesia Carts 15/$76 Buy 15 for $76 Go Kartz + Play + Fly Carts 10/$50 Buy 10 for $50 3 for $44 Mitten Disposables Buy 3 for $44 Geeked 3g + Mitten 3g Dispoables 2/$55 Buy 2 for $55 Stoned to the Bone Rosin Diposables 2/$33 Buy 2 for $33 MKX 1G CART 15/$87 Buy 15 for $87 Mitten + Gelato 1g Carts 6/$44 Buy 6 for $44 Amnesia 1g Disposables 5/$50 Buy 5 for $50 Pre Rolls Deals ( 16 ) Pro Gro 1g Preroll - Buy 5 Get 5 FREE DEAL Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Hyman - 3-Pack 1g Prerolls - 2/$35 Buy 2 for $35 Dope Smoke - 1.2g Liquid Diamond Infused Prerolls - 5/$15 Buy 5 for $15 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Weekly Deal (8/3-8/16) : Lowtek - 1g Prerolls 10/$25 Buy 10 for $25 Toker's Choice 1.5g Liquid Diamond Infused Prerolls 10/$30 Buy 10 for $30 Euphoria Resin Royales 5/$25 Buy 5 for $25 Thunder Canna 14 - Pack Prerolls - 2/$25 Buy 2 for $25 Cheech AND Chong Infused Prerolls 5 for $34 Buy 5 for $34 Dragonfly 1g Preroll 25/$22 Buy 25 for $22 Goodlyfe + Dragonfly + Good Good + Fly Infused Prerolls 10/$22 Buy 10 for $22 HI LO + Homiez Infused Prerolls 5/$16 Buy 5 for $16 Cali-Blaze Prerolls 1.2G 5/$33 Buy 5 for $33 Local Grove Prerolls 5/$39 Buy 5 for $39 Edibles Deals ( 10 ) Midnight Roots - 40% OFF 40% Off KSHN - 200mg THC Pouches - 10$ DEAL Superfire 200mg Gummies 4/$10 Buy 4 for $10 Mitten Extracts 200mg Gummies 10 For $28 Buy 10 for $28 Smokiez - 200mg Gummies - 6 for $28 Buy 6 for $28 Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Afternoon Delite Gummies 10/$22 Buy 10 for $22 MKX 200mg Gummies 10/$33 Buy 10 for $33 Choice Chews 200mg Gummies 6/$22 Buy 6 for $22 Play + Good Good + Mac Pharms + Amnesia Zerds Single Serve Gummies Buy 10 for $20 Concentrates Deals ( 8 ) The 8th)",
+   "deal": "Society C Live Resin Cart 5/$45 (Buy 5 for $45 Berry Green Carts 5/$25 Buy 5 for $25 Crude Boys 2g Disposable 2/$35 Buy 2 for $35 MKX - 2g Live Resin Disposable - (Deep Sleep) - 2 for $35 Buy 2 for $35 Sauce Live Resin Disposables 2/$52 Buy 2 for $52 Sauce 1g Disposable 4/$56 Buy 4 for $56 No Bad Days 1g Carts 5/$24 Buy 5 for $24 Boutiq - 2g Liquid Live Diamonds Disposable - 2 for $45 Buy 2 for $45 Mac Pharms Carts 10/$50 Buy 10 for $50 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Giggles 1g Live Rosin Cart - 15 for 75$ Buy 15 for $75 Party Favors - 1g Cart - 15 for 69$ DEAL Amnesia Carts 15/$76 Buy 15 for $76 Go Kartz + Play + Fly Carts 10/$50 Buy 10 for $50 3 for $44 Mitten Disposables Buy 3 for $44 Geeked 3g + Mitten 3g Dispoables 2/$55 Buy 2 for $55 Stoned to the Bone Rosin Diposables 2/$33 Buy 2 for $33 MKX 1G CART 15/$87 Buy 15 for $87 Mitten + Gelato 1g Carts 6/$44 Buy 6 for $44 Amnesia 1g Disposables 5/$50 Buy 5 for $50 Pre Rolls Deals ( 16 ) Pro Gro 1g Preroll - Buy 5 Get 5 FREE DEAL Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Hyman - 3-Pack 1g Prerolls - 2/$35 Buy 2 for $35 Dope Smoke - 1.2g Liquid Diamond Infused Prerolls - 5/$15 Buy 5 for $15 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Weekly Deal (8/3-8/16) : Lowtek - 1g Prerolls 10/$25 Buy 10 for $25 Toker's Choice 1.5g Liquid Diamond Infused Prerolls 10/$30 Buy 10 for $30 Euphoria Resin Royales 5/$25 Buy 5 for $25 Thunder Canna 14 - Pack Prerolls - 2/$25 Buy 2 for $25 Cheech AND Chong Infused Prerolls 5 for $34 Buy 5 for $34 Dragonfly 1g Preroll 25/$22 Buy 25 for $22 Goodlyfe + Dragonfly + Good Good + Fly Infused Prerolls 10/$22 Buy 10 for $22 HI LO + Homiez Infused Prerolls 5/$16 Buy 5 for $16 Cali-Blaze Prerolls 1.2G 5/$33 Buy 5 for $33 Local Grove Prerolls 5/$39 Buy 5 for $39 Edibles Deals ( 10 ) Midnight Roots - 40% OFF 40% Off KSHN - 200mg THC Pouches - 10$ DEAL Superfire 200mg Gummies 4/$10 Buy 4 for $10 Mitten Extracts 200mg Gummies 10 For $28 Buy 10 for $28 Smokiez - 200mg Gummies - 6 for $28 Buy 6 for $28 Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Afternoon Delite Gummies 10/$22 Buy 10 for $22 MKX 200mg Gummies 10/$33 Buy 10 for $33 Choice Chews 200mg Gummies 6/$22 Buy 6 for $22 Play + Good Good + Mac Pharms + Amnesia Zerds Single Serve Gummies Buy 10 for $20 Concentrates Deals ( 8 ) The 8th)",
    "valid": "page said \u201c2 for $14\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -4337,7 +4329,7 @@
     "Ypsilanti"
    ],
    "state": "MI",
-   "deal": "30% OFF - MONOPOLY MELTS HASH HOLES (EXCL. FRACTAL,",
+   "deal": "30% OFF - MONOPOLY MELTS HASH HOLES (EXCL. FRACTAL, PRESSURE PACK) (WEDNESDAYS + SATURDAYS ONLY)",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4397,7 +4389,7 @@
     "Ypsilanti"
    ],
    "state": "MI",
-   "deal": "40% OFF - MONOPOLY MELTS EDIBLES, ROSIN & VAPES",
+   "deal": "40% OFF - MONOPOLY MELTS EDIBLES, ROSIN & VAPES (WEDNESDAYS + SATURDAYS ONLY)",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4420,7 +4412,7 @@
    "deal": "50% OFF - ARMADA CANNABIS CO. (THURSDAYS ONLY)",
    "valid": "",
    "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2026-12-01",
    "url": "https://shophod.com/stores/house-of-dank-ypsilanti",
@@ -4440,7 +4432,7 @@
    "deal": "50% OFF - BEST DIRTY LEMONADE (THURSDAYS ONLY)",
    "valid": "",
    "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2026-12-01",
    "url": "https://shophod.com/stores/house-of-dank-ypsilanti",
@@ -4460,7 +4452,7 @@
    "deal": "50% OFF - FEEL ENERGY (THURSDAYS ONLY)",
    "valid": "",
    "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2026-12-01",
    "url": "https://shophod.com/stores/house-of-dank-ypsilanti",
@@ -4480,7 +4472,7 @@
    "deal": "50% OFF - HIGHLY CASUAL (THURSDAYS ONLY)",
    "valid": "",
    "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2026-12-01",
    "url": "https://shophod.com/stores/house-of-dank-ypsilanti",
@@ -5890,206 +5882,6 @@
    "geo": "city"
   },
   {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "$3 Preroll if purchase is under $25 pretax.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "$15 OFF if purchase is over $25 pretax.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "15% OFF Your Order",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "Every Day: 10 for $25 \u2013 $3 Prerolls",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "Every Day: Buy ANY 6 Drinks, get 20% OFF the 6 pack",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "Every Day: 20% OFF all Edibles",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "Every Day: ALL Wyld and Good Tide Gummies 25% OFF",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "20% OFF any flower pre-roll or flower pre-roll pack. Excludes infused.",
-   "valid": "Every Day",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "20% OFF all concentrate (does not include vape cartridges/disposables)",
-   "valid": "Every Day",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "store": "Wayne Releaf",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "20% OFF Infused pre-rolls and Infused Pre-roll Packs",
-   "valid": "Every Day",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://waynereleaf.com/specials/",
-   "loc": [
-    25
-   ],
-   "geo": "city"
-  },
-  {
    "chain": "Flavors Detroit",
    "store": "Flavors Detroit",
    "city": "Detroit",
@@ -6105,7 +5897,7 @@
    "collected": "2026-12-01",
    "url": "https://www.flavorsdetroit.com/post/halloween-at-flavors-detroit-new-flower-10-eighths-5-concentrates-85-ounces",
    "loc": [
-    26
+    25
    ],
    "geo": "store"
   },
@@ -6125,10 +5917,10 @@
    "collected": "2026-12-01",
    "url": "https://www.catalystcannabisco.com/dailydeals",
    "loc": [
+    26,
     27,
     28,
-    29,
-    30
+    29
    ],
    "geo": "store"
   },
@@ -6148,10 +5940,10 @@
    "collected": "2026-12-01",
    "url": "https://www.catalystcannabisco.com/dailydeals",
    "loc": [
+    26,
     27,
     28,
-    29,
-    30
+    29
    ],
    "geo": "store"
   },
@@ -6171,10 +5963,10 @@
    "collected": "2026-12-01",
    "url": "https://www.catalystcannabisco.com/dailydeals",
    "loc": [
+    26,
     27,
     28,
-    29,
-    30
+    29
    ],
    "geo": "store"
   },
@@ -6198,12 +5990,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6227,12 +6019,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6256,12 +6048,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6285,12 +6077,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6314,12 +6106,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6343,12 +6135,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6372,12 +6164,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6401,12 +6193,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6430,12 +6222,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6459,12 +6251,12 @@
    "collected": "2026-12-01",
    "url": "https://gooddayfarmdispensary.com/specials/",
    "loc": [
+    30,
     31,
     32,
     33,
     34,
-    35,
-    36
+    35
    ],
    "geo": "store"
   },
@@ -6484,9 +6276,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6506,9 +6298,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6528,9 +6320,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6550,9 +6342,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6572,9 +6364,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6594,9 +6386,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6616,9 +6408,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6638,9 +6430,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6660,9 +6452,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6682,9 +6474,9 @@
    "collected": "2026-12-01",
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "loc": [
+    36,
     37,
-    38,
-    39
+    38
    ],
    "geo": "store"
   },
@@ -6704,7 +6496,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6724,7 +6516,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6744,7 +6536,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6764,7 +6556,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6784,7 +6576,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6804,7 +6596,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6824,7 +6616,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6844,7 +6636,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6864,7 +6656,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6884,7 +6676,7 @@
    "collected": "2026-12-01",
    "url": "https://thesuperiordispensary.com/shop-deals/",
    "loc": [
-    40
+    39
    ],
    "geo": "store"
   },
@@ -6904,7 +6696,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -6924,7 +6716,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -6944,7 +6736,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -6964,7 +6756,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -6984,7 +6776,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -7004,7 +6796,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -7024,7 +6816,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -7044,7 +6836,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -7064,7 +6856,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -7084,7 +6876,7 @@
    "collected": "2026-12-01",
    "url": "https://stickysaguaro.com/deals/",
    "loc": [
-    41
+    40
    ],
    "geo": "store"
   },
@@ -7104,8 +6896,8 @@
    "collected": "2026-12-01",
    "url": "https://yilo.com/specials",
    "loc": [
-    42,
-    43
+    41,
+    42
    ],
    "geo": "store"
   },
@@ -7125,8 +6917,8 @@
    "collected": "2026-12-01",
    "url": "https://yilo.com/specials",
    "loc": [
-    42,
-    43
+    41,
+    42
    ],
    "geo": "store"
   },
@@ -7146,8 +6938,8 @@
    "collected": "2026-12-01",
    "url": "https://yilo.com/specials",
    "loc": [
-    42,
-    43
+    41,
+    42
    ],
    "geo": "store"
   },
@@ -7167,8 +6959,8 @@
    "collected": "2026-12-01",
    "url": "https://yilo.com/specials",
    "loc": [
-    42,
-    43
+    41,
+    42
    ],
    "geo": "store"
   },
@@ -7188,8 +6980,8 @@
    "collected": "2026-12-01",
    "url": "https://yilo.com/specials",
    "loc": [
-    42,
-    43
+    41,
+    42
    ],
    "geo": "store"
   },
@@ -7216,6 +7008,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7224,8 +7017,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7252,6 +7044,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7260,8 +7053,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7288,6 +7080,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7296,8 +7089,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7324,6 +7116,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7332,8 +7125,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7360,6 +7152,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7368,8 +7161,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7396,6 +7188,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7404,8 +7197,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7432,6 +7224,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7440,8 +7233,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7468,6 +7260,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7476,8 +7269,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7504,6 +7296,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7512,8 +7305,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7540,6 +7332,7 @@
    "collected": "2026-12-01",
    "url": "https://theartisttree.com/daily-deals",
    "loc": [
+    43,
     44,
     45,
     46,
@@ -7548,8 +7341,7 @@
     49,
     50,
     51,
-    52,
-    53
+    52
    ],
    "geo": "store"
   },
@@ -7570,8 +7362,8 @@
    "collected": "2026-12-01",
    "url": "https://fromtheearth.com/deals",
    "loc": [
-    54,
-    55
+    53,
+    54
    ],
    "geo": "store"
   },
@@ -7592,8 +7384,8 @@
    "collected": "2026-12-01",
    "url": "https://fromtheearth.com/deals",
    "loc": [
-    54,
-    55
+    53,
+    54
    ],
    "geo": "store"
   },
@@ -7614,8 +7406,8 @@
    "collected": "2026-12-01",
    "url": "https://fromtheearth.com/deals",
    "loc": [
-    54,
-    55
+    53,
+    54
    ],
    "geo": "store"
   },
@@ -7636,8 +7428,8 @@
    "collected": "2026-12-01",
    "url": "https://fromtheearth.com/deals",
    "loc": [
-    54,
-    55
+    53,
+    54
    ],
    "geo": "store"
   },
@@ -7658,8 +7450,8 @@
    "collected": "2026-12-01",
    "url": "https://fromtheearth.com/deals",
    "loc": [
-    54,
-    55
+    53,
+    54
    ],
    "geo": "store"
   },
@@ -7680,8 +7472,8 @@
    "collected": "2026-12-01",
    "url": "https://fromtheearth.com/deals",
    "loc": [
-    54,
-    55
+    53,
+    54
    ],
    "geo": "store"
   },
@@ -7701,7 +7493,7 @@
    "collected": "2026-12-01",
    "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
    "loc": [
-    56
+    55
    ],
    "geo": "store"
   },
@@ -7721,7 +7513,7 @@
    "collected": "2026-12-01",
    "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
    "loc": [
-    56
+    55
    ],
    "geo": "store"
   },
@@ -7741,7 +7533,7 @@
    "collected": "2026-12-01",
    "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
    "loc": [
-    56
+    55
    ],
    "geo": "store"
   },
@@ -7761,7 +7553,7 @@
    "collected": "2026-12-01",
    "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
    "loc": [
-    56
+    55
    ],
    "geo": "store"
   },
@@ -7781,7 +7573,7 @@
    "collected": "2026-12-01",
    "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
    "loc": [
-    56
+    55
    ],
    "geo": "store"
   },
@@ -7801,7 +7593,7 @@
    "collected": "2026-12-01",
    "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
    "loc": [
-    56
+    55
    ],
    "geo": "store"
   },
@@ -7821,7 +7613,47 @@
    "collected": "2026-12-01",
    "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
    "loc": [
-    56
+    55
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Gemme Verdi",
+   "store": "Gemme Verdi",
+   "city": "San Francisco",
+   "cities": [
+    "San Francisco"
+   ],
+   "state": "CA",
+   "deal": "Fig Farms 1/8ths Buy 2 Get 1 for $1",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-01",
+   "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
+   "loc": [
+    55
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Gemme Verdi",
+   "store": "Gemme Verdi",
+   "city": "San Francisco",
+   "cities": [
+    "San Francisco"
+   ],
+   "state": "CA",
+   "deal": "Cannabiotix 1/8ths Buy 2 Get 1 for $1 (Mix and Match)",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-01",
+   "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
+   "loc": [
+    55
    ],
    "geo": "store"
   },
@@ -7841,47 +7673,7 @@
    "collected": "2026-12-01",
    "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
    "loc": [
-    56
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Gemme Verdi",
-   "store": "Gemme Verdi",
-   "city": "San Francisco",
-   "cities": [
-    "San Francisco"
-   ],
-   "state": "CA",
-   "deal": "Smoken Promises 1/8ths Buy 1 Get 1 for $1",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
-   "loc": [
-    56
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Gemme Verdi",
-   "store": "Gemme Verdi",
-   "city": "San Francisco",
-   "cities": [
-    "San Francisco"
-   ],
-   "state": "CA",
-   "deal": "Jeeter Juice Buy 2 Get 1 for $1",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://www.gemmeverdi.com/san-francisco-cannabis-deals/",
-   "loc": [
-    56
+    55
    ],
    "geo": "store"
   },
@@ -7901,8 +7693,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -7922,8 +7714,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -7943,8 +7735,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -7964,8 +7756,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -7985,8 +7777,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -8006,8 +7798,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -8027,8 +7819,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -8048,8 +7840,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -8069,8 +7861,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -8090,8 +7882,8 @@
    "collected": "2026-12-01",
    "url": "https://www.urbnleaf.com/deals",
    "loc": [
-    57,
-    58
+    56,
+    57
    ],
    "geo": "store"
   },
@@ -8113,9 +7905,9 @@
    "collected": "2026-12-01",
    "url": "https://lightshade.com/",
    "loc": [
+    58,
     59,
-    60,
-    61
+    60
    ],
    "geo": "city"
   },
@@ -8137,9 +7929,9 @@
    "collected": "2026-12-01",
    "url": "https://lightshade.com/",
    "loc": [
+    58,
     59,
-    60,
-    61
+    60
    ],
    "geo": "city"
   },
@@ -8161,9 +7953,9 @@
    "collected": "2026-12-01",
    "url": "https://lightshade.com/",
    "loc": [
+    58,
     59,
-    60,
-    61
+    60
    ],
    "geo": "city"
   },
@@ -8183,8 +7975,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8204,8 +7996,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8225,8 +8017,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8246,8 +8038,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8267,8 +8059,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8288,8 +8080,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8309,8 +8101,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8330,8 +8122,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8351,8 +8143,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8372,8 +8164,8 @@
    "collected": "2026-12-01",
    "url": "https://www.delmundocannabis.com/deals/",
    "loc": [
-    62,
-    63
+    61,
+    62
    ],
    "geo": "store"
   },
@@ -8393,7 +8185,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8413,7 +8205,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8433,7 +8225,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8453,7 +8245,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8473,7 +8265,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8493,7 +8285,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8513,7 +8305,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8533,7 +8325,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8553,7 +8345,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8573,7 +8365,7 @@
    "collected": "2026-12-01",
    "url": "https://simplypure.com/discounts/",
    "loc": [
-    64
+    63
    ],
    "geo": "store"
   },
@@ -8609,7 +8401,7 @@
    "collected": "2026-12-01",
    "url": "https://shangriladispensaries.com/stores/shangri-la-waterbury",
    "loc": [
-    65
+    64
    ],
    "geo": "city"
   },
@@ -8629,7 +8421,7 @@
    "collected": "2026-12-01",
    "url": "https://shangriladispensaries.com/stores/shangri-la-waterbury",
    "loc": [
-    65
+    64
    ],
    "geo": "city"
   },
@@ -8649,7 +8441,7 @@
    "collected": "2026-12-01",
    "url": "https://shangriladispensaries.com/stores/shangri-la-waterbury",
    "loc": [
-    65
+    64
    ],
    "geo": "city"
   },
@@ -8669,7 +8461,7 @@
    "collected": "2026-12-01",
    "url": "https://shangriladispensaries.com/stores/shangri-la-waterbury",
    "loc": [
-    65
+    64
    ],
    "geo": "city"
   },
@@ -8689,7 +8481,7 @@
    "collected": "2026-12-01",
    "url": "https://shangriladispensaries.com/stores/shangri-la-waterbury",
    "loc": [
-    65
+    64
    ],
    "geo": "city"
   },
@@ -8709,7 +8501,7 @@
    "collected": "2026-12-01",
    "url": "https://shangriladispensaries.com/stores/shangri-la-waterbury",
    "loc": [
-    65
+    64
    ],
    "geo": "city"
   },
@@ -8729,7 +8521,7 @@
    "collected": "2026-12-01",
    "url": "https://shangriladispensaries.com/stores/shangri-la-waterbury",
    "loc": [
-    65
+    64
    ],
    "geo": "city"
   },
@@ -8749,7 +8541,7 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
   },
@@ -8769,7 +8561,7 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
   },
@@ -8789,7 +8581,7 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
   },
@@ -8809,7 +8601,7 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
   },
@@ -8829,7 +8621,7 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
   },
@@ -8849,7 +8641,7 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
   },
@@ -8869,7 +8661,7 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
   },
@@ -8889,7 +8681,7 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
   },
@@ -8909,9 +8701,25 @@
    "collected": "2026-12-01",
    "url": "https://www.firehousedc.com/daily-deals/",
    "loc": [
-    66
+    65
    ],
    "geo": "city"
+  },
+  {
+   "chain": "Trulieve",
+   "store": "Trulieve (Florida stores)",
+   "city": "",
+   "cities": [],
+   "state": "FL",
+   "deal": "2 for $35 7g Ground",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "Statewide promotions page; check your store.",
+   "collected": "2026-12-01",
+   "url": "https://www.trulieve.com/discover/promotions/florida",
+   "loc": [],
+   "geo": "statewide"
   },
   {
    "chain": "Trulieve",
@@ -9058,22 +8866,6 @@
    "geo": "statewide"
   },
   {
-   "chain": "Trulieve",
-   "store": "Trulieve (Florida stores)",
-   "city": "",
-   "cities": [],
-   "state": "FL",
-   "deal": "Pediatric patients can receive 20% off every purchase.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "Statewide promotions page; check your store.",
-   "collected": "2026-12-01",
-   "url": "https://www.trulieve.com/discover/promotions/florida",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
    "chain": "Bud & Rita's",
    "store": "Bud & Rita's",
    "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
@@ -9093,13 +8885,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9123,13 +8915,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9153,13 +8945,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9183,13 +8975,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9213,13 +9005,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9243,13 +9035,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9273,13 +9065,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9303,13 +9095,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9333,13 +9125,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9363,13 +9155,13 @@
    "collected": "2026-12-01",
    "url": "https://budandritas.com/specials/",
    "loc": [
+    66,
     67,
     68,
     69,
     70,
     71,
-    72,
-    73
+    72
    ],
    "geo": "store"
   },
@@ -9389,7 +9181,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.altiusdispensary.com/locations/IL/round-lake-beach/menu/discounts",
    "loc": [
-    74
+    73
    ],
    "geo": "city"
   },
@@ -9409,7 +9201,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.altiusdispensary.com/locations/IL/round-lake-beach/menu/discounts",
    "loc": [
-    74
+    73
    ],
    "geo": "city"
   },
@@ -9429,7 +9221,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.altiusdispensary.com/locations/IL/round-lake-beach/menu/discounts",
    "loc": [
-    74
+    73
    ],
    "geo": "city"
   },
@@ -9449,7 +9241,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.altiusdispensary.com/locations/IL/round-lake-beach/menu/discounts",
    "loc": [
-    74
+    73
    ],
    "geo": "city"
   },
@@ -9469,7 +9261,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.altiusdispensary.com/locations/IL/round-lake-beach/menu/discounts",
    "loc": [
-    74
+    73
    ],
    "geo": "city"
   },
@@ -9489,7 +9281,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.altiusdispensary.com/locations/IL/round-lake-beach/menu/discounts",
    "loc": [
-    74
+    73
    ],
    "geo": "city"
   },
@@ -9509,7 +9301,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.altiusdispensary.com/locations/IL/round-lake-beach/menu/discounts",
    "loc": [
-    74
+    73
    ],
    "geo": "city"
   },
@@ -9530,8 +9322,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9552,8 +9344,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9574,8 +9366,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9596,8 +9388,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9618,8 +9410,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9640,8 +9432,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9662,8 +9454,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9684,8 +9476,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9706,8 +9498,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9728,8 +9520,8 @@
    "collected": "2026-12-01",
    "url": "https://carolinescannabis.com/specials",
    "loc": [
-    75,
-    76
+    74,
+    75
    ],
    "geo": "store"
   },
@@ -9751,9 +9543,9 @@
    "collected": "2026-12-01",
    "url": "https://temescalwellness.com/",
    "loc": [
+    76,
     77,
-    78,
-    79
+    78
    ],
    "geo": "store"
   },
@@ -9775,9 +9567,9 @@
    "collected": "2026-12-01",
    "url": "https://temescalwellness.com/",
    "loc": [
+    76,
     77,
-    78,
-    79
+    78
    ],
    "geo": "store"
   },
@@ -9798,8 +9590,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9820,8 +9612,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9842,8 +9634,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9864,8 +9656,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9886,8 +9678,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9908,8 +9700,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9930,8 +9722,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9952,8 +9744,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9974,8 +9766,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -9996,8 +9788,8 @@
    "collected": "2026-12-01",
    "url": "https://cometobask.com/specials/",
    "loc": [
-    80,
-    81
+    79,
+    80
    ],
    "geo": "store"
   },
@@ -10019,9 +9811,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10043,9 +9835,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10067,9 +9859,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10091,9 +9883,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10115,9 +9907,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10139,9 +9931,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10163,9 +9955,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10187,9 +9979,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10211,9 +10003,9 @@
    "collected": "2026-12-01",
    "url": "https://commcan.com/weekly-deals-news/",
    "loc": [
+    81,
     82,
-    83,
-    84
+    83
    ],
    "geo": "store"
   },
@@ -10234,8 +10026,8 @@
    "collected": "2026-12-01",
    "url": "https://www.netacare.org/specials",
    "loc": [
-    85,
-    86
+    84,
+    85
    ],
    "geo": "store"
   },
@@ -10256,8 +10048,8 @@
    "collected": "2026-12-01",
    "url": "https://www.netacare.org/specials",
    "loc": [
-    85,
-    86
+    84,
+    85
    ],
    "geo": "store"
   },
@@ -10278,8 +10070,8 @@
    "collected": "2026-12-01",
    "url": "https://www.netacare.org/specials",
    "loc": [
-    85,
-    86
+    84,
+    85
    ],
    "geo": "store"
   },
@@ -10297,7 +10089,7 @@
    "collected": "2026-12-01",
    "url": "https://jennysmaryland.com/specials",
    "loc": [
-    87
+    86
    ],
    "geo": "store"
   },
@@ -10315,7 +10107,7 @@
    "collected": "2026-12-01",
    "url": "https://jennysmaryland.com/specials",
    "loc": [
-    87
+    86
    ],
    "geo": "store"
   },
@@ -10333,7 +10125,7 @@
    "collected": "2026-12-01",
    "url": "https://jennysmaryland.com/specials",
    "loc": [
-    87
+    86
    ],
    "geo": "store"
   },
@@ -10351,7 +10143,7 @@
    "collected": "2026-12-01",
    "url": "https://jennysmaryland.com/specials",
    "loc": [
-    87
+    86
    ],
    "geo": "store"
   },
@@ -10369,7 +10161,7 @@
    "collected": "2026-12-01",
    "url": "https://jennysmaryland.com/specials",
    "loc": [
-    87
+    86
    ],
    "geo": "store"
   },
@@ -10387,7 +10179,7 @@
    "collected": "2026-12-01",
    "url": "https://jennysmaryland.com/specials",
    "loc": [
-    87
+    86
    ],
    "geo": "store"
   },
@@ -10569,9 +10361,9 @@
    "collected": "2026-12-01",
    "url": "https://greentruckfarm.com/specials/",
    "loc": [
+    87,
     88,
-    89,
-    90
+    89
    ],
    "geo": "store"
   },
@@ -10593,9 +10385,9 @@
    "collected": "2026-12-01",
    "url": "https://greentruckfarm.com/specials/",
    "loc": [
+    87,
     88,
-    89,
-    90
+    89
    ],
    "geo": "store"
   },
@@ -10617,9 +10409,9 @@
    "collected": "2026-12-01",
    "url": "https://greentruckfarm.com/specials/",
    "loc": [
+    87,
     88,
-    89,
-    90
+    89
    ],
    "geo": "store"
   },
@@ -10637,6 +10429,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10651,8 +10444,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10670,6 +10462,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10684,8 +10477,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10703,6 +10495,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10717,8 +10510,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10736,6 +10528,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10750,8 +10543,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10769,6 +10561,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10783,8 +10576,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10802,6 +10594,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10816,8 +10609,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10835,6 +10627,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10849,8 +10642,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10868,6 +10660,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10882,8 +10675,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10901,6 +10693,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10915,8 +10708,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10934,6 +10726,7 @@
    "collected": "2026-12-01",
    "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    90,
     91,
     92,
     93,
@@ -10948,8 +10741,7 @@
     102,
     103,
     104,
-    105,
-    106
+    105
    ],
    "geo": "store"
   },
@@ -10969,8 +10761,8 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
@@ -10990,8 +10782,8 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
@@ -11011,8 +10803,8 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
@@ -11032,8 +10824,8 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
@@ -11053,8 +10845,8 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
@@ -11074,8 +10866,8 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
@@ -11095,8 +10887,8 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
@@ -11116,29 +10908,8 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Codes",
-   "store": "Codes (Missouri stores)",
-   "city": "Kansas City",
-   "cities": [
-    "Kansas City"
-   ],
-   "state": "MO",
-   "deal": "100mg Rosin/100mg Ratio Rosin/300mg Rosin Gummies | B2 Get 20% Off Each; B3 Get 30% Off Each (Mix and Match)",
-   "valid": "december 1",
-   "until": "2026-12-01",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://codesdispensary.com/specials/",
-   "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
@@ -11158,154 +10929,31 @@
    "collected": "2026-12-01",
    "url": "https://codesdispensary.com/specials/",
    "loc": [
-    107,
-    108
+    106,
+    107
    ],
    "geo": "store"
   },
   {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
+   "chain": "Codes",
+   "store": "Codes (Missouri stores)",
+   "city": "Kansas City",
+   "cities": [
+    "Kansas City"
+   ],
    "state": "MO",
-   "deal": "Free gifts with qualifying orders. While supplies last.",
+   "deal": "CODES: 1g GO Block AIO | 3 for $119",
    "valid": "",
    "until": "",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "Everyday Deals: 30% off first 3 visits for first time",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "Everyday Deals: 30% off Proper branded products*",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "Everyday Deals: 20% off non-Proper branded products",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "15% off everyday",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "22% off everyday",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "20% Off for MO Medical Marijuana cardholders every Monday",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "10% off everyday to customers wearing Proper merch*",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Proper Cannabis",
-   "store": "Proper Cannabis (all locations)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "Get 30% Off Your First 3 Visits*",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://propercannabis.com/specials",
-   "loc": [],
-   "geo": "statewide"
+   "url": "https://codesdispensary.com/specials/",
+   "loc": [
+    106,
+    107
+   ],
+   "geo": "store"
   },
   {
    "chain": "Star Buds",
@@ -11323,7 +10971,7 @@
    "collected": "2026-12-01",
    "url": "https://www.starbuds.us/oxford",
    "loc": [
-    109
+    108
    ],
    "geo": "city"
   },
@@ -11343,7 +10991,7 @@
    "collected": "2026-12-01",
    "url": "https://www.starbuds.us/oxford",
    "loc": [
-    109
+    108
    ],
    "geo": "city"
   },
@@ -11363,7 +11011,7 @@
    "collected": "2026-12-01",
    "url": "https://www.starbuds.us/oxford",
    "loc": [
-    109
+    108
    ],
    "geo": "city"
   },
@@ -11383,7 +11031,7 @@
    "collected": "2026-12-01",
    "url": "https://www.starbuds.us/oxford",
    "loc": [
-    109
+    108
    ],
    "geo": "city"
   },
@@ -11403,7 +11051,7 @@
    "collected": "2026-12-01",
    "url": "https://www.starbuds.us/oxford",
    "loc": [
-    109
+    108
    ],
    "geo": "city"
   },
@@ -11423,7 +11071,7 @@
    "collected": "2026-12-01",
    "url": "https://www.starbuds.us/oxford",
    "loc": [
-    109
+    108
    ],
    "geo": "city"
   },
@@ -11441,6 +11089,7 @@
    "collected": "2026-12-01",
    "url": "https://www.hi-line.co/daily-deals/",
    "loc": [
+    109,
     110,
     111,
     112,
@@ -11449,8 +11098,7 @@
     115,
     116,
     117,
-    118,
-    119
+    118
    ],
    "geo": "store"
   },
@@ -11468,6 +11116,7 @@
    "collected": "2026-12-01",
    "url": "https://www.hi-line.co/daily-deals/",
    "loc": [
+    109,
     110,
     111,
     112,
@@ -11476,8 +11125,7 @@
     115,
     116,
     117,
-    118,
-    119
+    118
    ],
    "geo": "store"
   },
@@ -11495,6 +11143,7 @@
    "collected": "2026-12-01",
    "url": "https://www.hi-line.co/daily-deals/",
    "loc": [
+    109,
     110,
     111,
     112,
@@ -11503,8 +11152,7 @@
     115,
     116,
     117,
-    118,
-    119
+    118
    ],
    "geo": "store"
   },
@@ -11525,8 +11173,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11547,8 +11195,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11569,8 +11217,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11591,8 +11239,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11613,8 +11261,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11635,8 +11283,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11657,8 +11305,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11679,8 +11327,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11701,8 +11349,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11723,8 +11371,8 @@
    "collected": "2026-12-01",
    "url": "https://www.missionmountainorganics.com/deals",
    "loc": [
-    120,
-    121
+    119,
+    120
    ],
    "geo": "store"
   },
@@ -11744,7 +11392,7 @@
    "collected": "2026-12-01",
    "url": "https://www.spark1mt.com/deals",
    "loc": [
-    122
+    121
    ],
    "geo": "store"
   },
@@ -11764,7 +11412,7 @@
    "collected": "2026-12-01",
    "url": "https://www.spark1mt.com/deals",
    "loc": [
-    122
+    121
    ],
    "geo": "store"
   },
@@ -11784,7 +11432,7 @@
    "collected": "2026-12-01",
    "url": "https://www.spark1mt.com/deals",
    "loc": [
-    122
+    121
    ],
    "geo": "store"
   },
@@ -11804,7 +11452,7 @@
    "collected": "2026-12-01",
    "url": "https://www.spark1mt.com/deals",
    "loc": [
-    122
+    121
    ],
    "geo": "store"
   },
@@ -11824,7 +11472,7 @@
    "collected": "2026-12-01",
    "url": "https://www.spark1mt.com/deals",
    "loc": [
-    122
+    121
    ],
    "geo": "store"
   },
@@ -11844,7 +11492,7 @@
    "collected": "2026-12-01",
    "url": "https://www.spark1mt.com/deals",
    "loc": [
-    122
+    121
    ],
    "geo": "store"
   },
@@ -11864,57 +11512,9 @@
    "collected": "2026-12-01",
    "url": "https://www.spark1mt.com/deals",
    "loc": [
-    122
+    121
    ],
    "geo": "store"
-  },
-  {
-   "chain": "Top Shelf Botanicals",
-   "store": "Top Shelf Botanicals",
-   "city": "Bozeman \u00b7 Great Falls \u00b7 Helena",
-   "cities": [
-    "Bozeman",
-    "Great Falls",
-    "Helena"
-   ],
-   "state": "MT",
-   "deal": "At Top Shelf Botanicals, veterans receive 25% off every product, every day, at every location. Bring a valid military or veteran ID to checkout to receive your discount.",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://topshelfbotanicals.com/daily-deals/",
-   "loc": [
-    123,
-    124,
-    125
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "Top Shelf Botanicals",
-   "store": "Top Shelf Botanicals",
-   "city": "Bozeman \u00b7 Great Falls \u00b7 Helena",
-   "cities": [
-    "Bozeman",
-    "Great Falls",
-    "Helena"
-   ],
-   "state": "MT",
-   "deal": "As a thank you for your service, veterans receive 25% off whenever they shop at Top Shelf Botanicals. There\u2019s no need to wait for a particular weekday to save.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://topshelfbotanicals.com/daily-deals/",
-   "loc": [
-    123,
-    124,
-    125
-   ],
-   "geo": "city"
   },
   {
    "chain": "Earth & Ivy",
@@ -11933,8 +11533,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -11955,8 +11555,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -11977,8 +11577,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -11999,8 +11599,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -12021,8 +11621,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -12043,8 +11643,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -12065,8 +11665,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -12087,8 +11687,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -12109,8 +11709,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -12131,8 +11731,8 @@
    "collected": "2026-12-01",
    "url": "https://earthandivy.co/discounts/",
    "loc": [
-    126,
-    127
+    122,
+    123
    ],
    "geo": "store"
   },
@@ -12152,7 +11752,7 @@
    "collected": "2026-12-01",
    "url": "https://valleywellnessnj.com/",
    "loc": [
-    128
+    124
    ],
    "geo": "city"
   },
@@ -12172,7 +11772,7 @@
    "collected": "2026-12-01",
    "url": "https://1upabq.com/deals-/-specials",
    "loc": [
-    129
+    125
    ],
    "geo": "store"
   },
@@ -12192,7 +11792,7 @@
    "collected": "2026-12-01",
    "url": "https://1upabq.com/deals-/-specials",
    "loc": [
-    129
+    125
    ],
    "geo": "store"
   },
@@ -12212,7 +11812,7 @@
    "collected": "2026-12-01",
    "url": "https://1upabq.com/deals-/-specials",
    "loc": [
-    129
+    125
    ],
    "geo": "store"
   },
@@ -12232,7 +11832,7 @@
    "collected": "2026-12-01",
    "url": "https://1upabq.com/deals-/-specials",
    "loc": [
-    129
+    125
    ],
    "geo": "store"
   },
@@ -12252,7 +11852,7 @@
    "collected": "2026-12-01",
    "url": "https://1upabq.com/deals-/-specials",
    "loc": [
-    129
+    125
    ],
    "geo": "store"
   },
@@ -12272,7 +11872,7 @@
    "collected": "2026-12-01",
    "url": "https://1upabq.com/deals-/-specials",
    "loc": [
-    129
+    125
    ],
    "geo": "store"
   },
@@ -12292,7 +11892,7 @@
    "collected": "2026-12-01",
    "url": "https://1upabq.com/deals-/-specials",
    "loc": [
-    129
+    125
    ],
    "geo": "store"
   },
@@ -12312,7 +11912,27 @@
    "collected": "2026-12-01",
    "url": "https://1upabq.com/deals-/-specials",
    "loc": [
-    129
+    125
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Planet 13",
+   "store": "Planet 13 Las Vegas",
+   "city": "Las Vegas",
+   "cities": [
+    "Las Vegas"
+   ],
+   "state": "NV",
+   "deal": "38% off the menu price, for Nevada residents, online orders only",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-01",
+   "url": "https://planet13.com/deals",
+   "loc": [
+    126
    ],
    "geo": "store"
   },
@@ -12332,7 +11952,7 @@
    "collected": "2026-12-01",
    "url": "https://planet13.com/deals",
    "loc": [
-    130
+    126
    ],
    "geo": "store"
   },
@@ -12352,27 +11972,7 @@
    "collected": "2026-12-01",
    "url": "https://planet13.com/deals",
    "loc": [
-    130
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Planet 13",
-   "store": "Planet 13 Las Vegas",
-   "city": "Las Vegas",
-   "cities": [
-    "Las Vegas"
-   ],
-   "state": "NV",
-   "deal": "2 for $45 3.5g's (Medizin & Range) Mix & Match *Locals Only",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://planet13.com/deals",
-   "loc": [
-    130
+    126
    ],
    "geo": "store"
   },
@@ -12392,7 +11992,27 @@
    "collected": "2026-12-01",
    "url": "https://planet13.com/deals",
    "loc": [
-    130
+    126
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Planet 13",
+   "store": "Planet 13 Las Vegas",
+   "city": "Las Vegas",
+   "cities": [
+    "Las Vegas"
+   ],
+   "state": "NV",
+   "deal": "2 for $45 3.5g's (Medizin & Range) Mix & Match *Locals Only",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-01",
+   "url": "https://planet13.com/deals",
+   "loc": [
+    126
    ],
    "geo": "store"
   },
@@ -12412,7 +12032,7 @@
    "collected": "2026-12-01",
    "url": "https://planet13.com/deals",
    "loc": [
-    130
+    126
    ],
    "geo": "store"
   },
@@ -12432,7 +12052,7 @@
    "collected": "2026-12-01",
    "url": "https://planet13.com/deals",
    "loc": [
-    130
+    126
    ],
    "geo": "store"
   },
@@ -12452,7 +12072,7 @@
    "collected": "2026-12-01",
    "url": "https://planet13.com/deals",
    "loc": [
-    130
+    126
    ],
    "geo": "store"
   },
@@ -12472,7 +12092,7 @@
    "collected": "2026-12-01",
    "url": "https://planet13.com/deals",
    "loc": [
-    130
+    126
    ],
    "geo": "store"
   },
@@ -12492,27 +12112,7 @@
    "collected": "2026-12-01",
    "url": "https://planet13.com/deals",
    "loc": [
-    130
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Planet 13",
-   "store": "Planet 13 Las Vegas",
-   "city": "Las Vegas",
-   "cities": [
-    "Las Vegas"
-   ],
-   "state": "NV",
-   "deal": "2 for $45.5g Live Rosin (Khalifa Kush) *Khalifa Kush",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://planet13.com/deals",
-   "loc": [
-    130
+    126
    ],
    "geo": "store"
   },
@@ -12532,7 +12132,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12552,7 +12152,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12572,7 +12172,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12592,7 +12192,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12612,7 +12212,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12632,7 +12232,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12652,7 +12252,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12672,7 +12272,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12692,7 +12292,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12712,7 +12312,7 @@
    "collected": "2026-12-01",
    "url": "https://inyolasvegas.com/deals",
    "loc": [
-    131
+    127
    ],
    "geo": "city"
   },
@@ -12732,7 +12332,7 @@
    "collected": "2026-12-01",
    "url": "https://greengeniusnyc.com/deals/",
    "loc": [
-    132
+    128
    ],
    "geo": "store"
   },
@@ -12752,7 +12352,7 @@
    "collected": "2026-12-01",
    "url": "https://greengeniusnyc.com/deals/",
    "loc": [
-    132
+    128
    ],
    "geo": "store"
   },
@@ -12772,7 +12372,7 @@
    "collected": "2026-12-01",
    "url": "https://greengeniusnyc.com/deals/",
    "loc": [
-    132
+    128
    ],
    "geo": "store"
   },
@@ -12792,7 +12392,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12812,7 +12412,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12832,7 +12432,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12852,7 +12452,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12872,7 +12472,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12892,7 +12492,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12912,7 +12512,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12932,7 +12532,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12952,7 +12552,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12972,7 +12572,7 @@
    "collected": "2026-12-01",
    "url": "https://hwcannabis.co/deals/broadway/",
    "loc": [
-    133
+    129
    ],
    "geo": "city"
   },
@@ -12990,12 +12590,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13013,12 +12613,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13036,12 +12636,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13059,12 +12659,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13082,12 +12682,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13105,12 +12705,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13128,12 +12728,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13151,12 +12751,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13174,12 +12774,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13197,12 +12797,12 @@
    "collected": "2026-12-01",
    "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
    "loc": [
+    130,
+    131,
+    132,
+    133,
     134,
-    135,
-    136,
-    137,
-    138,
-    139
+    135
    ],
    "geo": "store"
   },
@@ -13224,9 +12824,9 @@
    "collected": "2026-12-01",
    "url": "https://pureohiowellness.com/",
    "loc": [
-    140,
-    141,
-    142
+    136,
+    137,
+    138
    ],
    "geo": "store"
   },
@@ -13248,9 +12848,9 @@
    "collected": "2026-12-01",
    "url": "https://pureohiowellness.com/",
    "loc": [
-    140,
-    141,
-    142
+    136,
+    137,
+    138
    ],
    "geo": "store"
   },
@@ -13272,9 +12872,9 @@
    "collected": "2026-12-01",
    "url": "https://pureohiowellness.com/",
    "loc": [
-    140,
-    141,
-    142
+    136,
+    137,
+    138
    ],
    "geo": "store"
   },
@@ -13296,219 +12896,9 @@
    "collected": "2026-12-01",
    "url": "https://pureohiowellness.com/",
    "loc": [
-    140,
-    141,
-    142
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Early Bird Special (9\u201310 AM daily) \u2013 20% off all pre-rolls.",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Monday \u2013 20% off all vape cartridges + 30% off Mule Extracts.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Tuesday \u2013 20% off all edibles.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Thursday \u2013 30% off top-shelf flower.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Saturday \u2013 20% off all products + 40% off Wyld & Good Tide.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Sunday \u2013 20% off all products + 40% off Wyld & Good Tide.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Monday \u2013 20% off vape cartridges + 30% off Mule Extracts.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Wednesday \u2013 20% off all topicals + 20% off Sticks + Cabana pre-rolls",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Friday \u2013 30% off all dabbables & FFE + 40% off Wyld & Good Tide.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "store": "Bridge City Collective",
-   "city": "Portland",
-   "cities": [
-    "Portland"
-   ],
-   "state": "OR",
-   "deal": "Shoppers can save every day, with offers like 20% off pre-rolls from 9\u201310 AM, 20% off edibles on Tuesdays, 30% off top-shelf flower on Thursdays, and weekend-wide discounts on Wyld and Good Tide.",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-01",
-   "url": "https://bridgecitycollective.com/deals",
-   "loc": [
-    143,
-    144
+    136,
+    137,
+    138
    ],
    "geo": "store"
   },
@@ -13533,12 +12923,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13563,12 +12953,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13593,12 +12983,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13623,12 +13013,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13653,12 +13043,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13683,12 +13073,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13713,12 +13103,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13743,12 +13133,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13773,12 +13163,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13803,12 +13193,12 @@
    "collected": "2026-12-01",
    "url": "https://vytaloptions.com/weekly-deals/",
    "loc": [
-    145,
-    146,
-    147,
-    148,
-    149,
-    150
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
    ],
    "geo": "store"
   },
@@ -13828,7 +13218,7 @@
    "collected": "2026-12-01",
    "url": "https://slatercenter.com/",
    "loc": [
-    151
+    145
    ],
    "geo": "store"
   },
@@ -13848,7 +13238,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.cannacaresf.com/stores/cannacare-sioux-falls",
    "loc": [
-    152
+    146
    ],
    "geo": "city"
   },
@@ -13868,7 +13258,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.cannacaresf.com/stores/cannacare-sioux-falls",
    "loc": [
-    152
+    146
    ],
    "geo": "city"
   },
@@ -13888,7 +13278,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.cannacaresf.com/stores/cannacare-sioux-falls",
    "loc": [
-    152
+    146
    ],
    "geo": "city"
   },
@@ -13908,7 +13298,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.cannacaresf.com/stores/cannacare-sioux-falls",
    "loc": [
-    152
+    146
    ],
    "geo": "city"
   },
@@ -13928,7 +13318,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.cannacaresf.com/stores/cannacare-sioux-falls",
    "loc": [
-    152
+    146
    ],
    "geo": "city"
   },
@@ -13948,7 +13338,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.cannacaresf.com/stores/cannacare-sioux-falls",
    "loc": [
-    152
+    146
    ],
    "geo": "city"
   },
@@ -13968,7 +13358,7 @@
    "collected": "2026-12-01",
    "url": "https://shop.cannacaresf.com/stores/cannacare-sioux-falls",
    "loc": [
-    152
+    146
    ],
    "geo": "city"
   },
@@ -13988,7 +13378,7 @@
    "collected": "2026-12-01",
    "url": "https://zenleafdispensaries.com/locations/norfolk/menu/medical/menu",
    "loc": [
-    153
+    147
    ],
    "geo": "store"
   },
@@ -14008,7 +13398,7 @@
    "collected": "2026-12-01",
    "url": "https://zenleafdispensaries.com/locations/norfolk/menu/medical/menu",
    "loc": [
-    153
+    147
    ],
    "geo": "store"
   },
@@ -14028,7 +13418,7 @@
    "collected": "2026-12-01",
    "url": "https://zenleafdispensaries.com/locations/norfolk/menu/medical/menu",
    "loc": [
-    153
+    147
    ],
    "geo": "store"
   },
@@ -14048,7 +13438,7 @@
    "collected": "2026-12-01",
    "url": "https://zenleafdispensaries.com/locations/norfolk/menu/medical/menu",
    "loc": [
-    153
+    147
    ],
    "geo": "store"
   },
@@ -14068,7 +13458,7 @@
    "collected": "2026-12-01",
    "url": "https://www.craftcannabis.com/deals",
    "loc": [
-    154
+    148
    ],
    "geo": "store"
   },
@@ -14090,9 +13480,9 @@
    "collected": "2026-12-01",
    "url": "https://kaleafa.com/deals",
    "loc": [
-    155,
-    156,
-    157
+    149,
+    150,
+    151
    ],
    "geo": "store"
   },
@@ -14112,7 +13502,7 @@
    "collected": "2026-12-01",
    "url": "https://kaleafa.com/deals",
    "loc": [
-    155
+    149
    ],
    "geo": "store"
   },
@@ -14132,7 +13522,7 @@
    "collected": "2026-12-01",
    "url": "https://kaleafa.com/deals",
    "loc": [
-    155
+    149
    ],
    "geo": "store"
   },
@@ -14152,7 +13542,7 @@
    "collected": "2026-12-01",
    "url": "https://kaleafa.com/deals",
    "loc": [
-    155
+    149
    ],
    "geo": "store"
   },
@@ -14172,7 +13562,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14192,7 +13582,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14212,7 +13602,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14232,7 +13622,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14252,7 +13642,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14272,7 +13662,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14292,7 +13682,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14312,7 +13702,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14332,7 +13722,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14352,7 +13742,7 @@
    "collected": "2026-12-01",
    "url": "https://marymart.com/deals",
    "loc": [
-    158
+    152
    ],
    "geo": "store"
   },
@@ -14372,7 +13762,7 @@
    "collected": "2026-12-01",
    "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
    "loc": [
-    159
+    153
    ],
    "geo": "store"
   },
@@ -14392,7 +13782,7 @@
    "collected": "2026-12-01",
    "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
    "loc": [
-    159
+    153
    ],
    "geo": "store"
   },
@@ -14412,7 +13802,7 @@
    "collected": "2026-12-01",
    "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
    "loc": [
-    159
+    153
    ],
    "geo": "store"
   },
@@ -14432,7 +13822,7 @@
    "collected": "2026-12-01",
    "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
    "loc": [
-    159
+    153
    ],
    "geo": "store"
   }
@@ -14686,16 +14076,6 @@
    "state": "MI",
    "lat": 41.79,
    "lon": -86.74,
-   "precision": "city"
-  },
-  {
-   "chain": "Wayne Releaf",
-   "name": "Wayne Releaf",
-   "addr": "",
-   "city": "Detroit",
-   "state": "MI",
-   "lat": 42.38,
-   "lon": -83.1,
    "precision": "city"
   },
   {
@@ -15669,36 +15049,6 @@
    "precision": "address"
   },
   {
-   "chain": "Top Shelf Botanicals",
-   "name": "Top Shelf Botanicals Bozeman",
-   "addr": "",
-   "city": "Bozeman",
-   "state": "MT",
-   "lat": 45.68,
-   "lon": -111.05,
-   "precision": "city"
-  },
-  {
-   "chain": "Top Shelf Botanicals",
-   "name": "Top Shelf Botanicals Great Falls",
-   "addr": "",
-   "city": "Great Falls",
-   "state": "MT",
-   "lat": 47.5,
-   "lon": -111.3,
-   "precision": "city"
-  },
-  {
-   "chain": "Top Shelf Botanicals",
-   "name": "Top Shelf Botanicals Helena",
-   "addr": "",
-   "city": "Helena",
-   "state": "MT",
-   "lat": 46.6,
-   "lon": -112.02,
-   "precision": "city"
-  },
-  {
    "chain": "Earth & Ivy",
    "name": "Earth & Ivy New Brunswick",
    "addr": "355 George St",
@@ -15869,26 +15219,6 @@
    "precision": "address"
   },
   {
-   "chain": "Bridge City Collective",
-   "name": "Bridge City Collective Portland",
-   "addr": "215 SE Grand Ave",
-   "city": "Portland",
-   "state": "OR",
-   "lat": 45.52136,
-   "lon": -122.6608,
-   "precision": "address"
-  },
-  {
-   "chain": "Bridge City Collective",
-   "name": "Bridge City Collective Portland",
-   "addr": "4312 N. Williams Ave",
-   "city": "Portland",
-   "state": "OR",
-   "lat": 45.55469,
-   "lon": -122.66667,
-   "precision": "address"
-  },
-  {
    "chain": "Vytal Options",
    "name": "Vytal Options Harrisburg",
    "addr": "4711 Queen Ave, #101",
@@ -16040,12 +15370,12 @@
   }
  ],
  "geo": {
-  "locations": 160,
-  "store_points": 132,
-  "city_points": 28,
-  "deals_store": 451,
-  "deals_city": 115,
-  "deals_statewide": 40
+  "locations": 154,
+  "store_points": 130,
+  "city_points": 24,
+  "deals_store": 441,
+  "deals_city": 103,
+  "deals_statewide": 31
  },
  "geo_note": "Store addresses come from each chain's own site and were geocoded with the US Census Bureau geocoder (OpenStreetMap Nominatim as a fallback). 'city' locations are the city centre where the exact store address isn't known. Distances are worked out in your browser; your location stays on your device.",
  "state_note": "Nebraska has a medical law but no operating dispensaries yet, so it is not listed. Georgia (low-THC oil) and Texas (TCUP) are limited medical programs.",
@@ -16056,5 +15386,5 @@
   "note": "Paid placement slot (not live). Sponsored deals will always be labeled and kept separate from, never ranked above, the free list."
  },
  "disclaimer": "21+ only. For adults 21 and older (or registered medical patients). Deals change often and can differ by store: always confirm with the store before you go. Listed from each dispensary's own public page; not an endorsement.",
- "generated": "2026-12-01 12:46 EST"
+ "generated": "2026-12-01 18:46 EST"
 }
