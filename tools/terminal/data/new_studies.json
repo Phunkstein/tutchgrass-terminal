@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02 00:45 EST",
+ "generated": "2026-12-02 05:45 EST",
  "window": {
   "start": "2026-11-02",
   "end": "2026-12-02",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "e3ca6b9531e82383",
+ "fingerprint": "16ea9a6f1021240a",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -67,6 +67,7 @@
    "42997636"
   ],
   "pain": [
+   "43120678",
    "43118890",
    "43064628",
    "43061767",
@@ -142,12 +143,12 @@
  },
  "pubmed_counts": {
   "sleep": 27,
-  "pain": 28,
-  "anxiety": 42,
+  "pain": 29,
+  "anxiety": 43,
   "mood": 48,
   "ptsd": 12,
   "arthritis": 4,
-  "inflammation": 13,
+  "inflammation": 14,
   "nausea": 11,
   "appetite": 4,
   "focus": 12,
@@ -159,7 +160,7 @@
  },
  "newest": {
   "sleep": "2026-12-01",
-  "pain": "2026-12-01",
+  "pain": "2026-12-02",
   "anxiety": "2026-11-25",
   "mood": "2026-11-27",
   "ptsd": "2026-11-28",
@@ -175,6 +176,26 @@
   "ibd": "2026-11-28"
  },
  "papers": [
+  {
+   "pmid": "43120678",
+   "title": "A peripherally restricted cannabinoid 1 receptor agonist alleviates pain hypersensitivity without evidence of conditioned reward or reinstatement of opioid drug-seeking.",
+   "journal": "J Psychopharmacol",
+   "date": "2026-12-02",
+   "pubdate": "2026-12-01",
+   "first_author": "Severino et al.",
+   "doi": "10.1177/02698811261504428",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "Mice who had learned to self-administer fentanyl and went through extinction training did not reinstate drug-seeking behavior when administered PrNMI.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120678/",
+   "conditions": [
+    "pain"
+   ]
+  },
   {
    "pmid": "43117019",
    "title": "Can passive smartphone sensors predict alcohol or cannabis use in body dysmorphic disorder? A machine learning study with multiple validation frameworks.",
@@ -448,7 +469,7 @@
    "grade": "obs",
    "grade_label": "Observational",
    "plain": {
-    "did": "Researchers looked at data on 441 people (nobody was assigned a treatment).",
+    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
     "found": "Elevated third trimester insomnia symptoms among pregnant women using cannabis compared to women who did not use cannabis suggest a potential trimester-sensitive association.",
     "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
    },
