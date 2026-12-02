@@ -1,8 +1,8 @@
 {
  "agent": "news-wire",
  "about": "Items the News Wire saw for the first time in the last 48 hours, newest first. first_seen = when our 5-minute check first saw it; published = the feed's own pubDate. Older stories that a feed re-surfaces are not listed.",
- "generated": "2026-12-02T08:48:14-0500",
- "generated_ts": 1796219294,
+ "generated": "2026-12-02T09:23:22-0500",
+ "generated_ts": 1796221402,
  "window_hours": 48,
  "check_every_minutes": 5,
  "sources": [
@@ -13,8 +13,8 @@
   },
   {
    "source": "MJBizDaily",
-   "status": "ok",
-   "items": 30
+   "status": "unavailable",
+   "items": 0
   },
   {
    "source": "New Cannabis Ventures",
@@ -28,8 +28,8 @@
   },
   {
    "source": "StratCann (Canada)",
-   "status": "ok",
-   "items": 12
+   "status": "unavailable",
+   "items": 0
   },
   {
    "source": "Google News: intl cannabis",
@@ -39,6 +39,22 @@
  ],
  "new_this_run": 1,
  "items": [
+  {
+   "id": "bipartisanpennsylvanialawmakersannouncenewmarijuanabillsfor2",
+   "title": "Bipartisan Pennsylvania Lawmakers Announce New Marijuana Bills For 2027",
+   "link": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-new-marijuana-bills-for-2027/",
+   "source": "Marijuana Moment",
+   "category": "US federal",
+   "is_law": true,
+   "states": [
+    "New",
+    "Pennsylvania"
+   ],
+   "published": "2026-12-02T09:21:05-0500",
+   "published_ts": 1796221265.0,
+   "first_seen": "2026-12-02T09:23:22-0500",
+   "first_seen_ts": 1796221402
+  },
   {
    "id": "newenforcementpowersinontariotargetunlicensedcannabisoperati",
    "title": "New Enforcement Powers in Ontario Target Unlicensed Cannabis Operations",
@@ -395,21 +411,6 @@
    "published_ts": 1796054904.0,
    "first_seen": "2026-11-30T11:13:14-0500",
    "first_seen_ts": 1796055194
-  },
-  {
-   "id": "indianasenatorpreviewsbilltolegalizemedicalmarijuanain2027",
-   "title": "Indiana Senator Previews Bill To Legalize Medical Marijuana In 2027",
-   "link": "https://www.marijuanamoment.net/indiana-senator-previews-bill-to-legalize-medical-marijuana-in-2027/",
-   "source": "Marijuana Moment",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "Indiana"
-   ],
-   "published": "2026-11-30T09:08:12-0500",
-   "published_ts": 1796047692.0,
-   "first_seen": "2026-11-30T09:13:15-0500",
-   "first_seen_ts": 1796047995
   }
  ]
 }
