@@ -20,8 +20,8 @@
   {
    "source": "MJBizDaily",
    "url": "https://mjbizdaily.com/feed/",
-   "status": "ok",
-   "items": 30
+   "status": "unavailable",
+   "error": "not well-formed (invalid token): line 1, column 1341"
   },
   {
    "source": "New Cannabis Ventures",
@@ -38,8 +38,8 @@
   {
    "source": "StratCann (Canada)",
    "url": "https://stratcann.com/feed/",
-   "status": "ok",
-   "items": 12
+   "status": "unavailable",
+   "error": "not well-formed (invalid token): line 1, column 1341"
   },
   {
    "source": "Google News: intl cannabis",
@@ -67,6 +67,19 @@
    ],
    "preclinical": false,
    "url": "https://pubmed.ncbi.nlm.nih.gov/43056870/"
+  },
+  {
+   "track": "medical",
+   "pmid": "43130552",
+   "title": "Association of Cannabis Use Frequency with Subsequent Depressive Symptoms Among Young Adults.",
+   "journal": "Am J Epidemiol",
+   "year": "2026",
+   "first_author": "Walsh et al.",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "preclinical": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130552/"
   },
   {
    "track": "medical",
@@ -120,19 +133,6 @@
    ],
    "preclinical": false,
    "url": "https://pubmed.ncbi.nlm.nih.gov/43126568/"
-  },
-  {
-   "track": "medical",
-   "pmid": "43125723",
-   "title": "Oral cannabidiol reduces the minimum alveolar concentration of sevoflurane in New Zealand White rabbits.",
-   "journal": "Am J Vet Res",
-   "year": "2026",
-   "first_author": "Amalfitano et al.",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "preclinical": false,
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43125723/"
   }
  ],
  "papers_cultivation": [
@@ -258,6 +258,19 @@
  "news_us": [
   {
    "source": "Marijuana Moment",
+   "title": "Florida Attorney General Sues Major Marijuana Companies Over Alleged \u2018Deceptive\u2019 Marketing Tactics",
+   "link": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics/",
+   "summary": "\u201cDefendants promote a pernicious message of therapeutic benefit and safety to the population most at risk from its harms.\u201d By Mitch Perry, Florida Phoenix Florida Attorney General James Uthmeier (R) has filed a lawsuit against some of Florida\u2019s biggest medical",
+   "ts": 1796316176.0,
+   "date": "2026-12-03 11:42",
+   "category": "US states",
+   "is_law": true,
+   "states": [
+    "Florida"
+   ]
+  },
+  {
+   "source": "Marijuana Moment",
    "title": "Congress Is About To Take Away The CBD Products My Family Uses To Treat Alzheimer\u2019s And Seizures (Op-Ed)",
    "link": "https://www.marijuanamoment.net/congress-is-about-to-take-away-the-cbd-products-my-family-uses-to-treat-alzheimers-and-seizures-op-ed/",
    "summary": "\u201cCaregiving is already hard enough. Families shouldn\u2019t have to fight their own government to preserve access to options that help them navigate it.\u201d By Chela Fiorini, Coach Chela CannaGuides People think California is the land of cannabis access. I wish that m",
@@ -303,65 +316,6 @@
    "category": "US federal",
    "is_law": true,
    "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Feds defend Medicare hemp CBD program in court (Newsletter: December 2, 2026)",
-   "link": "https://www.marijuanamoment.net/feds-defend-medicare-hemp-cbd-program-in-court-newsletter-december-2-2026/",
-   "summary": "Marijuana company petitions for hospital protections; Schumer\u2019s cannabis record; Hemp farmers urge Congress to delay ban; DEA rescheduling op-ed Subscribe to receive Marijuana Moment\u2019s newsletter in your inbox every weekday morning. It\u2019s the best way to make s",
-   "ts": 1796209962.0,
-   "date": "2026-12-02 06:12",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "MJBizDaily",
-   "title": "Indiana MMJ push gains bipartisan support ahead of 2027",
-   "link": "https://mjbizdaily.com/indiana-mmj-push-gains-bipartisan-support-ahead-of-2027/619369/",
-   "summary": "A Democrat and a Republican are each drafting Indiana medical cannabis bills, but the GOP still controls both chambers. Indiana MMJ push gains bipartisan support ahead of 2027 is a post from: MJBizDaily: Financial, Legal & Cannabusiness news for cannabis entre",
-   "ts": 1795658057.0,
-   "date": "2026-11-25 20:54",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "Indiana"
-   ]
-  },
-  {
-   "source": "MJBizDaily",
-   "title": "US cannabis retail licenses post largest quarterly gain in two years",
-   "link": "https://mjbizdaily.com/news/us-cannabis-retail-licenses-post-largest-quarterly-gain-in-two-years/619343/",
-   "summary": "Retail added 205 active cannabis licenses in Q3 as cultivation shed 322. Active licenses fell just 0.4%, the smallest drop in eight quarters. US cannabis retail licenses post largest quarterly gain in two years is a post from: MJBizDaily: Financial, Legal & Ca",
-   "ts": 1795569005.0,
-   "date": "2026-11-24 20:10",
-   "category": "Industry",
-   "is_law": true,
-   "states": []
-  },
-  {
-   "source": "MJBizDaily",
-   "title": "The smell test: Class-action lawsuit against California cannabis cultivator goes to trial",
-   "link": "https://mjbizdaily.com/news/the-smell-test-class-action-lawsuit-against-california-cannabis-cultivator-goes-to-trial/619306/",
-   "summary": "Hundreds of local residents in Santa Barbara County will go to trial next month in a class-action lawsuit brought against cannabis cultivators over the alleged smell. The smell test: Class-action lawsuit against California cannabis cultivator goes to trial is ",
-   "ts": 1795212111.0,
-   "date": "2026-11-20 17:01",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "California"
-   ]
-  },
-  {
-   "source": "MJBizDaily",
-   "title": "What cannabis shoppers want \u2013 and what retailers might be missing",
-   "link": "https://mjbizdaily.com/news/what-cannabis-shoppers-want-and-what-retailers-might-be-missing/619042/",
-   "summary": "True Terpenes CMO Angela Pih says flavor-forward products are winning shoppers while cannabis retail shelves lag. What cannabis shoppers want \u2013 and what retailers might be missing is a post from: MJBizDaily: Financial, Legal & Cannabusiness news for cannabis e",
-   "ts": 1795087827.0,
-   "date": "2026-11-19 06:30",
-   "category": "Industry",
-   "is_law": false,
-   "states": []
   }
  ],
  "news_intl": [
@@ -377,17 +331,6 @@
    "states": []
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "Israel Imposes Provisional Anti-Dumping Tariffs on Canadian Medical Cannabis Exports",
-   "link": "https://stratcann.com/news/israel-imposes-provisional-anti-dumping-tariffs-on-canadian-medical-cannabis-exports/",
-   "summary": "The ruling marks a major escalation in the multi-year trade dispute between Israeli domestic cultivators and Canadian exporters. The post Israel Imposes Provisional Anti-Dumping Tariffs on Canadian Medical Cannabis Exports appeared first on StratCann .",
-   "ts": 1796229669.0,
-   "date": "2026-12-02 11:41",
-   "category": "International",
-   "is_law": true,
-   "states": []
-  },
-  {
    "source": "Cannabis Health News (UK)",
    "title": "Is the randomised controlled trial the wrong yardstick for medical cannabis?",
    "link": "https://cannabishealthnews.co.uk/2026/12/02/is-the-randomised-controlled-trial-the-wrong-yardstick-for-medical-cannabis/",
@@ -399,21 +342,10 @@
    "states": []
   },
   {
-   "source": "StratCann (Canada)",
-   "title": "Permanent Resident Loses Deportation Appeal over Illegal Cannabis Operation",
-   "link": "https://stratcann.com/enforcement/permanent-resident-loses-deportation-appeal-over-illegal-cannabis-operation/",
-   "summary": "A foreign national who was arrested in Ontario for cultivating more than four cannabis plants in a dwelling was denied a stay of removal to... The post Permanent Resident Loses Deportation Appeal over Illegal Cannabis Operation appeared first on StratCann .",
-   "ts": 1796180880.0,
-   "date": "2026-12-01 22:08",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Canada Continues to Feed Surging German Demand for Medical Cannabis",
-   "link": "https://stratcann.com/news/canada-continues-to-feed-surging-german-demand-for-medical-cannabis/",
-   "summary": "Germany imported 91,845 kg of cannabis in the second quarter of 2026, up 93% year-over-year and 36% from the previous quarter. Canada was responsible for... The post Canada Continues to Feed Surging German Demand for Medical Cannabis appeared first on StratCan",
+   "source": "Google News: intl cannabis",
+   "title": "Canada Continues to Feed Surging German Demand for Medical Cannabis - StratCann",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQjgwVWd5VU1uVk1vaTc2NTNHZ3VTalFVNUtyYUpjMF8yUHV3U2hJcV9ucEZ1Z3Q5OTNWLTJWUDROQ0p0bkc3WjQwUXBET0JJSDhZYjd4cFYwM0tXZ2pCc3lKQnlmR250MXBPQkRYdGllUUdJc3hzQUxCcldQVDZNeFM0d1ZlWENuZGZYWXBxZnZvMURiYTFiMXZ5WQ?oc=5",
+   "summary": "",
    "ts": 1796159895.0,
    "date": "2026-12-01 16:18",
    "category": "International",
@@ -443,8 +375,41 @@
    "category": "International",
    "is_law": true,
    "states": []
+  },
+  {
+   "source": "Business of Cannabis (intl)",
+   "title": "Notes from a Scaling Healthcare Business: Regulation is the Engine, Not the Obstacle",
+   "link": "https://businessofcannabis.com/notes-from-a-scaling-healthcare-business-regulation-is-the-engine-not-the-obstacle/",
+   "summary": "In the third and final part of this Notes from a Scaling Health Care Business series, Graham Woodward, Chief Medical Officer at Releaf, takes Business of Cannabis through the suppliers, regulators and professional bodies behind what has become one of the UK\u2019s ",
+   "ts": 1796040272.0,
+   "date": "2026-11-30 07:04",
+   "category": "International",
+   "is_law": true,
+   "states": []
+  },
+  {
+   "source": "Cannabis Health News (UK)",
+   "title": "\u2018Don\u2019t Use Our Pain to Make Profit\u2019: Cannabis Health Symposium London \u2013 Part Two",
+   "link": "https://cannabishealthnews.co.uk/2026/11/30/dont-use-our-pain-to-make-profit-cannabis-health-symposium-london-part-two/",
+   "summary": "From the debate over cannabis and psychosis and the role of real-world evidence to gaps in women\u2019s health research and calls for better patient care, we round up the key discussions from the afternoon sessions at the 2026 Cannabis Health Symposium in London.",
+   "ts": 1796036410.0,
+   "date": "2026-11-30 06:00",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "Google News: intl cannabis",
+   "title": "UK Medical Cannabis Nursing Roles: What the CIC Proposes - Cannabis Aficionado",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN3RCRF93dHItVUpsVGl4emVfa3FaTldERW91V1JyYTRXRG95azgtYW1MSVBkTnJIRjVmOTRwMWx3X2pYdmJKWjJ5WHZhT21PcXVGc1Z2LWVZWm0xRkRyQUgxYVNHWGlEWVJkN09TY0M3OGVVM2tFZGZnZEhCaWkwQUFXWQ?oc=5",
+   "summary": "",
+   "ts": 1795848053.0,
+   "date": "2026-11-28 01:40",
+   "category": "International",
+   "is_law": false,
+   "states": []
   }
  ],
  "news_health_total": 16,
- "generated": "2026-12-03 10:45 EST"
+ "generated": "2026-12-03 11:44 EST"
 }

@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03 05:45 EST",
+ "generated": "2026-12-03 11:44 EST",
  "window": {
   "start": "2026-11-03",
   "end": "2026-12-03",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "2a828ff7aa87599d",
+ "fingerprint": "24fad6a1e210ea56",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -67,6 +67,7 @@
    "42997636"
   ],
   "pain": [
+   "43128283",
    "43120678",
    "43118890",
    "43064628",
@@ -79,15 +80,15 @@
    "43066616",
    "43086949",
    "43079676",
-   "43058948",
-   "43035804"
+   "43058948"
   ],
   "anxiety": [
    "42977215",
-   "43079000",
-   "43015371"
+   "43079000"
   ],
   "mood": [
+   "43130552",
+   "43128283",
    "43102452",
    "43079000",
    "43050331"
@@ -107,7 +108,8 @@
    "43102200",
    "42994510",
    "43033824",
-   "43031926"
+   "43031926",
+   "43129782"
   ],
   "nausea": [
    "43047344",
@@ -140,12 +142,12 @@
  },
  "pubmed_counts": {
   "sleep": 27,
-  "pain": 29,
-  "anxiety": 44,
-  "mood": 49,
+  "pain": 30,
+  "anxiety": 45,
+  "mood": 51,
   "ptsd": 12,
   "arthritis": 4,
-  "inflammation": 13,
+  "inflammation": 14,
   "nausea": 11,
   "appetite": 5,
   "focus": 13,
@@ -157,12 +159,12 @@
  },
  "newest": {
   "sleep": "2026-12-01",
-  "pain": "2026-12-02",
+  "pain": "2026-12-03",
   "anxiety": "2026-11-25",
-  "mood": "2026-11-27",
+  "mood": "2026-12-03",
   "ptsd": "2026-11-28",
   "arthritis": "2026-11-25",
-  "inflammation": "2026-11-27",
+  "inflammation": "2026-12-03",
   "nausea": "2026-11-18",
   "appetite": "2026-11-19",
   "focus": "2026-11-30",
@@ -173,6 +175,67 @@
   "ibd": "2026-11-28"
  },
  "papers": [
+  {
+   "pmid": "43128283",
+   "title": "Discovery and Optimization of Novel \u03b1-Ketoheterocycle-Based Reversible FAAH Inhibitors with Dual Antidepressant and Analgesic Activities against Depression-Pain Comorbidity.",
+   "journal": "J Med Chem",
+   "date": "2026-12-03",
+   "pubdate": "2026-12-03",
+   "first_author": "Yang et al.",
+   "doi": "10.1021/acs.jmedchem.6c03327",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "Mechanistically, it indirectly activated cannabinoid receptors, mitigated inflammation, upregulated BDNF, and induced treatment-associated changes in the mitochondrial ultrastructure. Restoring ECS function represents a promising strategy for depression-pain comorbidity.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128283/",
+   "conditions": [
+    "pain",
+    "mood"
+   ]
+  },
+  {
+   "pmid": "43130552",
+   "title": "Association of Cannabis Use Frequency with Subsequent Depressive Symptoms Among Young Adults.",
+   "journal": "Am J Epidemiol",
+   "date": "2026-12-03",
+   "pubdate": "2026-12-03",
+   "first_author": "Walsh et al.",
+   "doi": "10.1093/aje/kwag307",
+   "grade": "obs",
+   "grade_label": "Observational",
+   "plain": {
+    "did": "Researchers looked at data on 2,297 people (nobody was assigned a treatment).",
+    "found": "Daily cannabis use was associated with the onset, but not persistence, of clinically significant depressive symptoms among young adults.",
+    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130552/",
+   "conditions": [
+    "mood"
+   ]
+  },
+  {
+   "pmid": "43129782",
+   "title": "he Feasibility of Research on Inflammation and Social Determinants of Health Among LGBTQIA+ People With the All of Us Research Program.",
+   "journal": "Ann LGBTQ Public Popul Health",
+   "date": "2026-12-03",
+   "pubdate": "2026-09-01",
+   "first_author": "Sunder et al.",
+   "doi": "10.1891/LGBTQ-2025-0012",
+   "grade": "obs",
+   "grade_label": "Observational",
+   "plain": {
+    "did": "Researchers looked at data on 24,071 people (nobody was assigned a treatment).",
+    "found": "There was insufficient data availability to meaningfully interpret the interactions by cannabis use (n=21) or HIV diagnosis (n<20). This study suggested there is limited feasibility for some studies using both survey and EHR data among SGM participants in All of Us.",
+    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129782/",
+   "conditions": [
+    "inflammation"
+   ]
+  },
   {
    "pmid": "43120678",
    "title": "A peripherally restricted cannabinoid 1 receptor agonist alleviates pain hypersensitivity without evidence of conditioned reward or reinstatement of opioid drug-seeking.",
@@ -718,26 +781,6 @@
    ]
   },
   {
-   "pmid": "43035804",
-   "title": "Navigating chronic pain: a qualitative inquiry of experiences, impacts and treatments among medical cannabis patients in Pennsylvania.",
-   "journal": "J Cannabis Res",
-   "date": "2026-11-16",
-   "pubdate": "2026-08-18",
-   "first_author": "Fedorova et al.",
-   "doi": "10.1186/s42238-026-00472-2",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
-    "found": "Perceived pain relief with medical cannabis and/or in combination with other treatments varied according to cannabis forms, terpene and minor cannabinoid content and pain type.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43035804/",
-   "conditions": [
-    "pain"
-   ]
-  },
-  {
    "pmid": "43035947",
    "title": "Significant changes in circulating endocannabinoids correlate with disease severity in rheumatoid arthritis: a cross-sectional study.",
    "journal": "Rheumatology (Oxford)",
@@ -835,7 +878,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43015371/",
    "conditions": [
     "sleep",
-    "anxiety",
     "ptsd"
    ]
   },
