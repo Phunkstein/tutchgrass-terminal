@@ -1,8 +1,8 @@
 {
  "agent": "news-wire",
  "about": "Items the News Wire saw for the first time in the last 48 hours, newest first. first_seen = when our 5-minute check first saw it; published = the feed's own pubDate. Older stories that a feed re-surfaces are not listed.",
- "generated": "2026-12-03T10:28:15-0500",
- "generated_ts": 1796311695,
+ "generated": "2026-12-03T11:43:17-0500",
+ "generated_ts": 1796316197,
  "window_hours": 48,
  "check_every_minutes": 5,
  "sources": [
@@ -13,8 +13,8 @@
   },
   {
    "source": "MJBizDaily",
-   "status": "ok",
-   "items": 30
+   "status": "unavailable",
+   "items": 0
   },
   {
    "source": "New Cannabis Ventures",
@@ -28,8 +28,8 @@
   },
   {
    "source": "StratCann (Canada)",
-   "status": "ok",
-   "items": 12
+   "status": "unavailable",
+   "items": 0
   },
   {
    "source": "Google News: intl cannabis",
@@ -39,6 +39,21 @@
  ],
  "new_this_run": 1,
  "items": [
+  {
+   "id": "floridaattorneygeneralsuesmajormarijuanacompaniesoveralleged",
+   "title": "Florida Attorney General Sues Major Marijuana Companies Over Alleged \u2018Deceptive\u2019 Marketing Tactics",
+   "link": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics/",
+   "source": "Marijuana Moment",
+   "category": "US states",
+   "is_law": true,
+   "states": [
+    "Florida"
+   ],
+   "published": "2026-12-03T11:42:56-0500",
+   "published_ts": 1796316176.0,
+   "first_seen": "2026-12-03T11:43:17-0500",
+   "first_seen_ts": 1796316197
+  },
   {
    "id": "policegroupraisesconcernsaboutenforcingnewfederalbanonhempth",
    "title": "Police Group Raises Concerns About Enforcing New Federal Ban On Hemp THC Products",
@@ -436,19 +451,6 @@
    "published_ts": 1796146390.0,
    "first_seen": "2026-12-01T12:33:16-0500",
    "first_seen_ts": 1796146396
-  },
-  {
-   "id": "wherechuckschumerstandsonmarijuanaasdemocratsreelecthimtobem",
-   "title": "Where Chuck Schumer Stands On Marijuana As Democrats Reelect Him To Be Majority Leader",
-   "link": "https://www.marijuanamoment.net/where-chuck-schumer-stands-on-marijuana-as-democrats-reelect-him-to-be-majority-leader/",
-   "source": "Marijuana Moment",
-   "category": "US federal",
-   "is_law": false,
-   "states": [],
-   "published": "2026-12-01T11:03:08-0500",
-   "published_ts": 1796140988.0,
-   "first_seen": "2026-12-01T11:03:23-0500",
-   "first_seen_ts": 1796141004
   }
  ]
 }
