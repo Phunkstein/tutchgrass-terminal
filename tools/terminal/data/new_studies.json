@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04 11:45 EST",
+ "generated": "2026-12-04 17:45 EST",
  "window": {
   "start": "2026-11-04",
   "end": "2026-12-04",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "f48077dfd9a9ba66",
+ "fingerprint": "c5178a5278eed07d",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -68,6 +68,7 @@
   ],
   "pain": [
    "43136167",
+   "43137866",
    "43128283",
    "43120678",
    "43118890",
@@ -104,6 +105,7 @@
   "inflammation": [
    "43102610",
    "43102200",
+   "43121503",
    "42994510",
    "43033824",
    "43031926",
@@ -142,7 +144,7 @@
  },
  "pubmed_counts": {
   "sleep": 28,
-  "pain": 31,
+  "pain": 32,
   "anxiety": 42,
   "mood": 48,
   "ptsd": 12,
@@ -191,6 +193,26 @@
     "caveat": "Pools earlier studies. Only as strong as the studies it includes."
    },
    "url": "https://pubmed.ncbi.nlm.nih.gov/43136167/",
+   "conditions": [
+    "pain"
+   ]
+  },
+  {
+   "pmid": "43137866",
+   "title": "Cannabis, Opioids, and Chronic Non-Cancer Pain: The Temporomandibular Evidence Gap.",
+   "journal": "Curr Pain Headache Rep",
+   "date": "2026-12-04",
+   "pubdate": "2026-12-04",
+   "first_author": "Metello Neves et al.",
+   "doi": "10.1007/s11916-026-01581-6",
+   "grade": "review",
+   "grade_label": "Narrative review",
+   "plain": {
+    "did": "An expert overview of existing research.",
+    "found": "No randomized trial has enrolled patients meeting DC/TMD criteria. Pragmatic, phenotypically stratified trials with pharmacokinetic sampling are required.",
+    "caveat": "An expert overview, not a systematic search. No new data."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137866/",
    "conditions": [
     "pain"
    ]
@@ -315,6 +337,26 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43122126/",
    "conditions": [
     "pain"
+   ]
+  },
+  {
+   "pmid": "43121503",
+   "title": "Oral cannabinoid treatment modulates immune cell populations and inflammatory gene expression signature in people with HIV under ART.",
+   "journal": "Front Immunol",
+   "date": "2026-12-02",
+   "pubdate": "2026-11-17",
+   "first_author": "Yero et al.",
+   "doi": "10.3389/fimmu.2026.1958771",
+   "grade": "noplacebo",
+   "grade_label": "Human trial, no placebo",
+   "plain": {
+    "did": "A trial in people tested a cannabis product without a placebo comparison.",
+    "found": "Oral cannabinoids induce a multidimensional, cell-type-specific immune reprogramming characterized by the modulation of inflammatory, antiviral, metabolic, circadian, and immunoregulatory pathways in ART-treated PWH.",
+    "caveat": "No placebo group, so expectation alone can explain part of the effect."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121503/",
+   "conditions": [
+    "inflammation"
    ]
   },
   {
