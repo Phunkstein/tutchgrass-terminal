@@ -1,6 +1,6 @@
 {
  "agent": "Recall & Safety",
- "checked": "2026-12-04 09:20 EST",
+ "checked": "2026-12-04 10:21 EST",
  "sources_ok": 10,
  "sources_total": 11,
  "sources": [
@@ -15,9 +15,9 @@
    "source": "MI",
    "name": "Michigan CRA bulletins",
    "url": "https://www.michigan.gov/cra/bulletins",
-   "status": "ok",
-   "items": 18,
-   "note": "site blocks the bot User-Agent (403); fetched with the standard browser UA"
+   "status": "unavailable",
+   "error": "network error (curl 28)",
+   "kept": 18
   },
   {
    "source": "CO",
@@ -79,9 +79,8 @@
    "source": "FDA-WL",
    "name": "FDA warning letters: CBD/cannabis products",
    "url": "https://www.fda.gov/news-events/public-health-focus/warning-letters-and-test-results-cannabidiol-related-products",
-   "status": "unavailable",
-   "error": "HTTP 401",
-   "kept": 15
+   "status": "ok",
+   "items": 15
   }
  ],
  "not_covered": [
@@ -2233,5 +2232,5 @@
   }
  ],
  "what_to_do": "If you have a product that matches a listed batch/lot, stop using it and follow the instructions in the official notice (usually return it to the retailer or dispose of it). Check the official link for exact batch numbers.",
- "generated": "2026-12-04 09:20 EST"
+ "generated": "2026-12-04 10:21 EST"
 }
