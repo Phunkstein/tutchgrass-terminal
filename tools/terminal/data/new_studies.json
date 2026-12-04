@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04 05:45 EST",
+ "generated": "2026-12-04 11:45 EST",
  "window": {
   "start": "2026-11-04",
   "end": "2026-12-04",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "76ae821615ec507d",
+ "fingerprint": "f48077dfd9a9ba66",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -67,6 +67,7 @@
    "42997636"
   ],
   "pain": [
+   "43136167",
    "43128283",
    "43120678",
    "43118890",
@@ -77,9 +78,7 @@
    "42994510",
    "43005927",
    "43047344",
-   "43066616",
-   "43086949",
-   "43079676"
+   "43066616"
   ],
   "anxiety": [
    "43079000",
@@ -118,6 +117,7 @@
    "43058040"
   ],
   "focus": [
+   "43135982",
    "42997626",
    "43110068",
    "43079910",
@@ -130,6 +130,7 @@
    "42997457"
   ],
   "epilepsy": [
+   "43135982",
    "43126412",
    "42997457",
    "43054266"
@@ -140,25 +141,25 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 27,
-  "pain": 29,
-  "anxiety": 40,
-  "mood": 47,
+  "sleep": 28,
+  "pain": 31,
+  "anxiety": 42,
+  "mood": 48,
   "ptsd": 12,
   "arthritis": 4,
-  "inflammation": 14,
+  "inflammation": 15,
   "nausea": 11,
-  "appetite": 5,
-  "focus": 12,
+  "appetite": 6,
+  "focus": 13,
   "fibromyalgia": 2,
   "ms": 8,
-  "epilepsy": 16,
-  "migraine": 4,
+  "epilepsy": 18,
+  "migraine": 5,
   "ibd": 3
  },
  "newest": {
   "sleep": "2026-12-01",
-  "pain": "2026-12-03",
+  "pain": "2026-12-04",
   "anxiety": "2026-11-25",
   "mood": "2026-12-03",
   "ptsd": "2026-11-28",
@@ -166,14 +167,55 @@
   "inflammation": "2026-12-03",
   "nausea": "2026-11-18",
   "appetite": "2026-11-19",
-  "focus": "2026-11-30",
+  "focus": "2026-12-04",
   "fibromyalgia": null,
   "ms": "2026-11-18",
-  "epilepsy": "2026-12-02",
+  "epilepsy": "2026-12-04",
   "migraine": null,
   "ibd": "2026-11-28"
  },
  "papers": [
+  {
+   "pmid": "43136167",
+   "title": "Real-world effectiveness and safety of Cannabis sativa-derived medicinal products for chronic pain: a systematic review and meta-analysis of prospective observational studies.",
+   "journal": "Scand J Pain",
+   "date": "2026-12-04",
+   "pubdate": "2026-12-07",
+   "first_author": "Aviram et al.",
+   "doi": "10.1515/sjpain-2026-0044",
+   "grade": "meta",
+   "grade_label": "Meta-analysis / systematic review",
+   "plain": {
+    "did": "Researchers searched for and pooled the results of earlier studies.",
+    "found": "OUTLOOK: Prospective cohorts reported pain improvement after treatment initiation; however, the predominantly uncontrolled observational designs, extreme heterogeneity, incomplete exposure characterization, and attrition precluded causal or product-specific conclusions.",
+    "caveat": "Pools earlier studies. Only as strong as the studies it includes."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43136167/",
+   "conditions": [
+    "pain"
+   ]
+  },
+  {
+   "pmid": "43135982",
+   "title": "The cognitive profile of gabapentin: A GRADE-assessed systematic review with narrative synthesis.",
+   "journal": "J Psychopharmacol",
+   "date": "2026-12-04",
+   "pubdate": "2026-12-04",
+   "first_author": "Elbarbary et al.",
+   "doi": "10.1177/02698811261458339",
+   "grade": "meta",
+   "grade_label": "Meta-analysis / systematic review",
+   "plain": {
+    "did": "Researchers searched for and pooled the results of earlier studies.",
+    "found": "While short-term controlled trials demonstrate cognitive safety in healthy, epilepsy, and surgical populations, with a possible executive-function benefit in cannabis use disorder (very low certainty), real-world evidence suggests risks in vulnerable populations.",
+    "caveat": "Pools earlier studies. Only as strong as the studies it includes."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43135982/",
+   "conditions": [
+    "focus",
+    "epilepsy"
+   ]
+  },
   {
    "pmid": "43128283",
    "title": "Discovery and Optimization of Novel \u03b1-Ketoheterocycle-Based Reversible FAAH Inhibitors with Dual Antidepressant and Analgesic Activities against Depression-Pain Comorbidity.",
@@ -456,23 +498,24 @@
    ]
   },
   {
-   "pmid": "43086949",
-   "title": "Chronic pain in Italy: exploring patient perspectives on care gaps and opportunities.",
-   "journal": "BMC Health Serv Res",
-   "date": "2026-11-26",
-   "pubdate": "2026-09-02",
-   "first_author": "Consoletti et al.",
-   "doi": "10.1186/s12913-026-15505-y",
-   "grade": "review",
-   "grade_label": "Narrative review",
+   "pmid": "43079000",
+   "title": "Sex-specific reprogramming of immune and endocannabinoid networks in the placenta following prenatal cannabinoid exposure.",
+   "journal": "Mol Psychiatry",
+   "date": "2026-11-25",
+   "pubdate": "2026-11-24",
+   "first_author": "Bara et al.",
+   "doi": "10.1038/s41380-026-03964-y",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
    "plain": {
-    "did": "An expert overview of existing research.",
-    "found": "This study reveals substantial gaps in chronic pain management in Italy, characterized by high rates of untreated pain, limited specialist involvement, poor care continuity, inadequate legal awareness, and perceived institutional neglect.",
-    "caveat": "An expert overview, not a systematic search. No new data."
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "In the human cohort, immune network suppression was associated with increased anxiety-related behaviors, whereas phospholipid metabolism modules correlated with depressive symptom measures.",
+    "caveat": "Animal results often do not carry over to people."
    },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43086949/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079000/",
    "conditions": [
-    "pain"
+    "anxiety",
+    "mood"
    ]
   },
   {
@@ -492,29 +535,7 @@
    },
    "url": "https://pubmed.ncbi.nlm.nih.gov/43079676/",
    "conditions": [
-    "pain",
     "arthritis"
-   ]
-  },
-  {
-   "pmid": "43079000",
-   "title": "Sex-specific reprogramming of immune and endocannabinoid networks in the placenta following prenatal cannabinoid exposure.",
-   "journal": "Mol Psychiatry",
-   "date": "2026-11-25",
-   "pubdate": "2026-11-24",
-   "first_author": "Bara et al.",
-   "doi": "10.1038/s41380-026-03964-y",
-   "grade": "mice",
-   "grade_label": "Mice / rats only",
-   "plain": {
-    "did": "Experiments in mice or rats; no people were studied.",
-    "found": "In the human cohort, immune network suppression was associated with increased anxiety-related behaviors, whereas phospholipid metabolism modules correlated with depressive symptom measures.",
-    "caveat": "Animal results often do not carry over to people."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43079000/",
-   "conditions": [
-    "anxiety",
-    "mood"
    ]
   },
   {
