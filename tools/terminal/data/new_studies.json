@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05 05:44 EST",
+ "generated": "2026-12-06 00:45 EST",
  "window": {
-  "start": "2026-11-05",
-  "end": "2026-12-05",
+  "start": "2026-11-06",
+  "end": "2026-12-06",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "c0d4a5d79df44a0a",
+ "fingerprint": "827db1dd3d3f2ee0",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -63,8 +63,7 @@
    "43117019",
    "43015371",
    "43047344",
-   "43060641",
-   "42997636"
+   "43060641"
   ],
   "pain": [
    "43136167",
@@ -112,13 +111,13 @@
    "43129782"
   ],
   "nausea": [
-   "43047344",
-   "42983225"
+   "43047344"
   ],
   "appetite": [
    "43058040"
   ],
   "focus": [
+   "43143165",
    "43135982",
    "42997626",
    "43110068",
@@ -143,7 +142,7 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 28,
+  "sleep": 29,
   "pain": 31,
   "anxiety": 41,
   "mood": 47,
@@ -151,11 +150,11 @@
   "arthritis": 5,
   "inflammation": 15,
   "nausea": 10,
-  "appetite": 6,
-  "focus": 13,
+  "appetite": 7,
+  "focus": 14,
   "fibromyalgia": 2,
   "ms": 8,
-  "epilepsy": 18,
+  "epilepsy": 19,
   "migraine": 5,
   "ibd": 3
  },
@@ -169,7 +168,7 @@
   "inflammation": "2026-12-03",
   "nausea": "2026-11-18",
   "appetite": "2026-11-19",
-  "focus": "2026-12-04",
+  "focus": "2026-12-06",
   "fibromyalgia": null,
   "ms": "2026-11-18",
   "epilepsy": "2026-12-04",
@@ -177,6 +176,26 @@
   "ibd": "2026-11-28"
  },
  "papers": [
+  {
+   "pmid": "43143165",
+   "title": "Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function.",
+   "journal": "Biol Psychiatry",
+   "date": "2026-12-06",
+   "pubdate": "2026-12-05",
+   "first_author": "Zhu et al.",
+   "doi": "10.1016/j.biopsych.2026.11.015",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "These findings identify a previously unrecognized requirement for neuronal 2-AG metabolism in maintaining synaptic and cognitive function and support distinct and opposing effects of neuronal and astrocytic MAGL-dependent 2-AG signaling on brain function.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143165/",
+   "conditions": [
+    "focus"
+   ]
+  },
   {
    "pmid": "43136167",
    "title": "Real-world effectiveness and safety of Cannabis sativa-derived medicinal products for chronic pain: a systematic review and meta-analysis of prospective observational studies.",
@@ -945,26 +964,6 @@
    ]
   },
   {
-   "pmid": "42997636",
-   "title": "Rapid Eye Movement Sleep Behavior Disorder as a Prodromal Manifestation of Alpha-Synucleinopathies.",
-   "journal": "Cureus",
-   "date": "2026-11-08",
-   "pubdate": "2026-10-07",
-   "first_author": "Ravindranath et al.",
-   "doi": "10.7759/cureus.117597",
-   "grade": "review",
-   "grade_label": "Narrative review",
-   "plain": {
-    "did": "An expert overview of existing research.",
-    "found": "While clonazepam and melatonin remain first-line therapies, alternative treatments including sodium oxybate, serotonergic agents, cannabinoids, and modulation of the gut-brain axis through probiotic supplementation have also been explored.",
-    "caveat": "An expert overview, not a systematic search. No new data."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42997636/",
-   "conditions": [
-    "sleep"
-   ]
-  },
-  {
    "pmid": "42997626",
    "title": "Hemp bark extract attenuates scopolamine-induced cognitive dysfunction through multi-target cholinesterase, MAO-B, and antioxidant mechanisms.",
    "journal": "Biochem Biophys Rep",
@@ -1065,27 +1064,7 @@
    "conditions": [
     "ptsd"
    ]
-  },
-  {
-   "pmid": "42983225",
-   "title": "Comparative Effectiveness of Haloperidol, Droperidol, and Ondansetron for Cannabinoid Hyperemesis Syndrome in the Emergency Department.",
-   "journal": "Acad Emerg Med",
-   "date": "2026-11-05",
-   "pubdate": "2026-11-01",
-   "first_author": "O'Brien et al.",
-   "doi": "10.1111/acem.70436",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
-    "found": "In this large multicenter cohort, haloperidol and droperidol were associated with lower short-term ED recidivism than ondansetron among adults meeting a suspected CHS phenotype.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42983225/",
-   "conditions": [
-    "nausea"
-   ]
   }
  ],
- "week_start": "2026-11-28"
+ "week_start": "2026-11-29"
 }
