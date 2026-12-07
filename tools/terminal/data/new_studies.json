@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06 00:45 EST",
+ "generated": "2026-12-07 00:45 EST",
  "window": {
-  "start": "2026-11-06",
-  "end": "2026-12-06",
+  "start": "2026-11-07",
+  "end": "2026-12-07",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "827db1dd3d3f2ee0",
+ "fingerprint": "849ba30d774f1aeb",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -63,7 +63,8 @@
    "43117019",
    "43015371",
    "43047344",
-   "43060641"
+   "43060641",
+   "42997636"
   ],
   "pain": [
    "43136167",
@@ -75,7 +76,6 @@
    "43061767",
    "43035867",
    "43122126",
-   "42994510",
    "43005927",
    "43047344",
    "43066616"
@@ -94,7 +94,6 @@
   "ptsd": [
    "43103175",
    "43015371",
-   "42994609",
    "43060820"
   ],
   "arthritis": [
@@ -105,7 +104,6 @@
    "43102610",
    "43102200",
    "43121503",
-   "42994510",
    "43033824",
    "43031926",
    "43129782"
@@ -142,19 +140,19 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 29,
-  "pain": 31,
+  "sleep": 28,
+  "pain": 30,
   "anxiety": 41,
   "mood": 47,
-  "ptsd": 12,
+  "ptsd": 11,
   "arthritis": 5,
-  "inflammation": 15,
+  "inflammation": 14,
   "nausea": 10,
   "appetite": 7,
   "focus": 14,
-  "fibromyalgia": 2,
-  "ms": 8,
-  "epilepsy": 19,
+  "fibromyalgia": 1,
+  "ms": 7,
+  "epilepsy": 18,
   "migraine": 5,
   "ibd": 3
  },
@@ -964,6 +962,26 @@
    ]
   },
   {
+   "pmid": "42997636",
+   "title": "Rapid Eye Movement Sleep Behavior Disorder as a Prodromal Manifestation of Alpha-Synucleinopathies.",
+   "journal": "Cureus",
+   "date": "2026-11-08",
+   "pubdate": "2026-10-07",
+   "first_author": "Ravindranath et al.",
+   "doi": "10.7759/cureus.117597",
+   "grade": "review",
+   "grade_label": "Narrative review",
+   "plain": {
+    "did": "An expert overview of existing research.",
+    "found": "While clonazepam and melatonin remain first-line therapies, alternative treatments including sodium oxybate, serotonergic agents, cannabinoids, and modulation of the gut-brain axis through probiotic supplementation have also been explored.",
+    "caveat": "An expert overview, not a systematic search. No new data."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42997636/",
+   "conditions": [
+    "sleep"
+   ]
+  },
+  {
    "pmid": "42997626",
    "title": "Hemp bark extract attenuates scopolamine-induced cognitive dysfunction through multi-target cholinesterase, MAO-B, and antioxidant mechanisms.",
    "journal": "Biochem Biophys Rep",
@@ -1023,48 +1041,7 @@
     "ms",
     "epilepsy"
    ]
-  },
-  {
-   "pmid": "42994510",
-   "title": "Phytocannabinoids in neurologic, neuropsychiatric, inflammatory, pain, cardiometabolic, hepatic, renal, and neoplastic disorders: Pharmacology, clinical evidence, and translational perspectives.",
-   "journal": "Pharmacol Ther",
-   "date": "2026-11-06",
-   "pubdate": "2026-11-06",
-   "first_author": "Trojnar et al.",
-   "doi": "10.1016/j.pharmthera.2026.109135",
-   "grade": "review",
-   "grade_label": "Narrative review",
-   "plain": {
-    "did": "An expert overview of existing research.",
-    "found": "Standardized products, exposure-informed dosing, pharmacodynamic biomarkers, responder-enriched designs, and indication-specific randomized studies can address these barriers.",
-    "caveat": "An expert overview, not a systematic search. No new data."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42994510/",
-   "conditions": [
-    "pain",
-    "inflammation"
-   ]
-  },
-  {
-   "pmid": "42994609",
-   "title": "Cannabidiol prevents fear extinction deficits caused by single prolonged stress in rats: possible involvement of serotoninergic, cannabinoid, and nitric mechanisms.",
-   "journal": "Neuropharmacology",
-   "date": "2026-11-06",
-   "pubdate": "2026-11-06",
-   "first_author": "Vila-Verde et al.",
-   "doi": "10.1016/j.neuropharm.2026.111256",
-   "grade": "mice",
-   "grade_label": "Mice / rats only",
-   "plain": {
-    "did": "Experiments in mice or rats; no people were studied.",
-    "found": "Both compounds remained effective in a stress-restress paradigm with a forced swim trauma reminder, although neither normalized the SPS-induced increase in total nNOS.",
-    "caveat": "Animal results often do not carry over to people."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42994609/",
-   "conditions": [
-    "ptsd"
-   ]
   }
  ],
- "week_start": "2026-11-29"
+ "week_start": "2026-11-30"
 }
