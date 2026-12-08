@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08 00:45 EST",
+ "generated": "2026-12-08 05:45 EST",
  "window": {
   "start": "2026-11-08",
   "end": "2026-12-08",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "bb0cd509230d1715",
+ "fingerprint": "dfa8435429f0e5a2",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -69,6 +69,7 @@
    "43136167",
    "43137866",
    "43128283",
+   "43150725",
    "43120678",
    "43118890",
    "43064628",
@@ -80,8 +81,7 @@
    "43066616"
   ],
   "anxiety": [
-   "43079000",
-   "43015371"
+   "43079000"
   ],
   "mood": [
    "43130552",
@@ -140,9 +140,9 @@
  },
  "pubmed_counts": {
   "sleep": 29,
-  "pain": 30,
-  "anxiety": 42,
-  "mood": 48,
+  "pain": 31,
+  "anxiety": 44,
+  "mood": 49,
   "ptsd": 11,
   "arthritis": 5,
   "inflammation": 14,
@@ -157,7 +157,7 @@
  },
  "newest": {
   "sleep": "2026-12-01",
-  "pain": "2026-12-04",
+  "pain": "2026-12-08",
   "anxiety": "2026-11-25",
   "mood": "2026-12-03",
   "ptsd": "2026-11-28",
@@ -173,6 +173,26 @@
   "ibd": "2026-11-28"
  },
  "papers": [
+  {
+   "pmid": "43150725",
+   "title": "Endocannabinoid Enhancement Sex-Specifically Modulates Nociception and Emotional Dimensions of Pain and the Amygdala Complex Activation in Mice.",
+   "journal": "Eur J Neurosci",
+   "date": "2026-12-08",
+   "pubdate": "2026-12-01",
+   "first_author": "Cardenas-Otero et al.",
+   "doi": "10.1111/ejn.70773",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "Immunofluorescence analysis demonstrated sexual dimorphism and hemispheric differences with the increment of the cannabinoid system.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150725/",
+   "conditions": [
+    "pain"
+   ]
+  },
   {
    "pmid": "43143165",
    "title": "Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function.",
@@ -936,7 +956,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43015371/",
    "conditions": [
     "sleep",
-    "anxiety",
     "ptsd"
    ]
   },
