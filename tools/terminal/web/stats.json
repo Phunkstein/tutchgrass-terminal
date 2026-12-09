@@ -1,7 +1,7 @@
 {
  "product": "Cannabis Agent Terminal",
- "generated": "2026-12-09 16:38:08 EST",
- "generated_ts": 1796852288.1174667,
+ "generated": "2026-12-09 16:45:10 EST",
+ "generated_ts": 1796852710.0203254,
  "disclaimer": "Research summary, not medical advice. Talk to a doctor.",
  "agents": {
   "scientist": {
@@ -10,8 +10,8 @@
    "badge": "LIVE",
    "rule": "cite only retrieved PubMed records",
    "status": "12 conditions \u00b7 54 citations \u00b7 0 unverified dropped",
-   "ts": 1796852288.1174667,
-   "secs": 6.6
+   "ts": 1796852710.0203254,
+   "secs": 7.3
   },
   "lab": {
    "name": "Terpene & Cannabinoid Lab",
@@ -19,7 +19,7 @@
    "badge": "UPDATE",
    "rule": "health angle + grow/preserve angle",
    "status": "today: THCV (tetrahydrocannabivarin) \u00b7 8 compounds in rotation",
-   "ts": 1796852288.1174667,
+   "ts": 1796852710.0203254,
    "secs": 0.0
   },
   "holistic": {
@@ -28,7 +28,7 @@
    "badge": "UPDATE",
    "rule": "guidelines, SRs, RCTs only",
    "status": "12 conditions \u00b7 6 interaction/caution notes",
-   "ts": 1796852288.1174667,
+   "ts": 1796852710.0203254,
    "secs": 0.0
   },
   "wire": {
@@ -36,17 +36,17 @@
    "job": "new papers + health/policy news",
    "badge": "LIVE",
    "rule": "US + international; health filter",
-   "status": "5 medical + 8 cultivation papers (14 d) \u00b7 15 news \u00b7 9/9 sources ok",
-   "ts": 1796852288.1174667,
-   "secs": 5.0
+   "status": "5 medical + 8 cultivation papers (14 d) \u00b7 13 news \u00b7 7/9 sources ok",
+   "ts": 1796852710.0203254,
+   "secs": 10.4
   },
   "social": {
    "name": "Social",
    "job": "what people ask on X",
    "badge": "READ",
    "rule": "read-only; nothing posted",
-   "status": "16 posts \u00b7 0 X News stories \u00b7 cached 2026-12-09 16:37 EST",
-   "ts": 1796852288.1174667
+   "status": "16 posts \u00b7 0 X News stories \u00b7 cached 2026-12-09 16:44 EST",
+   "ts": 1796852710.0203254
   },
   "grower": {
    "name": "Grower Notes",
@@ -54,13 +54,13 @@
    "badge": "UPDATE",
    "rule": "studies cited; anecdotal flagged",
    "status": "8 studied factors \u00b7 1 anecdotal practice flagged",
-   "ts": 1796852288.1174667,
+   "ts": 1796852710.0203254,
    "secs": 0.0
   }
  },
  "scientist": {
   "agent": "scientist",
-  "generated": "2026-12-09 16:38 EST",
+  "generated": "2026-12-09 16:44 EST",
   "disclaimer": "Research summary, not medical advice. Talk to a doctor.",
   "strain_note": "Strain names are typical examples only; the same name can test very differently by grower and batch. Go by the lab COA (THC, CBD, minor cannabinoids, terpenes), not the name.",
   "method": "PubMed E-utilities esearch+efetch (queries in cache/pubmed.json) plus National Academies 2017 report; syntheses written from retrieved abstracts only.",
@@ -1014,7 +1014,7 @@
  },
  "lab": {
   "agent": "lab",
-  "generated": "2026-12-09 16:37 EST",
+  "generated": "2026-12-09 16:44 EST",
   "spotlight_id": "thcv",
   "spotlight_rule": "rotates daily (day-of-year mod 8)",
   "compounds": [
@@ -2711,8 +2711,8 @@
    {
     "source": "MJBizDaily",
     "url": "https://mjbizdaily.com/feed/",
-    "status": "ok",
-    "items": 30
+    "status": "unavailable",
+    "error": "not well-formed (invalid token): line 1, column 1341"
    },
    {
     "source": "New Cannabis Ventures",
@@ -2729,8 +2729,8 @@
    {
     "source": "StratCann (Canada)",
     "url": "https://stratcann.com/feed/",
-    "status": "ok",
-    "items": 12
+    "status": "unavailable",
+    "error": "not well-formed (invalid token): line 1, column 1341"
    },
    {
     "source": "Google News: intl cannabis",
@@ -2959,17 +2959,6 @@
     "states": []
    },
    {
-    "source": "MJBizDaily",
-    "title": "Controversial DEA directive to medical marijuana operators back in effect after court lifts temporary stay",
-    "link": "https://mjbizdaily.com/news/controversial-dea-directive-to-medical-marijuana-operators-back-in-effect-after-court-lifts-temporary-stay/619509/",
-    "summary": "Medical cannabis businesses seeking DEA recognition following medical marijuana rescheduling need to comply with new DEA rules forbidding business with non-registrants. Controversial DEA directive to medical marijuana operators back in effect after court lifts",
-    "ts": 1796772595.0,
-    "date": "2026-12-08 18:29",
-    "category": "US federal",
-    "is_law": true,
-    "states": []
-   },
-   {
     "source": "Marijuana Moment",
     "title": "Federal Court Lifts Block On DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
     "link": "https://www.marijuanamoment.net/federal-court-lifts-block-on-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
@@ -2990,45 +2979,6 @@
     "category": "US federal",
     "is_law": true,
     "states": []
-   },
-   {
-    "source": "MJBizDaily",
-    "title": "Florida sues 6 medical marijuana companies over alleged deceptive marketing",
-    "link": "https://mjbizdaily.com/news/florida-sues-6-medical-marijuana-companies-over-alleged-deceptive-marketing/619472/",
-    "summary": "Florida's attorney general is suing six medical marijuana companies, including Trulieve and Curaleaf, alleging marketing that targets young people. Florida sues 6 medical marijuana companies over alleged deceptive marketing is a post from: MJBizDaily: Financia",
-    "ts": 1796694567.0,
-    "date": "2026-12-07 20:49",
-    "category": "US states",
-    "is_law": false,
-    "states": [
-     "Florida"
-    ]
-   },
-   {
-    "source": "MJBizDaily",
-    "title": "Indiana MMJ push gains bipartisan support ahead of 2027",
-    "link": "https://mjbizdaily.com/indiana-mmj-push-gains-bipartisan-support-ahead-of-2027/619369/",
-    "summary": "A Democrat and a Republican are each drafting Indiana medical cannabis bills, but the GOP still controls both chambers. Indiana MMJ push gains bipartisan support ahead of 2027 is a post from: MJBizDaily: Financial, Legal & Cannabusiness news for cannabis entre",
-    "ts": 1795658057.0,
-    "date": "2026-11-25 20:54",
-    "category": "US states",
-    "is_law": true,
-    "states": [
-     "Indiana"
-    ]
-   },
-   {
-    "source": "MJBizDaily",
-    "title": "The smell test: Class-action lawsuit against California cannabis cultivator goes to trial",
-    "link": "https://mjbizdaily.com/news/the-smell-test-class-action-lawsuit-against-california-cannabis-cultivator-goes-to-trial/619306/",
-    "summary": "Hundreds of local residents in Santa Barbara County will go to trial next month in a class-action lawsuit brought against cannabis cultivators over the alleged smell. The smell test: Class-action lawsuit against California cannabis cultivator goes to trial is ",
-    "ts": 1795212111.0,
-    "date": "2026-11-20 17:01",
-    "category": "US states",
-    "is_law": true,
-    "states": [
-     "California"
-    ]
    }
   ],
   "news_intl": [
@@ -3039,17 +2989,6 @@
     "summary": "Poland first domestic cultivators are beggining to emerge, but who supplies its current import-only market?",
     "ts": 1796834938.0,
     "date": "2026-12-09 11:48",
-    "category": "International",
-    "is_law": false,
-    "states": []
-   },
-   {
-    "source": "StratCann (Canada)",
-    "title": "Tilray Medical Awarded Four Tender Lots in Tuscany",
-    "link": "https://stratcann.com/news/tilray-medical-awarded-four-tender-lots-in-tuscany/",
-    "summary": "Tilray Medical has announced that its Italian subsidiary, Tilray Medical Italia Srl, has been awarded four of the six medical cannabis tender lots issued by... The post Tilray Medical Awarded Four Tender Lots in Tuscany appeared first on StratCann .",
-    "ts": 1796737679.0,
-    "date": "2026-12-08 08:47",
     "category": "International",
     "is_law": false,
     "states": []
@@ -3097,19 +3036,52 @@
     "category": "International",
     "is_law": false,
     "states": []
+   },
+   {
+    "source": "Business of Cannabis (intl)",
+    "title": "From UK Success to German Scale: How Releaf Is Building a Local Medical Cannabis Market",
+    "link": "https://businessofcannabis.com/from-uk-success-to-german-scale-how-releaf-is-building-a-local-medical-cannabis/",
+    "summary": "We spoke with Releaf's Country Manager, Germany, to discuss whether success in the UK can translate into success in Germany.",
+    "ts": 1796640337.0,
+    "date": "2026-12-07 05:45",
+    "category": "International",
+    "is_law": false,
+    "states": []
+   },
+   {
+    "source": "Google News: intl cannabis",
+    "title": "Germany: SHS Capital invests in medical cannabis specialist Semdor Pharma alongside founder David Henn - Investors in Healthcare",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcWtWUTBDV1A1N3JTTnVvQUpaRVpMaFRCZEtaV044dnExRlBYNkNTTGdVYlkzUTRYMVA0cTdHaWpFTWhBN0taRUk3VUxKRUZrNGJGU29ELTExTEY0dWJIaURRcVpwbDNHaTNYcklBeUtCVGJvUlJKS2xvRFpGYXZaX2VBeDBXWGRHSDQtdHMxMkd0YnFENEdkZThjV1A0VU1RRjNGb1BwLTlVNjhuYnVMODlqWlh2azlsVG5MZEtmZFBFXzdIdlUxM3R2SnVTQ1lxTHFKODJydDdOU1ZJNmFXQ3c1SXVuSzNma1VUMUkxOW1BN3lmc3c?oc=5",
+    "summary": "",
+    "ts": 1796635694.0,
+    "date": "2026-12-07 04:28",
+    "category": "International",
+    "is_law": false,
+    "states": []
+   },
+   {
+    "source": "Google News: intl cannabis",
+    "title": "World Health Organization warns of probable cancer risk from smoking cannabis - CBC",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QTXFmdFBBLWhfT0FPQzNDbDZSOTdta2tFZnZwZU43cmRyT2otanlTYmFqS3FJb2piYXlDdldlUDA2ZGxtNlg0a2x5ejh4QVhJQ3hfNzk1dC05dzQ4OVVYaTlReS0zZS1nVjNqTzY2V2k1bi1abnpzY0EzSjlrUQ?oc=5",
+    "summary": "",
+    "ts": 1796412800.0,
+    "date": "2026-12-04 14:33",
+    "category": "International",
+    "is_law": false,
+    "states": []
    }
   ],
-  "news_health_total": 15,
-  "generated": "2026-12-09 16:38 EST"
+  "news_health_total": 16,
+  "generated": "2026-12-09 16:45 EST"
  },
  "social": {
   "agent": "social",
   "mode": "free",
-  "generated": "2026-12-09 16:37 EST",
+  "generated": "2026-12-09 16:44 EST",
   "platforms": [
    "Bluesky"
   ],
-  "source": "Bluesky public search (top posts, 7-day window, 129 read this run)",
+  "source": "Bluesky public search (top posts, 7-day window, 139 read this run)",
   "queries": 12,
   "query_list": [
    "cannabis sleep",
@@ -3126,10 +3098,10 @@
    "terpenes cannabis grow"
   ],
   "topic_counts": {
-   "PTSD": 3,
-   "nightmares": 3,
-   "pain": 6,
-   "anxiety": 2,
+   "PTSD": 2,
+   "nightmares": 2,
+   "pain": 5,
+   "anxiety": 4,
    "epilepsy": 1,
    "sleep": 3
   },
@@ -3213,6 +3185,17 @@
    },
    {
     "audience": "health",
+    "topic": "anxiety",
+    "handle": "towit12.bsky.social",
+    "platform": "Bluesky",
+    "date": "Dec 02 06:08 PM",
+    "likes": 7,
+    "views": 0,
+    "text": "Take CBD oil or something. Talk to a psychiatrist if you can. I am dead serious, that's a key anxiety attack symptom, I've been there and that will make you do shit you won't want to do if you don't treat it.",
+    "url": "https://bsky.app/profile/towit12.bsky.social/post/3n3pux5krl22a"
+   },
+   {
+    "audience": "health",
     "topic": "sleep",
     "handle": "minnesotagirl.bsky.social",
     "platform": "Bluesky",
@@ -3235,25 +3218,14 @@
    },
    {
     "audience": "health",
-    "topic": "PTSD / nightmares / pain",
-    "handle": "beecee666.bsky.social",
+    "topic": "pain / anxiety",
+    "handle": "odontomancy.bsky.social",
     "platform": "Bluesky",
-    "date": "Dec 06 12:51 PM",
-    "likes": 3,
+    "date": "Dec 05 04:15 PM",
+    "likes": 4,
     "views": 0,
-    "text": "Much, much needed right now. Raining all day, and 2 weeks of constant pain in my left heel (makes 9 hour shifts a nightmare), this is how I get through. #Cannabis #Maryjane #naturesbestmedicine #weed #pot #Marijuana #prerolljoint",
-    "url": "https://bsky.app/profile/beecee666.bsky.social/post/3n3zf2cs67s2c"
-   },
-   {
-    "audience": "health",
-    "topic": "pain",
-    "handle": "biggestrascal.bsky.social",
-    "platform": "Bluesky",
-    "date": "Dec 08 04:40 PM",
-    "likes": 3,
-    "views": 0,
-    "text": "I survive on hemp gummies and weed, for pain! I was run over by a semi truck! I got myself of opiates by using pot to recover ! I use full spectrum gummies and now no more! On Friday I\u2019ll have to by copious amounts of cannabis to augment what I got from average 3 to 6 gummies a day. Now no more",
-    "url": "https://bsky.app/profile/biggestrascal.bsky.social/post/3n46stboszc23"
+    "text": "CBD is the only thing I have access to rn that helps my muscle tension at all \ud83d\ude43 it also gives me instant relief from the physical pain anxiety causes",
+    "url": "https://bsky.app/profile/odontomancy.bsky.social/post/3n3x7ynudwk2x"
    },
    {
     "audience": "grow",
@@ -3317,249 +3289,263 @@
  },
  "feed": [
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Chronic pain / neuropathic pain",
    "reason": "moderate evidence; top pick: Low-dose THC or 1:1 THC:CBD; beta-caryophyllene-rich chemovars (6 citations, 29 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Fibromyalgia",
    "reason": "limited evidence; top pick: Balanced ~1:1 THC:CBD flower (Bediol-type) (4 citations, 1 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Multiple sclerosis spasticity",
    "reason": "strong evidence; top pick: 1:1 THC:CBD (nabiximols-type) (5 citations, 6 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Epilepsy (Dravet, Lennox-Gastaut, TSC)",
    "reason": "strong evidence; top pick: High-CBD, near-zero THC (pharmaceutical CBD) (4 citations, 8 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Insomnia",
    "reason": "limited evidence; top pick: Evening 2:3 THC:CBD oil; myrcene-forward chemovars (6 citations, 31 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Anxiety",
    "reason": "limited evidence; top pick: CBD-dominant, low THC; limonene-forward (6 citations, 41 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "PTSD",
    "reason": "limited evidence; top pick: Balanced or CBD-leaning; nabilone-type THC for nightmares (with a doctor) (4 citations, 8 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Crohn's disease / IBD",
    "reason": "limited evidence; top pick: 4:1 CBD:THC oral oil for symptoms; caryophyllene-rich (4 citations, 3 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Migraine (acute attacks)",
    "reason": "limited evidence; top pick: ~1:2 THC:CBD vaporized flower at attack onset (2 citations, 6 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Arthritis (rheumatoid and osteoarthritis)",
    "reason": "limited evidence; top pick: 1:1 THC:CBD (nabiximols-type); topical CBD unproven in humans (4 citations, 5 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Chemotherapy-induced nausea and vomiting",
    "reason": "strong evidence; top pick: 1:1 THC:CBD low-dose capsules alongside standard antiemetics (3 citations, 3 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Appetite loss / cachexia (cancer, HIV)",
    "reason": "limited evidence; top pick: THC-dominant, low/no THCV (6 citations, 5 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "lab",
    "kind": "SPOTLIGHT",
    "what": "THCV (tetrahydrocannabivarin)",
    "reason": "daily rotation (day-of-year mod 8); evidence: preclinical; 3 citations"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CBD + warfarin (blood thinner)",
    "reason": "Case reports: starting CBD required about a 30% cut in warfarin dose to keep INR in range. Very low-quality data suggest both THC and CBD can raise INR. Get INR monitored"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CYP450 interactions",
    "reason": "THC and CBD interact with drugs using common CYP450 pathways; Penn State's free CANN-DIR checker (cann-dir.psu.edu) screens them. Interactions matter mainly above ~30 mg/"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CBD + clobazam / valproate",
    "reason": "CBD raises clobazam levels and adds sedation. With valproate it is linked to liver-enzyme rises."
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Heart risk",
    "reason": "Meta-analysis of real-world data: cannabis use associated with major adverse cardiovascular events (cohort RR 1.32). Use more than 4\u00d7/month was associated with MI history"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Cannabinoid hyperemesis",
    "reason": "Cyclic vomiting with heavy, frequent use that eases with hot showers. Stopping cannabis is the best treatment."
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Start low, go slow",
    "reason": "Sparse pharmacology data support a 'start low and go slow' approach to cannabis medicines."
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Harvest timing",
    "reason": "2 horticulture citations: In 25 genotypes, 22 hit peak cannabinoid concentration between 'mostly amber' and 'fully amber' stigma (pistil) color; a"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "UV-B supplementation",
    "reason": "1 horticulture citations: UV-B exposure did not raise yield or THC/CBD; total terpene content fell as UV dose rose, and THC/CBD fell in one cultiv"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Light spectrum",
    "reason": "3 horticulture citations: LED spectra changed cannabinoid concentrations vs HPS (one LED gave the highest CBG) without changing total cannabinoid "
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Light intensity",
    "reason": "2 horticulture citations: Indoors, flower yield rose linearly with canopy light up to 1,800 \u00b5mol\u00b7m\u207b\u00b2\u00b7s\u207b\u00b9 with no change in cannabinoid potency and"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Drying",
    "reason": "3 horticulture citations: Drying temperature, rate and storage all affect what survives. In a microwave-drying study across 40\u201380 \u00b0C, 50 \u00b0C best k"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Curing & storage",
    "reason": "5 horticulture citations: Glass jars retained the starting volatile profile better than open trays or plastic boxes, though acid cannabinoids slow"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Water, nutrients & stress",
    "reason": "4 horticulture citations: Water stress in CBD-type plants lowered CBD, raised THC under veg-stage stress and raised CBN; main terpenes stayed geno"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Genetics beat everything",
    "reason": "4 horticulture citations: The THC:CBD ratio follows CBDAS genotype (predictable codominant inheritance). CBG dominance is a single recessive trait"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "grower",
    "kind": "ANECDOTAL",
    "what": "Jar humidity (grower practice)",
    "reason": "grower practice, no study retrieved: Common grower practice: cure in jars with a hygrometer, settling around 58\u201362% RH, burping when high. This is ANECDOTAL "
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Effects of phytocannabinoid-rich hemp extracts from Turkish industrial cannabis cultivars on scopolamine-induc",
    "reason": "newest PubMed (medical); J Ethnopharmacol; animal/cell study"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Trends in reimbursement authorizations for cannabis for medical purposes and profiles of Canadian Veterans: A ",
    "reason": "newest PubMed (medical); J Psychiatr Res"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "wire",
    "kind": "PAPER",
    "what": "In Vivo Imaging of Brain Monoamine Oxidase B, an Astrocytic Marker, in Cannabis Use Disorder.",
    "reason": "newest PubMed (medical); Am J Psychiatry"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Pharmacology, folklore, and the cannabis entourage effect: do cannabidiol or select terpenes reliably alter th",
    "reason": "newest PubMed (cultivation); Pharm Biol"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Expanding the Metabolic View on \"Well-Studied\" Medicinal Plants: Accessing Rare Cannabis sativa Spermidine Alk",
    "reason": "newest PubMed (cultivation); J Nat Prod"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Genetic Diversity and Population Structure of Septoria cannabis in U.S. Hemp Production.",
    "reason": "newest PubMed (cultivation); Phytopathology"
   },
   {
-   "ts": "2026-12-09 16:38:08",
+   "ts": "2026-12-09 16:45:10",
+   "agent": "wire",
+   "kind": "SKIP",
+   "what": "MJBizDaily",
+   "reason": "source unavailable: not well-formed (invalid token): line 1, column 1341"
+  },
+  {
+   "ts": "2026-12-09 16:45:10",
+   "agent": "wire",
+   "kind": "SKIP",
+   "what": "StratCann (Canada)",
+   "reason": "source unavailable: not well-formed (invalid token): line 1, column 1341"
+  },
+  {
+   "ts": "2026-12-09 16:45:10",
    "agent": "social",
    "kind": "READ",
    "what": "X search (cached)",
-   "reason": "Bluesky public search (top posts, 7-day window, 129 read this run); topics: pain 6, PTSD 3, nightmares 3, sleep 3, anxiety 2, epilepsy 1"
+   "reason": "Bluesky public search (top posts, 7-day window, 139 read this run); topics: pain 5, anxiety 4, sleep 3, PTSD 2, nightmares 2, epilepsy 1"
   }
  ],
  "source_status": {
@@ -3587,8 +3573,8 @@
    {
     "source": "MJBizDaily",
     "url": "https://mjbizdaily.com/feed/",
-    "status": "ok",
-    "items": 30
+    "status": "unavailable",
+    "error": "not well-formed (invalid token): line 1, column 1341"
    },
    {
     "source": "New Cannabis Ventures",
@@ -3605,8 +3591,8 @@
    {
     "source": "StratCann (Canada)",
     "url": "https://stratcann.com/feed/",
-    "status": "ok",
-    "items": 12
+    "status": "unavailable",
+    "error": "not well-formed (invalid token): line 1, column 1341"
    },
    {
     "source": "Google News: intl cannabis",
