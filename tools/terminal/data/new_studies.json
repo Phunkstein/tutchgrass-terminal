@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09 11:45 EST",
+ "generated": "2026-12-09 17:45 EST",
  "window": {
   "start": "2026-11-09",
   "end": "2026-12-09",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "d5ca4a474129ea7e",
+ "fingerprint": "aedbb60073ce21f1",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -66,6 +66,7 @@
    "43060641"
   ],
   "pain": [
+   "43159570",
    "43136167",
    "43137866",
    "43128283",
@@ -77,8 +78,7 @@
    "43035867",
    "43122126",
    "43005927",
-   "43047344",
-   "43066616"
+   "43047344"
   ],
   "anxiety": [
    "43079000"
@@ -100,6 +100,7 @@
    "43079676"
   ],
   "inflammation": [
+   "43159251",
    "43154077",
    "43102610",
    "43102200",
@@ -137,12 +138,12 @@
  },
  "pubmed_counts": {
   "sleep": 28,
-  "pain": 31,
+  "pain": 33,
   "anxiety": 45,
   "mood": 49,
   "ptsd": 10,
   "arthritis": 5,
-  "inflammation": 15,
+  "inflammation": 16,
   "nausea": 10,
   "appetite": 6,
   "focus": 14,
@@ -154,7 +155,7 @@
  },
  "newest": {
   "sleep": "2026-12-01",
-  "pain": "2026-12-08",
+  "pain": "2026-12-09",
   "anxiety": "2026-11-25",
   "mood": "2026-12-03",
   "ptsd": "2026-11-28",
@@ -170,6 +171,46 @@
   "ibd": "2026-11-28"
  },
  "papers": [
+  {
+   "pmid": "43159570",
+   "title": "CB2 cannabinoid receptor-specific therapeutic antibody agonists for treatment of chemotherapy-induced peripheral neuropathy.",
+   "journal": "Pain",
+   "date": "2026-12-09",
+   "pubdate": "2026-12-08",
+   "first_author": "Alves Jesus et al.",
+   "doi": "10.1097/j.pain.0000000000004144",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "CB2 antibody agonists did not interfere with the ability of paclitaxel to produce cytotoxicity in a 4T1 tumor cell line and did not produce cytotoxicity in normal HEK293 cells in vitro.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43159570/",
+   "conditions": [
+    "pain"
+   ]
+  },
+  {
+   "pmid": "43159251",
+   "title": "2-Arachidonoylglycerol promotes CB2-dependent de novo lipogenesis and group 2 innate lymphoid cell activation in type 2 airway inflammation.",
+   "journal": "Cell Rep",
+   "date": "2026-12-09",
+   "pubdate": "2026-12-09",
+   "first_author": "Gong et al.",
+   "doi": "10.1016/j.celrep.2026.118450",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "Mechanistically, 2-AG reduced intracellular cAMP in a Cnr2-dependent manner, whereas cAMP supplementation partially reversed ILC2s' proliferative and lipid-metabolic phenotypes.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43159251/",
+   "conditions": [
+    "inflammation"
+   ]
+  },
   {
    "pmid": "43154077",
    "title": "Investigation in the effects of the phytocannabinoid \u03949-THC in the form of a botanical drug extract against inflammatory events and protein aggregation in SOD1G93A transgenic mice, an experimental model of amyotrophic lateral sclerosis.",
@@ -651,26 +692,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43079910/",
    "conditions": [
     "focus"
-   ]
-  },
-  {
-   "pmid": "43066616",
-   "title": "Radial Pressure Wave Therapy Attenuates Chronic Postoperative Pain via Spinal CB1/CB2 Receptors and Is Associated With Increased 2-AG Levels.",
-   "journal": "Clin Exp Pharmacol Physiol",
-   "date": "2026-11-22",
-   "pubdate": "2026-11-01",
-   "first_author": "Malta et al.",
-   "doi": "10.1111/1440-1681.70178",
-   "grade": "mice",
-   "grade_label": "Mice / rats only",
-   "plain": {
-    "did": "Experiments in mice or rats; no people were studied.",
-    "found": "Together, these findings demonstrate that RPWT transiently attenuates mechanical hypersensitivity in a mouse model of chronic postoperative pain through mechanisms requiring spinal CB1 and CB2 receptor signalling.",
-    "caveat": "Animal results often do not carry over to people."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43066616/",
-   "conditions": [
-    "pain"
    ]
   },
   {
