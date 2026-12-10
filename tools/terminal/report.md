@@ -1,6 +1,6 @@
 # Cannabis Agent Terminal: Scientist report
 
-Generated 2026-12-10 04:57 EST. Research summary, not medical advice. Talk to a doctor.
+Generated 2026-12-10 05:45 EST. Research summary, not medical advice. Talk to a doctor.
 
 _Strain names are typical examples only; the same name can test very differently by grower and batch. Go by the lab COA (THC, CBD, minor cannabinoids, terpenes), not the name._
 
@@ -58,7 +58,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** THC reduces muscle over-activity through CB1 receptors in the spinal cord; CBD in equal amounts is thought to soften THC's psychoactive side effects. In an enriched-design phase 3 trial, people who responded in the first 4 weeks kept the benefit vs placebo over 12 weeks; a 2023 meta-analysis supports add-on use for treatment-resistant spasticity.
 - **Strains that typically express this profile:** Pennywise (~1:1), Harlequin (CBD-leaning balanced), Cannatonic (typically; check the COA)
 - **Cautions:** Effects are modest (about 0.76 points on a 0-10 scale per National Academies). Dizziness and falls risk; psychiatric and nervous-system side effects slightly more common. Only about half of people respond in trials; stop if no benefit after a few weeks.
-- **New PubMed papers, last 30 days:** 6
+- **New PubMed papers, last 30 days:** 7
 - **Citations:**
   - [SR] Filippini et al. (2022). Cannabis and cannabinoids for symptomatic treatment for people with multiple sclerosis. *Cochrane Database Syst Rev*. PMID [35510826](https://pubmed.ncbi.nlm.nih.gov/35510826/). DOI [10.1002/14651858.CD013444.pub2](https://doi.org/10.1002/14651858.CD013444.pub2)
   - [RCT] Novotna et al. (2011). A randomized, double-blind, placebo-controlled, parallel-group, enriched-design study of nabiximols* (Sativex(®) ), as add-on therapy, in subjects with refractory spasticity caused by multiple sclerosis. *Eur J Neurol*. PMID [21362108](https://pubmed.ncbi.nlm.nih.gov/21362108/). DOI [10.1111/j.1468-1331.2010.03328.x](https://doi.org/10.1111/j.1468-1331.2010.03328.x)
@@ -226,7 +226,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** THC acts on CB1 receptors in the brainstem vomiting center. Adding THC 2.5 mg + CBD 2.5 mg capsules to guideline antiemetics raised complete response from 8% to 24% in patients with refractory nausea.
 - **Strains that typically express this profile:** Pennywise (~1:1), Cannatonic, any lab-verified 1:1 cultivar (typically; check the COA)
 - **Cautions:** Only as an add-on, coordinated with the oncology team. More side effects (sedation, dizziness) than placebo. ASCO advises against cannabis as a cancer treatment outside trials.
-- **New PubMed papers, last 30 days:** 3
+- **New PubMed papers, last 30 days:** 4
 - **Citations:**
   - [RCT] Grimison et al. (2024). Oral Cannabis Extract for Secondary Prevention of Chemotherapy-Induced Nausea and Vomiting: Final Results of a Randomized, Placebo-Controlled, Phase II/III Trial. *J Clin Oncol*. PMID [39151115](https://pubmed.ncbi.nlm.nih.gov/39151115/). DOI [10.1200/JCO.23.01836](https://doi.org/10.1200/JCO.23.01836)
   - [GUIDELINE] Braun et al. (2024). Cannabis and Cannabinoids in Adults With Cancer: ASCO Guideline. *J Clin Oncol*. PMID [38478773](https://pubmed.ncbi.nlm.nih.gov/38478773/). DOI [10.1200/JCO.23.02596](https://doi.org/10.1200/JCO.23.02596)
@@ -245,7 +245,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** THC triggers hunger signals through CB1 in the hypothalamus and improves food taste and smell; a cancer RCT found THC improved chemosensory perception and food enjoyment. Dronabinol improved appetite and reversed weight loss in HIV/AIDS. A THC-free CBG-rich extract made rats eat more; animal-only. THCV goes the other way and suppresses appetite.
 - **Strains that typically express this profile:** Bubba Kush, Granddaddy Purple, avoid THCV-noted cultivars like Durban Poison (typically; check the COA)
 - **Cautions:** Side effects can lower quality of life (cancer meta-analysis). Sedation and confusion risk in frail or older patients. Talk to the care team about interactions.
-- **New PubMed papers, last 30 days:** 5
+- **New PubMed papers, last 30 days:** 6
 - **Citations:**
   - [SR] Wang et al. (2019). Medical Cannabinoids for Cancer Cachexia: A Systematic Review and Meta-Analysis. *Biomed Res Int*. PMID [31341892](https://pubmed.ncbi.nlm.nih.gov/31341892/). DOI [10.1155/2019/2864384](https://doi.org/10.1155/2019/2864384)
   - [RCT] Brisbois et al. (2011). Delta-9-tetrahydrocannabinol may palliate altered chemosensory perception in cancer patients: results of a randomized, double-blind, placebo-controlled pilot trial. *Ann Oncol*. PMID [21343383](https://pubmed.ncbi.nlm.nih.gov/21343383/). DOI [10.1093/annonc/mdq727](https://doi.org/10.1093/annonc/mdq727)
