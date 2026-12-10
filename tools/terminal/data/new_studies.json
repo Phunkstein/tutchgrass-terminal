@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09 17:45 EST",
+ "generated": "2026-12-09 23:45 EST",
  "window": {
   "start": "2026-11-09",
   "end": "2026-12-09",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "aedbb60073ce21f1",
+ "fingerprint": "2ba488ede7e70137",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -66,6 +66,7 @@
    "43060641"
   ],
   "pain": [
+   "43160279",
    "43159570",
    "43136167",
    "43137866",
@@ -87,8 +88,7 @@
    "43130552",
    "43128283",
    "43102452",
-   "43079000",
-   "43050331"
+   "43079000"
   ],
   "ptsd": [
    "43103175",
@@ -121,7 +121,9 @@
    "43135982",
    "43079910"
   ],
-  "fibromyalgia": [],
+  "fibromyalgia": [
+   "43160279"
+  ],
   "ms": [
    "43051379",
    "43022354"
@@ -138,16 +140,16 @@
  },
  "pubmed_counts": {
   "sleep": 28,
-  "pain": 33,
-  "anxiety": 45,
-  "mood": 49,
+  "pain": 34,
+  "anxiety": 46,
+  "mood": 50,
   "ptsd": 10,
   "arthritis": 5,
   "inflammation": 16,
   "nausea": 10,
   "appetite": 6,
   "focus": 14,
-  "fibromyalgia": 1,
+  "fibromyalgia": 2,
   "ms": 7,
   "epilepsy": 15,
   "migraine": 4,
@@ -164,13 +166,34 @@
   "nausea": "2026-11-18",
   "appetite": "2026-11-19",
   "focus": "2026-12-06",
-  "fibromyalgia": null,
+  "fibromyalgia": "2026-12-09",
   "ms": "2026-11-18",
   "epilepsy": "2026-12-04",
   "migraine": null,
   "ibd": "2026-11-28"
  },
  "papers": [
+  {
+   "pmid": "43160279",
+   "title": "Sexual dimorphism in the modulation of fibromyalgia-like symptoms: role of the cannabinoid-type 2 receptor.",
+   "journal": "Neurobiol Dis",
+   "date": "2026-12-09",
+   "pubdate": "2026-12-09",
+   "first_author": "Rodr\u00edguez-L\u00f3pez et al.",
+   "doi": "10.1016/j.nbd.2026.107714",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "These findings demonstrate a differential involvement of CB2R in nociplastic pain and comorbidities through potentially distinct spinal mechanisms. CB2R emerges as a regulator in physiological and pathological conditions, underscoring the need to consider sex differences in FMS research.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43160279/",
+   "conditions": [
+    "pain",
+    "fibromyalgia"
+   ]
+  },
   {
    "pmid": "43159570",
    "title": "CB2 cannabinoid receptor-specific therapeutic antibody agonists for treatment of chemotherapy-induced peripheral neuropathy.",
@@ -834,26 +857,6 @@
     "sleep",
     "pain",
     "nausea"
-   ]
-  },
-  {
-   "pmid": "43050331",
-   "title": "Resilience Factors Are Associated With Mental Health Outcomes Among Middle-Age and Older People With and Without HIV in the U.S. Deep South: A Quantitative Study.",
-   "journal": "J Assoc Nurses AIDS Care",
-   "date": "2026-11-18",
-   "pubdate": "2026-11-18",
-   "first_author": "Delgadillo et al.",
-   "doi": "10.1097/JNC.0000000000000717",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at data on 105 people (nobody was assigned a treatment).",
-    "found": "Moderation analyses revealed that higher self-rated successful aging was associated with not having clinically relevant depressive symptoms among people without HIV, not PWH.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43050331/",
-   "conditions": [
-    "mood"
    ]
   },
   {

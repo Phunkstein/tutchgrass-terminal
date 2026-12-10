@@ -1,6 +1,6 @@
 # Cannabis Agent Terminal: Scientist report
 
-Generated 2026-12-09 22:44 EST. Research summary, not medical advice. Talk to a doctor.
+Generated 2026-12-09 23:44 EST. Research summary, not medical advice. Talk to a doctor.
 
 _Strain names are typical examples only; the same name can test very differently by grower and batch. Go by the lab COA (THC, CBD, minor cannabinoids, terpenes), not the name._
 
@@ -14,7 +14,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** THC acts on CB1 receptors in pain pathways of the spinal cord and brain, turning down pain signaling. The AHRQ review found comparable-ratio and high-THC products gave small pain gains while low-THC/high-CBD products may not help. Low-dose vaporized THC (1.29%) still beat placebo in neuropathic pain. Beta-caryophyllene is a terpene that binds CB2 (immune/inflammation) receptors and reduced neuropathic pain in mice without tolerance; that part is animal-only.
 - **Strains that typically express this profile:** Harlequin (CBD-leaning balanced), Cannatonic (balanced), OG Kush / GSC-type cuts (THC-dominant, often caryophyllene-forward) (typically; check the COA)
 - **Cautions:** Benefits are modest; Cochrane notes harms may outweigh benefits for some people. THC causes dizziness, sleepiness, impaired driving; start low. Interactions with opioids, sedatives, and blood thinners; tell your doctor.
-- **New PubMed papers, last 30 days:** 30
+- **New PubMed papers, last 30 days:** 31
 - **Citations:**
   - [SR] Chou et al. (2026). Cannabis-Based Products for Chronic Pain : An Updated Systematic Review. *Ann Intern Med*. PMID [41429020](https://pubmed.ncbi.nlm.nih.gov/41429020/). DOI [10.7326/ANNALS-25-03152](https://doi.org/10.7326/ANNALS-25-03152)
   - [SR] Mücke et al. (2018). Cannabis-based medicines for chronic neuropathic pain in adults. *Cochrane Database Syst Rev*. PMID [29513392](https://pubmed.ncbi.nlm.nih.gov/29513392/). DOI [10.1002/14651858.CD012182.pub2](https://doi.org/10.1002/14651858.CD012182.pub2)
@@ -37,7 +37,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** In a controlled vapor study of four pharmaceutical varieties, only the balanced one (Bediol: 13.4 mg THC / 17.8 mg CBD) gave more patients a 30% pain drop than placebo (90% vs 55%). Pure THC (Bedrocan) and pure CBD (Bedrolite) did not beat placebo on main outcomes, and CBD seemed to blunt some of THC's analgesia. Nabilone (synthetic THC) improved sleep in a small fibromyalgia trial.
 - **Strains that typically express this profile:** Pennywise (~1:1), Cannatonic (~1:1 to CBD-leaning), Harle-Tsu (CBD-leaning) (typically; check the COA)
 - **Cautions:** Single-dose and short trials; long-term benefit unknown. Nabilone tolerability was low in fibromyalgia patients. Watch for daytime drowsiness and mixing with other sedating meds.
-- **New PubMed papers, last 30 days:** 1
+- **New PubMed papers, last 30 days:** 2
 - **Citations:**
   - [RCT] van de Donk et al. (2019). An experimental randomized study on the analgesic effects of pharmaceutical-grade cannabis in chronic pain patients with fibromyalgia. *Pain*. PMID [30585986](https://pubmed.ncbi.nlm.nih.gov/30585986/). DOI [10.1097/j.pain.0000000000001464](https://doi.org/10.1097/j.pain.0000000000001464)
   - [SR] Strand et al. (2023). Cannabis for the Treatment of Fibromyalgia: A Systematic Review. *Biomedicines*. PMID [37371716](https://pubmed.ncbi.nlm.nih.gov/37371716/). DOI [10.3390/biomedicines11061621](https://doi.org/10.3390/biomedicines11061621)
@@ -123,7 +123,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** CBD reduced anxiety from a simulated public-speaking test in people with social anxiety, toward healthy-control levels. In a 2024 human lab study, vaporized D-limonene added to THC selectively reduced THC-induced anxiety, so limonene-rich chemovars may make THC easier to tolerate. Linalool shows calming effects in mice only.
 - **Strains that typically express this profile:** ACDC (very high CBD), Ringo's Gift, Remedy (high CBD) (typically; check the COA)
 - **Cautions:** High THC can trigger or worsen anxiety and panic. Heavy adolescent use is linked to later depression and suicidality. CBD interacts with some antidepressants and benzodiazepines via liver enzymes.
-- **New PubMed papers, last 30 days:** 41
+- **New PubMed papers, last 30 days:** 42
 - **Citations:**
   - [SR] Han et al. (2024). Therapeutic potential of cannabidiol (CBD) in anxiety disorders: A systematic review and meta-analysis. *Psychiatry Res*. PMID [38924898](https://pubmed.ncbi.nlm.nih.gov/38924898/). DOI [10.1016/j.psychres.2024.116049](https://doi.org/10.1016/j.psychres.2024.116049)
   - [RCT] Bergamaschi et al. (2011). Cannabidiol reduces the anxiety induced by simulated public speaking in treatment-naïve social phobia patients. *Neuropsychopharmacology*. PMID [21307846](https://pubmed.ncbi.nlm.nih.gov/21307846/). DOI [10.1038/npp.2011.6](https://doi.org/10.1038/npp.2011.6)
