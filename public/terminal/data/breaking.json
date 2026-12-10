@@ -1,8 +1,8 @@
 {
  "agent": "news-wire",
  "about": "Items the News Wire saw for the first time in the last 48 hours, newest first. first_seen = when our 5-minute check first saw it; published = the feed's own pubDate. Older stories that a feed re-surfaces are not listed.",
- "generated": "2026-12-10T09:08:16-0500",
- "generated_ts": 1796911697,
+ "generated": "2026-12-10T10:08:14-0500",
+ "generated_ts": 1796915295,
  "window_hours": 48,
  "check_every_minutes": 5,
  "sources": [
@@ -13,8 +13,8 @@
   },
   {
    "source": "MJBizDaily",
-   "status": "ok",
-   "items": 30
+   "status": "unavailable",
+   "items": 0
   },
   {
    "source": "New Cannabis Ventures",
@@ -28,8 +28,8 @@
   },
   {
    "source": "StratCann (Canada)",
-   "status": "ok",
-   "items": 12
+   "status": "unavailable",
+   "items": 0
   },
   {
    "source": "Google News: intl cannabis",
@@ -37,8 +37,36 @@
    "items": 12
   }
  ],
- "new_this_run": 1,
+ "new_this_run": 2,
  "items": [
+  {
+   "id": "bipartisanpennsylvanialawmakersannounceseparatemarijuanalega",
+   "title": "Bipartisan Pennsylvania Lawmakers Announce Separate Marijuana Legalization Plans For 2027",
+   "link": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-separate-marijuana-legalization-plans-for-2027/",
+   "source": "Marijuana Moment",
+   "category": "US federal",
+   "is_law": true,
+   "states": [
+    "Pennsylvania"
+   ],
+   "published": "2026-12-10T10:05:56-0500",
+   "published_ts": 1796915156.0,
+   "first_seen": "2026-12-10T10:08:14-0500",
+   "first_seen_ts": 1796915295
+  },
+  {
+   "id": "bootsshoppersdrugmartandthecasefortreatingmedicalcannabisasp",
+   "title": "Boots, Shoppers Drug Mart and the Case for Treating Medical Cannabis as Pharma, Not Retail",
+   "link": "https://businessofcannabis.com/boots-shoppers-drug-mart-and-the-case-for-treating-medical-cannabis-as-pharma/",
+   "source": "Business of Cannabis (intl)",
+   "category": "International",
+   "is_law": false,
+   "states": [],
+   "published": "2026-12-10T09:57:17-0500",
+   "published_ts": 1796914637.0,
+   "first_seen": "2026-12-10T10:08:14-0500",
+   "first_seen_ts": 1796915295
+  },
   {
    "id": "senatehearingfocusesonchinasroleinusmarijuanamarketwithgopla",
    "title": "Senate Hearing Focuses On China\u2019s Role In U.S. Marijuana Market, With GOP Lawmakers Implying Legalization Helps Bad Actors",
@@ -394,19 +422,6 @@
    "published_ts": 1796752528.0,
    "first_seen": "2026-12-08T12:58:16-0500",
    "first_seen_ts": 1796752696
-  },
-  {
-   "id": "deasaysfederalcourtmistakenlyoverturneditsstancethatthesynth",
-   "title": "DEA Says Federal Court \u2018Mistakenly\u2019 Overturned Its Stance That The Synthetic Cannabis Compound HHC Is Illegal",
-   "link": "https://www.marijuanamoment.net/dea-says-federal-court-mistakenly-overturned-its-stance-that-the-synthetic-cannabis-compound-hhc-is-illegal/",
-   "source": "Marijuana Moment",
-   "category": "US federal",
-   "is_law": true,
-   "states": [],
-   "published": "2026-12-08T09:26:08-0500",
-   "published_ts": 1796739968.0,
-   "first_seen": "2026-12-08T09:28:12-0500",
-   "first_seen_ts": 1796740093
   }
  ]
 }
