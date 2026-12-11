@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11 05:45 EST",
+ "generated": "2026-12-11 11:45 EST",
  "window": {
   "start": "2026-11-11",
   "end": "2026-12-11",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "c9867d2808846219",
+ "fingerprint": "de19061987999d56",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -86,11 +86,11 @@
    "43079000"
   ],
   "mood": [
+   "43169012",
    "43130552",
    "43128283",
    "43102452",
-   "43079000",
-   "43050331"
+   "43079000"
   ],
   "ptsd": [
    "43103175",
@@ -142,10 +142,10 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 29,
+  "sleep": 28,
   "pain": 33,
-  "anxiety": 45,
-  "mood": 45,
+  "anxiety": 46,
+  "mood": 46,
   "ptsd": 9,
   "arthritis": 4,
   "inflammation": 17,
@@ -162,7 +162,7 @@
   "sleep": "2026-12-10",
   "pain": "2026-12-10",
   "anxiety": "2026-11-25",
-  "mood": "2026-12-03",
+  "mood": "2026-12-11",
   "ptsd": "2026-11-28",
   "arthritis": "2026-11-25",
   "inflammation": "2026-12-09",
@@ -176,6 +176,26 @@
   "ibd": "2026-12-11"
  },
  "papers": [
+  {
+   "pmid": "43169012",
+   "title": "Alcohol, cannabis use, and depression histories as markers of suicide attempts and medically serious suicide attempts: a longitudinal cohort study in Brazil.",
+   "journal": "Lancet Reg Health Am",
+   "date": "2026-12-11",
+   "pubdate": "2026-12-03",
+   "first_author": "Damiano et al.",
+   "doi": "10.1016/j.lana.2026.101720",
+   "grade": "obs",
+   "grade_label": "Observational",
+   "plain": {
+    "did": "Researchers looked at data on 2335 people (nobody was assigned a treatment).",
+    "found": "Findings support routine screening for alcohol use, cannabis use and depression in adolescent care. Self- and parent-reported measures, two-city public-school sampling, sparse serious events (n = 91) and attenuation with prospective-record definitions limit interpretation.",
+    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169012/",
+   "conditions": [
+    "mood"
+   ]
+  },
   {
    "pmid": "43168111",
    "title": "Ethanolamine Attenuates DSS-Induced Colitis in Mice and Alters Epithelial Barrier-Associated and Endocannabinoid-Related Responses.",
@@ -901,26 +921,6 @@
     "sleep",
     "pain",
     "nausea"
-   ]
-  },
-  {
-   "pmid": "43050331",
-   "title": "Resilience Factors Are Associated With Mental Health Outcomes Among Middle-Age and Older People With and Without HIV in the U.S. Deep South: A Quantitative Study.",
-   "journal": "J Assoc Nurses AIDS Care",
-   "date": "2026-11-18",
-   "pubdate": "2026-11-18",
-   "first_author": "Delgadillo et al.",
-   "doi": "10.1097/JNC.0000000000000717",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at data on 105 people (nobody was assigned a treatment).",
-    "found": "Moderation analyses revealed that higher self-rated successful aging was associated with not having clinically relevant depressive symptoms among people without HIV, not PWH.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43050331/",
-   "conditions": [
-    "mood"
    ]
   },
   {
