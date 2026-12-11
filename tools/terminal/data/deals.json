@@ -2,8 +2,8 @@
  "schema": "deals/3",
  "test": true,
  "region": "United States (all legal markets)",
- "checked": "2026-12-10 18:46 EST",
- "count": 613,
+ "checked": "2026-12-10 23:45 EST",
+ "count": 596,
  "chains": 59,
  "states_with_deals": 27,
  "by_state": {
@@ -20,13 +20,13 @@
   "GA": 0,
   "HI": 0,
   "IA": 0,
-  "IL": 20,
+  "IL": 15,
   "KY": 0,
   "LA": 0,
-  "MA": 24,
-  "MD": 15,
+  "MA": 17,
+  "MD": 14,
   "ME": 4,
-  "MI": 232,
+  "MI": 223,
   "MN": 0,
   "MO": 29,
   "MS": 6,
@@ -37,7 +37,7 @@
   "NM": 8,
   "NV": 20,
   "NY": 14,
-  "OH": 17,
+  "OH": 16,
   "OK": 0,
   "OR": 10,
   "PA": 10,
@@ -48,11 +48,11 @@
   "VA": 3,
   "VT": 0,
   "WA": 15,
-  "WV": 4
+  "WV": 10
  },
  "by_chain": {
-  "The Fire Station": 10,
-  "King of Budz": 29,
+  "The Fire Station": 6,
+  "King of Budz": 24,
   "Cannabis Club": 8,
   "Exclusive": 1,
   "Stay Lifted": 5,
@@ -77,12 +77,12 @@
   "Shangri-La": 7,
   "Firehouse DC": 9,
   "Cookies D.C.": 1,
-  "Trulieve": 20,
-  "Bud & Rita's": 10,
+  "Trulieve": 19,
+  "Bud & Rita's": 5,
   "Altius": 10,
   "Caroline's Cannabis": 10,
   "Temescal Wellness": 2,
-  "CommCan": 9,
+  "CommCan": 2,
   "NETA": 3,
   "Jenny's": 5,
   "Green Truck Farm": 4,
@@ -101,22 +101,22 @@
   "Inyo": 10,
   "Green Genius": 4,
   "Housing Works Cannabis Co.": 10,
-  "Pure Ohio Wellness": 7,
+  "Pure Ohio Wellness": 6,
   "Bridge City Collective": 10,
   "Vytal Options": 10,
   "Slater Center": 1,
   "Good Company Cannabis": 7,
-  "Zen Leaf": 7,
+  "Zen Leaf": 13,
   "Craft Cannabis": 1,
   "Kaleafa": 4,
   "Mary Mart": 10
  },
  "by_city": {
-  "Detroit, MI": 61,
+  "Detroit, MI": 60,
   "Ferndale, MI": 10,
-  "Inkster, MI": 5,
-  "Monroe, MI": 16,
-  "New Buffalo, MI": 22,
+  "Inkster, MI": 4,
+  "Monroe, MI": 14,
+  "New Buffalo, MI": 21,
   "Ann Arbor, MI": 11,
   "Jackson, MI": 5,
   "Ypsilanti, MI": 12,
@@ -148,20 +148,20 @@
   "Federal Heights, CO": 5,
   "Waterbury, CT": 7,
   "Washington, DC": 10,
-  "Chicago, IL": 10,
-  "Niles, IL": 10,
-  "Wadsworth, IL": 10,
-  "Sycamore, IL": 10,
-  "Forsyth, IL": 10,
+  "Chicago, IL": 5,
+  "Niles, IL": 5,
+  "Wadsworth, IL": 5,
+  "Sycamore, IL": 5,
+  "Forsyth, IL": 5,
   "Round Lake Beach, IL": 10,
   "Uxbridge, MA": 10,
   "Hopedale, MA": 10,
   "Framingham, MA": 2,
   "Hudson, MA": 2,
   "Pittsfield, MA": 2,
-  "Millis, MA": 9,
-  "Mansfield, MA": 9,
-  "Rehoboth, MA": 9,
+  "Millis, MA": 2,
+  "Mansfield, MA": 2,
+  "Rehoboth, MA": 2,
   "Brookline, MA": 3,
   "Northampton, MA": 3,
   "North Berwick, ME": 4,
@@ -180,9 +180,9 @@
   "Albuquerque, NM": 8,
   "Las Vegas, NV": 20,
   "New York (Manhattan), NY": 14,
-  "Dayton, OH": 7,
-  "London, OH": 7,
-  "Tallmadge, OH": 7,
+  "Dayton, OH": 6,
+  "London, OH": 6,
+  "Tallmadge, OH": 6,
   "Portland, OR": 10,
   "Harrisburg, PA": 10,
   "Kennett Square, PA": 10,
@@ -198,7 +198,7 @@
   "Des Moines, WA": 1,
   "Oak Harbor, WA": 1,
   "Tacoma, WA": 10,
-  "Morgantown, WV": 4
+  "Morgantown, WV": 10
  },
  "states": [
   {
@@ -289,7 +289,7 @@
    "code": "IL",
    "name": "Illinois",
    "market": "adult-use + medical",
-   "deals": 20,
+   "deals": 15,
    "sources": 3
   },
   {
@@ -324,21 +324,21 @@
    "code": "MD",
    "name": "Maryland",
    "market": "adult-use + medical",
-   "deals": 15,
+   "deals": 14,
    "sources": 3
   },
   {
    "code": "MA",
    "name": "Massachusetts",
    "market": "adult-use + medical",
-   "deals": 24,
+   "deals": 17,
    "sources": 8
   },
   {
    "code": "MI",
    "name": "Michigan",
    "market": "adult-use + medical",
-   "deals": 232,
+   "deals": 223,
    "sources": 35
   },
   {
@@ -415,7 +415,7 @@
    "code": "OH",
    "name": "Ohio",
    "market": "adult-use + medical",
-   "deals": 17,
+   "deals": 16,
    "sources": 2
   },
   {
@@ -492,7 +492,7 @@
    "code": "WV",
    "name": "West Virginia",
    "market": "medical only",
-   "deals": 4,
+   "deals": 10,
    "sources": 1
   }
  ],
@@ -503,8 +503,7 @@
    "url": "https://thefirestation.com/deals/",
    "robots": "allowed",
    "status": "ok",
-   "deals": 10,
-   "more": 7
+   "deals": 6
   },
   {
    "state": "MI",
@@ -520,7 +519,7 @@
    "url": "https://www.kingofbudz.com/michigan/detroit/deals",
    "robots": "allowed",
    "status": "ok",
-   "deals": 4
+   "deals": 3
   },
   {
    "state": "MI",
@@ -529,7 +528,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 5
+   "more": 4
   },
   {
    "state": "MI",
@@ -537,7 +536,7 @@
    "url": "https://www.kingofbudz.com/michigan/inkster/deals",
    "robots": "allowed",
    "status": "ok",
-   "deals": 5
+   "deals": 4
   },
   {
    "state": "MI",
@@ -545,7 +544,7 @@
    "url": "https://www.kingofbudz.com/michigan/monroe/deals",
    "robots": "allowed",
    "status": "ok",
-   "deals": 6
+   "deals": 4
   },
   {
    "state": "MI",
@@ -553,7 +552,7 @@
    "url": "https://www.kingofbudz.com/michigan/new-buffalo/deals",
    "robots": "allowed",
    "status": "ok",
-   "deals": 4
+   "deals": 3
   },
   {
    "state": "MI",
@@ -768,7 +767,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 48
+   "more": 53
   },
   {
    "state": "MI",
@@ -819,7 +818,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 57
+   "more": 52
   },
   {
    "state": "AZ",
@@ -846,7 +845,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 14
+   "more": 8
   },
   {
    "state": "AZ",
@@ -972,7 +971,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 2
+   "more": 1
   },
   {
    "state": "IL",
@@ -980,7 +979,7 @@
    "url": "https://budandritas.com/specials/",
    "robots": "allowed",
    "status": "ok",
-   "deals": 10
+   "deals": 5
   },
   {
    "state": "IL",
@@ -1054,7 +1053,7 @@
    "url": "https://commcan.com/weekly-deals-news/",
    "robots": "allowed",
    "status": "ok",
-   "deals": 9
+   "deals": 2
   },
   {
    "state": "MA",
@@ -1086,7 +1085,7 @@
    "url": "https://www.trulieve.com/discover/promotions/maryland",
    "robots": "allowed",
    "status": "ok",
-   "deals": 10
+   "deals": 9
   },
   {
    "state": "ME",
@@ -1111,7 +1110,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 64
+   "more": 63
   },
   {
    "state": "MO",
@@ -1120,7 +1119,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 7
+   "more": 3
   },
   {
    "state": "MO",
@@ -1262,7 +1261,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 2
+   "more": 6
   },
   {
    "state": "OH",
@@ -1270,7 +1269,7 @@
    "url": "https://pureohiowellness.com/",
    "robots": "allowed",
    "status": "ok",
-   "deals": 7
+   "deals": 6
   },
   {
    "state": "OR",
@@ -1360,7 +1359,8 @@
    "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
    "robots": "allowed",
    "status": "ok",
-   "deals": 4
+   "deals": 10,
+   "more": 1
   }
  ],
  "not_used": [
@@ -1632,126 +1632,6 @@
    "geo": "statewide"
   },
   {
-   "chain": "The Fire Station",
-   "store": "All TFS locations",
-   "city": "Upper Peninsula",
-   "cities": [],
-   "state": "MI",
-   "deal": "Bulk Deal \u2013 6/$20 Infused Pre-Rolls \u2014 Get any 6 Bonfire, Cheech & Chong, Goodlyfe, or Top Smoke Infused Pre-Rolls for $20. Offer valid while supplies last at all TFS locations. Not stackable with other discounts.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://thefirestation.com/event/bulk-deal-6-20-infused-pre-rolls/",
-   "region": {
-    "name": "Upper Peninsula",
-    "bbox": [
-     45.08,
-     -90.42,
-     47.5,
-     -83.35
-    ]
-   },
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "The Fire Station",
-   "store": "All TFS locations",
-   "city": "Upper Peninsula",
-   "cities": [],
-   "state": "MI",
-   "deal": "Bulk Deal \u2013 2/$50 Ounces \u2014 Get any 2 ounces of Dragonfly, Oceana Gardens, or OG Farms flower for $50. Offer valid while supplies last at all TFS locations. Not stackable with other discounts.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://thefirestation.com/event/bulk-deal-2-50-ounces/",
-   "region": {
-    "name": "Upper Peninsula",
-    "bbox": [
-     45.08,
-     -90.42,
-     47.5,
-     -83.35
-    ]
-   },
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "The Fire Station",
-   "store": "All TFS locations",
-   "city": "Upper Peninsula",
-   "cities": [],
-   "state": "MI",
-   "deal": "Bulk Deal \u2013 5/$100 Rosin \u2014 Get any 5 Brainwash, Peak, Strait-Fire, Trinity, or Wildcraft rosin for $100. Offer valid while supplies last at all TFS locations. Not stackable with other discounts.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://thefirestation.com/event/bulk-deals-5-100-rosin/",
-   "region": {
-    "name": "Upper Peninsula",
-    "bbox": [
-     45.08,
-     -90.42,
-     47.5,
-     -83.35
-    ]
-   },
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "The Fire Station",
-   "store": "All TFS locations",
-   "city": "Upper Peninsula",
-   "cities": [],
-   "state": "MI",
-   "deal": "Bulk Deal \u2013 2/$65 Pre-Roll Packs \u2014 Get any 2 pre-roll packs from Prive or 30 Pack for $65. Offer valid while supplies last at all TFS locations. Not stackable with other discounts.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://thefirestation.com/event/bulk-deal-2-65-pre-roll-packs/",
-   "region": {
-    "name": "Upper Peninsula",
-    "bbox": [
-     45.08,
-     -90.42,
-     47.5,
-     -83.35
-    ]
-   },
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Detroit",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE (Buy 2, Get 1 Free)",
-   "valid": "page said \u201c2 Hours Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://www.kingofbudz.com/michigan/detroit/deals/710-labs-all-concentrates-only-excludes-deli-buy-2-get-1-free",
-   "loc": [
-    0
-   ],
-   "geo": "store"
-  },
-  {
    "chain": "King of Budz",
    "store": "King of Budz Detroit",
    "city": "Detroit",
@@ -1760,7 +1640,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION)",
-   "valid": "page said \u201c3 Days Left\u201d when checked",
+   "valid": "page said \u201c2 Days Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -1779,7 +1659,7 @@
     "Detroit"
    ],
    "state": "MI",
-   "deal": "Creekside Farms - 28g Prepack Shake - 2 for $30 (Buy 2 for $30 Bootleggers - 28g Prepack - 2/$50 Buy 2 for $50 Local Grove - 3.5g Prepacks - 2/$50 Buy 2 for $50 Local Grove - 3.5g Prepacks - 4/$90 Buy 4 for $90 Society C - 3.5g Prepack - 2/$33 Buy 2 for $33 Creme Cultivation - 3.5g Prepacks - 2/$35 Buy 2 for $35 Shake N' Bake 28g Prepack Shake - 2/$36 Buy 2 for $36 Grown Rogue - Prepacked 3.5g - 2/$25 (Excludes Blue Runtz) Buy 2 for $25 Top5 Prepacked 3.5g 2/$50 Buy 2 for $50 Hytek 3.5g Prepack - 2/$45 Buy 2 for $45 Michigander Fire 3.5g Prepacked 2/$55 Buy 2 for $55 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria (SPECIAL RESERVE) 28g Prepacks 2 for $170 Buy 2 for $170 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 20 ) 710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE Buy 2, Get 1 Free Jeeter - ALL 2g VAPES - 30% OFF - Excludes NEW LIMITED EDITION 30% Off Secert Stash - 1g Disposable - BOGO Buy 1, Get 1 Free MKX - 2g Live Resin Disposable - (Deep Sleep) - 2 for $35 Buy 2 for $35 Muha Meds - 1g Cart - 5/$33 Buy 5 for $33 Muha Meds - 1g Cart - 5/$55 Buy 5 for $55 Local Grove - .5g Hash Rosin - 2/$55 Buy 2 for $55 Peninsula Gardens - .5g Rosin Disposables - 2/$50 Buy 2 for $50 Freshy Fine - 1g Live Resin Disposables - 2/$50 Buy 2 for $50 The 8th - 3g Disposable - 2/$35 Buy 2 for $35 Gas Hunters 2g Disposables - 2/$20 Buy 2 for $20 Superfire - 2g Disposables - 2/$30 Buy 2 for $30 Superfire - 1g Carts - 3/$15 Buy 3 for $15 No Bad Days - 1g Carts - 2/$10 Buy 2 for $10 Mitten Extracts 2g Disposable - 2/$36 Buy 2 for $36 Good Good - 3g Disposables - 2/$28 Buy 2 for $28 MKX 2g Disposables - 2/$28 Buy 2 for $28 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Muha Med - 2g Disposable - 2/$36 Buy 2 for $36 Pre Rolls Deals ( 40 ) Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION) 50% Off Pro Gro 1g Preroll - Buy 5 Get 5 FREE DEAL Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Mad Packs)",
+   "deal": "Creekside Farms - 28g Prepack Shake - 2 for $30 (Buy 2 for $30 Bootleggers - 28g Prepack - 2/$50 Buy 2 for $50 Local Grove - 3.5g Prepacks - 2/$50 Buy 2 for $50 Local Grove - 3.5g Prepacks - 4/$90 Buy 4 for $90 Society C - 3.5g Prepack - 2/$33 Buy 2 for $33 Creme Cultivation - 3.5g Prepacks - 2/$35 Buy 2 for $35 Shake N' Bake 28g Prepack Shake - 2/$36 Buy 2 for $36 Grown Rogue - Prepacked 3.5g - 2/$25 (Excludes Blue Runtz) Buy 2 for $25 Top5 Prepacked 3.5g 2/$50 Buy 2 for $50 Hytek 3.5g Prepack - 2/$45 Buy 2 for $45 Michigander Fire 3.5g Prepacked 2/$55 Buy 2 for $55 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria (SPECIAL RESERVE) 28g Prepacks 2 for $170 Buy 2 for $170 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 19 ) Jeeter - ALL 2g VAPES - 30% OFF - Excludes NEW LIMITED EDITION 30% Off Secert Stash - 1g Disposable - BOGO Buy 1, Get 1 Free MKX - 2g Live Resin Disposable - (Deep Sleep) - 2 for $35 Buy 2 for $35 Muha Meds - 1g Cart - 5/$33 Buy 5 for $33 Muha Meds - 1g Cart - 5/$55 Buy 5 for $55 Local Grove - .5g Hash Rosin - 2/$55 Buy 2 for $55 Peninsula Gardens - .5g Rosin Disposables - 2/$50 Buy 2 for $50 Freshy Fine - 1g Live Resin Disposables - 2/$50 Buy 2 for $50 The 8th - 3g Disposable - 2/$35 Buy 2 for $35 Gas Hunters 2g Disposables - 2/$20 Buy 2 for $20 Superfire - 2g Disposables - 2/$30 Buy 2 for $30 Superfire - 1g Carts - 3/$15 Buy 3 for $15 No Bad Days - 1g Carts - 2/$10 Buy 2 for $10 Mitten Extracts 2g Disposable - 2/$36 Buy 2 for $36 Good Good - 3g Disposables - 2/$28 Buy 2 for $28 MKX 2g Disposables - 2/$28 Buy 2 for $28 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Muha Med - 2g Disposable - 2/$36 Buy 2 for $36 Pre Rolls Deals ( 41 ) Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION) 50% Off Pro Gro 1g Preroll - Buy 5 Get 5 FREE DEAL Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Alien Brainz - 1.2g Infused Preroll - 10/$25 Buy 10 for $25 Mad Packs)",
    "valid": "page said \u201c2 for $9\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -1819,28 +1699,8 @@
     "Ferndale"
    ],
    "state": "MI",
-   "deal": "710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE (Buy 2, Get 1 Free)",
-   "valid": "page said \u201c2 Hours Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/710-labs-all-concentrates-only-excludes-deli-buy-2-get-1-free",
-   "loc": [
-    1
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
    "deal": "Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION)",
-   "valid": "page said \u201c3 Days Left\u201d when checked",
+   "valid": "page said \u201c2 Days Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2013,21 +1873,21 @@
   },
   {
    "chain": "King of Budz",
-   "store": "King of Budz Inkster",
-   "city": "Inkster",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
    "cities": [
-    "Inkster"
+    "Ferndale"
    ],
    "state": "MI",
-   "deal": "710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE (Buy 2, Get 1 Free)",
-   "valid": "page said \u201c2 Hours Left\u201d when checked",
+   "deal": "Covert Cups - 200mg Hash Rosin Cups - 2/$22 (Buy 2 for $22 Monopoly Melts - 200mg Hash Rosin Gummies AND Chocolate - 2/$25 Buy 2 for $25 2 for $15 Fern 2/$15 Edible (Pro Gro Gummies) Buy 2 for $15 Mac Pharms - 200mg - 6/$10 Buy 6 for $10 Northern Connections Infused Drink Mixes BOGO Buy 1, Get 1 Free FERN - 2/$26 Edible (potpots) Buy 2 for $26 fern 10/$16 Good Good 200mg Gummies Buy 10 for $16 FERN mix AND match 6 pack (feel) DEAL Smokiez - 200mg Gummies - 6 for $28 Buy 6 for $28 FERN - mix AND match $22 Bundle (gummydisposable) DEAL Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Mother Puckers OG 200mg Edibles Buy 3 for $15 Mother Puckers SUPER CHARGED 200mg - 3 for $16 Buy 3 for $16 5 for $22 EDIBLES Buy 5 for $22 5 for $16 EDIBLES Buy 5 for $16 3 for $22 PREROLLS Buy 3 for $22 Concentrates Deals ( 10 ) Afternoon Delite)",
+   "valid": "page said \u201c4 for $22\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
-   "url": "https://www.kingofbudz.com/michigan/inkster/deals/710-labs-all-concentrates-only-excludes-deli-buy-2-get-1-free",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/covert-cups-200mg-hash-rosin-cups-222",
    "loc": [
-    2
+    1
    ],
    "geo": "store"
   },
@@ -2040,7 +1900,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION)",
-   "valid": "page said \u201c3 Days Left\u201d when checked",
+   "valid": "page said \u201c2 Days Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2059,7 +1919,7 @@
     "Inkster"
    ],
    "state": "MI",
-   "deal": "GLO Farms 3.5g Prepack - 6 for $110 (Buy 6 for $110 Flower Power - 3.5g Prepacks - 2/$50 Buy 2 for $50 2 ODD 3.5g Prepack - 2/$30 Buy 2 for $30 OG Farms - 28g Prepack - 2/$45 Buy 2 for $45 Mad Packs - 3.5g Prepack - 2/$35 Buy 2 for $35 Seed Junky 3.5g Prepack - 2/$45 Buy 2 for $45 Local Grove - 14g - 2/$160 Buy 2 for $160 Local Grove - 3.5g Prepack - 4/$100 Buy 4 for $100 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 29 ) Jeeter - ALL 2g VAPES - 30% OFF - Excludes NEW LIMITED EDITION 30% Off Pressure Pack - 2g Disposable (Non Collabs) - 2 for $25 Buy 2 for $25 No Bad Days - 3g Disposable - 2/$45 Buy 2 for $45 Muha Meds - 2g Cart - 5/$55 Buy 5 for $55 Muha Meds - 1g Cart - 5/$33 Buy 5 for $33 Berry Green - 1g Cart - 8/$30 Buy 8 for $30 Dayzees - 1g Live Rosin Disposable - 2 for 70$ DEAL No Bad Days - 1g Disposables - 2/$20 Buy 2 for $20 Dabstract - 1g Live Resin Disposable - 2/$40 Buy 2 for $40 Mac Pharms - 1g Cart - 5/$30 Buy 5 for $30 Platinum Vapes - 1g Carts - 15/$87 Buy 15 for $87 MKX AND Mitten Extracts - 3g Disposable - Mix AND Match - 2/$55 Buy 2 for $55 Inkster - Go Kartz 1g Carts - 2/$8 Buy 2 for $8 Superfire 1g Cart - 2/$15 Buy 2 for $15 Superfire 2g Disposable - 2/$30 Buy 2 for $30 Amnesia - 2g Liquid Diamond Disposable - 2/$35 Buy 2 for $35 Boutiq - 2g Liquid Live Diamonds Disposable - 2 for $45 Buy 2 for $45 Mitten Extracts $25 Bundle DEAL Amnesia - 1g Carts - 5/$25 Buy 5 for $25 Mitten Extract 2G Disposable 2/$40 Buy 2 for $40 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 MKX - 1g 510 Carts - 3/$22 Buy 3 for $22 Pro Gro - 1g Live Resin Disposables - 2/$50 Buy 2 for $50 Mitten Extracts - 1g 510 Carts - 3/$22 Buy 3 for $22 Crude Boys Drip - 1g Carts - 15/$87 Buy 15 for $87 MKX - 1g Carts - 15/$87 Buy 15 for $87 Giggles 1g Live Rosin Cart - 15 for 75$ Buy 15 for $75 Mitten Extracts - 1g 510 Carts - 15/$109 Buy 15 for $109 Pre Rolls Deals ( 58 ) Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION) 50% Off Weed Snobs)",
+   "deal": "GLO Farms 3.5g Prepack - 6 for $110 (Buy 6 for $110 Flower Power - 3.5g Prepacks - 2/$50 Buy 2 for $50 2 ODD 3.5g Prepack - 2/$30 Buy 2 for $30 Bootleggers - 28g Prepack - 2/$50 Buy 2 for $50 OG Farms - 28g Prepack - 2/$45 Buy 2 for $45 Mad Packs - 3.5g Prepack - 2/$35 Buy 2 for $35 Seed Junky 3.5g Prepack - 2/$45 Buy 2 for $45 Local Grove - 14g - 2/$160 Buy 2 for $160 Local Grove - 3.5g Prepack - 4/$100 Buy 4 for $100 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 29 ) Jeeter - ALL 2g VAPES - 30% OFF - Excludes NEW LIMITED EDITION 30% Off Pressure Pack - 2g Disposable (Non Collabs) - 2 for $25 Buy 2 for $25 No Bad Days - 3g Disposable - 2/$45 Buy 2 for $45 Muha Meds - 2g Cart - 5/$55 Buy 5 for $55 Muha Meds - 1g Cart - 5/$33 Buy 5 for $33 Berry Green - 1g Cart - 8/$30 Buy 8 for $30 Dayzees - 1g Live Rosin Disposable - 2 for 70$ DEAL No Bad Days - 1g Disposables - 2/$20 Buy 2 for $20 Dabstract - 1g Live Resin Disposable - 2/$40 Buy 2 for $40 Mac Pharms - 1g Cart - 5/$30 Buy 5 for $30 Platinum Vapes - 1g Carts - 15/$87 Buy 15 for $87 MKX AND Mitten Extracts - 3g Disposable - Mix AND Match - 2/$55 Buy 2 for $55 Inkster - Go Kartz 1g Carts - 2/$8 Buy 2 for $8 Superfire 1g Cart - 2/$15 Buy 2 for $15 Superfire 2g Disposable - 2/$30 Buy 2 for $30 Amnesia - 2g Liquid Diamond Disposable - 2/$35 Buy 2 for $35 Boutiq - 2g Liquid Live Diamonds Disposable - 2 for $45 Buy 2 for $45 Mitten Extracts $25 Bundle DEAL Amnesia - 1g Carts - 5/$25 Buy 5 for $25 Mitten Extract 2G Disposable 2/$40 Buy 2 for $40 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 MKX - 1g 510 Carts - 3/$22 Buy 3 for $22 Pro Gro - 1g Live Resin Disposables - 2/$50 Buy 2 for $50 Mitten Extracts - 1g 510 Carts - 3/$22 Buy 3 for $22 Crude Boys Drip - 1g Carts - 15/$87 Buy 15 for $87 MKX - 1g Carts - 15/$87 Buy 15 for $87 Giggles 1g Live Rosin Cart - 15 for 75$ Buy 15 for $75 Mitten Extracts - 1g 510 Carts - 15/$109 Buy 15 for $109 Pre Rolls Deals ( 58 ) Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION) 50% Off Weed Snobs)",
    "valid": "page said \u201c3 for $28\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -2099,7 +1959,7 @@
     "Inkster"
    ],
    "state": "MI",
-   "deal": "Mad Packs - 1g Preroll - 2 for $9 (Buy 2 for $9 Swisher - 2pk 1.5g Blunts - 2/$28 Buy 2 for $28 Swisher - 5pk .5g Blunts - 2/$28 Buy 2 for $28 Dope Smoke - 1.2g Infused Prerolls - 10/$27 Buy 10 for $27 Dope Smoke - 1.2g Liquid Diamond Infused Prerolls - 3/$10 Buy 3 for $10 Presidential - 1.5g Blunt - 3/$50 Buy 3 for $50 Top Smoke - 1g Infused Prerolls - 10/$25 Buy 10 for $25 MAC Pharms - 1g Donut - 2/$38 Buy 2 for $38 Clout King AND Death Row - 1g Prerolls - 3/$28 - Mix AND Match Buy 3 for $28 Cloud 9 - 1.2g Infused Preroll - 5/$48 Buy 5 for $48 Tokers Choice - 5pk 1g Liquid Diamond Infused Rockets - 2/$35 Buy 2 for $35 No Bad Days - 1.2g Infused Preroll - 4/$11 Buy 4 for $11 No Bad Days - 1.2g Infused Preroll - 12/$28 Buy 12 for $28 Detroit Dope - 1.2g Infused Preroll - 3/$8 Buy 3 for $8 Thunder Canna 14pk 1g Prerolls - 2/$25 Buy 2 for $25 Presidential - 1g Moon Rock Infused Prerolls -2/$22 Buy 2 for $22 Cheech AND Chong Fire Styxx AND Cali-Blaze Infused Prerolls - 5/$28 Buy 5 for $28 Fly + Good Good - 1.2g Infused Prerolls - 3/$9 Buy 3 for $9 Homiez - 1.3g Infused Prerolls - 3/$12 Buy 3 for $12 Michigrown - 1g Prerolls - 4/$20 Buy 4 for $20 Juicees 1g Preroll - 3/$11 Buy 3 for $11 Pro Gro - 3-Pack 1g Bubble Hash Infused Prerolls - 2/$35 Buy 2 for $35 KOB Loosies AND Dragonfly - 1g Preroll - Mix AND Match - 15/$11 Buy 15 for $11 Hyman Eclairs - 1.5g Infused Prerolls - 2/$50 Buy 2 for $50 Stiiizy - 1g Infused Preroll - 3/$25 Buy 3 for $25 Stiiizy- 5pk Infused Prerolls - 3/$60 Buy 3 for $60 Stiiizy - 5pk Infused Blunts - 3/$62 Buy 3 for $62 Exotic Genetix 1g AND Loosies 1.25g Infused Prerolls - Mix AND Match 10/$20 Buy 10 for $20 Lowtek AND Freedom Green - 1g PreRoll - 3/$8 Buy 3 for $8 Goodlyfe - 1g Infused PreRoll - 4/$11 Buy 4 for $11 Goodlyfe - 1g Infused PreRoll - 12/$28 Buy 12 for $28 Pro Gro - 1g Prerolls - 5/$28 Buy 5 for $28 Cali-Blaze - 3pk Tarantula - 2/$33 Buy 2 for $33 Dragonfly - 1g Pre-Rolls - 10/$9 Buy 10 for $9 Local Grove - 1g Preroll - 5/$38 Buy 5 for $38 Candela 1.5g Infused Donuts - 2/$50 Buy 2 for $50 Cali-Blaze - 1g Tarantula - 5/$28 Buy 5 for $28 Dragon Slayer - 1.2g Infused Preroll - 3/$13 Buy 3 for $13 Cali-Blaze - 1.2g Infused Prerolls - 3/$20 Buy 3 for $20 Amnesia 1.3g Bubble Hash Infused Preroll - 3/$28 Buy 3 for $28 Local Grove Peninsula Seed Junky Flower Power Hytek AND Mad Packs - 1g P Buy 3 for $22 Boom Chaka Laka - 1.3g Infused Tarantula - 5/$33 Buy 5 for $33 3 FOR $12 HI-LO INFUSED PRE-ROLLS Buy 3 for $12 Edibles Deals ( 38 ) Choice Chews - MEGA CHEWS - 3/$12 Buy 3 for $12 Superfire - 200mg Gummies - 4/$10 Buy 4 for $10 Boom Chaka Laka - 200mg Hash Rosin Gummies - 3/$15 Buy 3 for $15 Hi-Lo - 200mg Live Resin Gummies - 3/$13 Buy 3 for $13 Tonic - 100mg Beverage - 2/$20 Buy 2 for $20 Northern Connections Infused Drink Mixes BOGO Buy 1, Get 1 Free Mitten Extracts - 200mg Gummies - 8/$20 Buy 8 for $20 Mix N' Match - Wana/Wyld/Good Tide/Camino 200mg Gummies - 2/$28 Buy 2 for $28 Banned - 200mg Wafer Stix AND Chocolate Covered Pretzels - 3/$28 Buy 3 for $28 Inkster - Banned - Potcorn - 3/$22 Buy 3 for $22 Hyman - 200mg Gummies - 5/$20 Buy 5 for $20 Covert Cups - 200mg Hash Rosin Cups - 3/$33 Buy 3 for $33 Gelato - Fat AND Weird Cookie - 2/$30 Buy 2 for $30 THCHEW 200mg Gummies - 7/$12 Buy 7 for $12 Mac Pharms - 200mg - 6/$10 Buy 6 for $10 Wana Gummies - 2/$28 Buy 2 for $28 Smokiez - 200mg Gummies - 6 for $28 Buy 6 for $28 PotCorn AND Soda $18 Bundle DEAL 200mg Edible Bundle - $20 DEAL Homiez - 200mg Gummies - 4/$10 Buy 4 for $10 Afternoon Delite 200mg Gummies - 5/$10 Buy 5 for $10 Made By A Farmer 200mg Gummies - 5/$25 Buy 5 for $25 Banned - 200mg Gummies - 6/$35 Buy 6 for $35 Cannalicious - 200MG RSO Gummies - 3/$28 Buy 3 for $28 Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Mother Puckers OG 200mg Edibles Buy 3 for $15 Mother Puckers SUPER CHARGED 200mg - 3 for $16 Buy 3 for $16 Peninsula Gardens 200MG Live Rosin Gummies - 3 for $33 Buy 3 for $33 MKX AND Choice - 200mg Gummies - 6/$22 Mix and Match Buy 6 for $22 Mojo 200mg Chocolates 5/$44 Buy 5 for $44 Gelato Last Bite Cones - 2/$22 Buy 2 for $22 Fresh Canna - 200mg Gummies - 4/$13 Buy 4 for $13 Play AND Good Good - 200mg Gummies - Mix AND Match - 10/$16 Buy 10 for $16 Amnesia Zerds 200mg Gummies 5/$22 Buy 5 for $22 Dope Rope - 200mg Gummy - 5/$13 Buy 5 for $13 Chill Medicated - 200mg Syrup - 2/$16 Buy 2 for $16 Barracuda - Chocolate Bars - 2/$22 Buy 2 for $22 Barracuda - Premium Chocolate Bars - 2/$40 Buy 2 for $40 Concentrates Deals ( 18 ) 710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE Buy 2, Get 1 Free Anarchy - 1g Concentrate - 14/$85 Buy 14 for $85 Stoned to the Bone - 1g Rosin - 3/$55 Buy 3 for $55 Inkster - Monopoly Melts - 1g Rosin - 2/$90 Buy 2 for $90 THCa 1g - The 8th AND Fresh Canna - 2/$18 Mix AND Match Buy 2 for $18 Gold Crown 1g Concentrate - 2/$18 Buy 2 for $18 Old School Hash 1g - 2/$40 Buy 2 for $40 Old School Hash - 2g - 2/$72 Buy 2 for $72 Dat Canna - 1g Rosin - 2/$65 Buy 2 for $65 Stickee 5g Live Resin - 2/$55 Buy 2 for $55 Peachy Hash AND Co. 1g Rosin - 2/$66 Buy 2 for $66 Local Grove - 1g Live Rosin - 2/$77 Buy 2 for $77 Anarchy 1g - Concentrate - 7/$55 Buy 7 for $55 Local Grove 1g Rosin - 3/$110 Buy 3 for $110 Peninsula Gardens 1g Rosin 2/$77 Buy 2 for $77 Top Smoke 1g Diamonds - 2/$13 Buy 2 for $13 Fresh Canna 1g Wax - 6/$44 Buy 6 for $44 Afternoon Delite - 1g Live Resin - 4/$22 Buy 4 for $22 Accessories Deals ( 2 ) King of Budz - Candle (Large) - 2/$20 Buy 2 for $20 King of Budz - Candle (Mini) - 2/$12 Buy 2 for $12 Topicals Deals ( 2 ) Chill Medicated - 1000mg THC:1000mg CBD Topical - 2/$85 Buy 2 for $85 Northern Connections - 200mg Topical Rub - 2/$20 Buy 2 for $20 UAW Members UAW membership 5% off for union members. Doesn't stack with happy hour pricing. 10%)",
+   "deal": "Mad Packs - 1g Preroll - 2 for $9 (Buy 2 for $9 Swisher - 2pk 1.5g Blunts - 2/$28 Buy 2 for $28 Swisher - 5pk .5g Blunts - 2/$28 Buy 2 for $28 Dope Smoke - 1.2g Infused Prerolls - 10/$27 Buy 10 for $27 Dope Smoke - 1.2g Liquid Diamond Infused Prerolls - 3/$10 Buy 3 for $10 Presidential - 1.5g Blunt - 3/$50 Buy 3 for $50 Top Smoke - 1g Infused Prerolls - 10/$25 Buy 10 for $25 MAC Pharms - 1g Donut - 2/$38 Buy 2 for $38 Clout King AND Death Row - 1g Prerolls - 3/$28 - Mix AND Match Buy 3 for $28 Cloud 9 - 1.2g Infused Preroll - 5/$48 Buy 5 for $48 Tokers Choice - 5pk 1g Liquid Diamond Infused Rockets - 2/$35 Buy 2 for $35 No Bad Days - 1.2g Infused Preroll - 4/$11 Buy 4 for $11 No Bad Days - 1.2g Infused Preroll - 12/$28 Buy 12 for $28 Detroit Dope - 1.2g Infused Preroll - 3/$8 Buy 3 for $8 Thunder Canna 14pk 1g Prerolls - 2/$25 Buy 2 for $25 Presidential - 1g Moon Rock Infused Prerolls -2/$22 Buy 2 for $22 Cheech AND Chong Fire Styxx AND Cali-Blaze Infused Prerolls - 5/$28 Buy 5 for $28 Fly + Good Good - 1.2g Infused Prerolls - 3/$9 Buy 3 for $9 Homiez - 1.3g Infused Prerolls - 3/$12 Buy 3 for $12 Michigrown - 1g Prerolls - 4/$20 Buy 4 for $20 Juicees 1g Preroll - 3/$11 Buy 3 for $11 Pro Gro - 3-Pack 1g Bubble Hash Infused Prerolls - 2/$35 Buy 2 for $35 KOB Loosies AND Dragonfly - 1g Preroll - Mix AND Match - 15/$11 Buy 15 for $11 Hyman Eclairs - 1.5g Infused Prerolls - 2/$50 Buy 2 for $50 Stiiizy - 1g Infused Preroll - 3/$25 Buy 3 for $25 Stiiizy- 5pk Infused Prerolls - 3/$60 Buy 3 for $60 Stiiizy - 5pk Infused Blunts - 3/$62 Buy 3 for $62 Exotic Genetix 1g AND Loosies 1.25g Infused Prerolls - Mix AND Match 10/$20 Buy 10 for $20 Lowtek AND Freedom Green - 1g PreRoll - 3/$8 Buy 3 for $8 Goodlyfe - 1g Infused PreRoll - 4/$11 Buy 4 for $11 Goodlyfe - 1g Infused PreRoll - 12/$28 Buy 12 for $28 Pro Gro - 1g Prerolls - 5/$28 Buy 5 for $28 Cali-Blaze - 3pk Tarantula - 2/$33 Buy 2 for $33 Dragonfly - 1g Pre-Rolls - 10/$9 Buy 10 for $9 Local Grove - 1g Preroll - 5/$38 Buy 5 for $38 Candela 1.5g Infused Donuts - 2/$50 Buy 2 for $50 Cali-Blaze - 1g Tarantula - 5/$28 Buy 5 for $28 Dragon Slayer - 1.2g Infused Preroll - 3/$13 Buy 3 for $13 Cali-Blaze - 1.2g Infused Prerolls - 3/$20 Buy 3 for $20 Amnesia 1.3g Bubble Hash Infused Preroll - 3/$28 Buy 3 for $28 Local Grove Peninsula Seed Junky Flower Power Hytek AND Mad Packs - 1g P Buy 3 for $22 Boom Chaka Laka - 1.3g Infused Tarantula - 5/$33 Buy 5 for $33 3 FOR $12 HI-LO INFUSED PRE-ROLLS Buy 3 for $12 Edibles Deals ( 38 ) Choice Chews - MEGA CHEWS - 3/$12 Buy 3 for $12 Superfire - 200mg Gummies - 4/$10 Buy 4 for $10 Boom Chaka Laka - 200mg Hash Rosin Gummies - 3/$15 Buy 3 for $15 Hi-Lo - 200mg Live Resin Gummies - 3/$13 Buy 3 for $13 Tonic - 100mg Beverage - 2/$20 Buy 2 for $20 Northern Connections Infused Drink Mixes BOGO Buy 1, Get 1 Free Mitten Extracts - 200mg Gummies - 8/$20 Buy 8 for $20 Mix N' Match - Wana/Wyld/Good Tide/Camino 200mg Gummies - 2/$28 Buy 2 for $28 Banned - 200mg Wafer Stix AND Chocolate Covered Pretzels - 3/$28 Buy 3 for $28 Inkster - Banned - Potcorn - 3/$22 Buy 3 for $22 Hyman - 200mg Gummies - 5/$20 Buy 5 for $20 Covert Cups - 200mg Hash Rosin Cups - 3/$33 Buy 3 for $33 Gelato - Fat AND Weird Cookie - 2/$30 Buy 2 for $30 THCHEW 200mg Gummies - 7/$12 Buy 7 for $12 Mac Pharms - 200mg - 6/$10 Buy 6 for $10 Wana Gummies - 2/$28 Buy 2 for $28 Smokiez - 200mg Gummies - 6 for $28 Buy 6 for $28 PotCorn AND Soda $18 Bundle DEAL 200mg Edible Bundle - $20 DEAL Homiez - 200mg Gummies - 4/$10 Buy 4 for $10 Afternoon Delite 200mg Gummies - 5/$10 Buy 5 for $10 Made By A Farmer 200mg Gummies - 5/$25 Buy 5 for $25 Banned - 200mg Gummies - 6/$35 Buy 6 for $35 Cannalicious - 200MG RSO Gummies - 3/$28 Buy 3 for $28 Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Mother Puckers OG 200mg Edibles Buy 3 for $15 Mother Puckers SUPER CHARGED 200mg - 3 for $16 Buy 3 for $16 Peninsula Gardens 200MG Live Rosin Gummies - 3 for $33 Buy 3 for $33 MKX AND Choice - 200mg Gummies - 6/$22 Mix and Match Buy 6 for $22 Mojo 200mg Chocolates 5/$44 Buy 5 for $44 Gelato Last Bite Cones - 2/$22 Buy 2 for $22 Fresh Canna - 200mg Gummies - 4/$13 Buy 4 for $13 Play AND Good Good - 200mg Gummies - Mix AND Match - 10/$16 Buy 10 for $16 Amnesia Zerds 200mg Gummies 5/$22 Buy 5 for $22 Dope Rope - 200mg Gummy - 5/$13 Buy 5 for $13 Chill Medicated - 200mg Syrup - 2/$16 Buy 2 for $16 Barracuda - Chocolate Bars - 2/$22 Buy 2 for $22 Barracuda - Premium Chocolate Bars - 2/$40 Buy 2 for $40 Concentrates Deals ( 17 ) Anarchy - 1g Concentrate - 14/$85 Buy 14 for $85 Stoned to the Bone - 1g Rosin - 3/$55 Buy 3 for $55 Inkster - Monopoly Melts - 1g Rosin - 2/$90 Buy 2 for $90 THCa 1g - The 8th AND Fresh Canna - 2/$18 Mix AND Match Buy 2 for $18 Gold Crown 1g Concentrate - 2/$18 Buy 2 for $18 Old School Hash 1g - 2/$40 Buy 2 for $40 Old School Hash - 2g - 2/$72 Buy 2 for $72 Dat Canna - 1g Rosin - 2/$65 Buy 2 for $65 Stickee 5g Live Resin - 2/$55 Buy 2 for $55 Peachy Hash AND Co. 1g Rosin - 2/$66 Buy 2 for $66 Local Grove - 1g Live Rosin - 2/$77 Buy 2 for $77 Anarchy 1g - Concentrate - 7/$55 Buy 7 for $55 Local Grove 1g Rosin - 3/$110 Buy 3 for $110 Peninsula Gardens 1g Rosin 2/$77 Buy 2 for $77 Top Smoke 1g Diamonds - 2/$13 Buy 2 for $13 Fresh Canna 1g Wax - 6/$44 Buy 6 for $44 Afternoon Delite - 1g Live Resin - 4/$22 Buy 4 for $22 Accessories Deals ( 2 ) King of Budz - Candle (Large) - 2/$20 Buy 2 for $20 King of Budz - Candle (Mini) - 2/$12 Buy 2 for $12 Topicals Deals ( 2 ) Chill Medicated - 1000mg THC:1000mg CBD Topical - 2/$85 Buy 2 for $85 Northern Connections - 200mg Topical Rub - 2/$20 Buy 2 for $20 UAW Members UAW membership 5% off for union members. Doesn't stack with happy hour pricing. 10%)",
    "valid": "page said \u201cOFF\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -2110,46 +1970,6 @@
     2
    ],
    "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Monroe",
-   "city": "Monroe",
-   "cities": [
-    "Monroe"
-   ],
-   "state": "MI",
-   "deal": "710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE (Buy 2, Get 1 Free)",
-   "valid": "page said \u201c2 Hours Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://www.kingofbudz.com/michigan/monroe/deals/710-labs-all-concentrates-only-excludes-deli-buy-2-get-1-free",
-   "loc": [
-    3
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Monroe",
-   "city": "Monroe",
-   "cities": [
-    "Monroe"
-   ],
-   "state": "MI",
-   "deal": "Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION)",
-   "valid": "page said \u201c3 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://www.kingofbudz.com/michigan/monroe/deals/jeeter-50-percent-off-all-prerolls-exludeds-limited-edition",
-   "loc": [
-    3
-   ],
-   "geo": "city"
   },
   {
    "chain": "King of Budz",
@@ -2179,7 +1999,7 @@
     "Monroe"
    ],
    "state": "MI",
-   "deal": "Yum Yum 3.5g Prepack 2/$43 (Buy 2 for $43 Top 5 3.5g Prepack 2/$58 Buy 2 for $58 Local Grove 3.5g 2/$60 Buy 2 for $60 Wise Guys - 3.5g Prepack 8/$115 Buy 8 for $115 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria (SPECIAL RESERVE) 28g Prepacks 2 for $170 Buy 2 for $170 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 20 ) Jeeter - ALL 2g VAPES - 30% OFF - Excludes NEW LIMITED EDITION 30% Off Budderface 1g Live Resin Carts 5 For $71 Buy 5 for $71 Dayzees - 1g Live Rosin Disposable - 2 for 70$ DEAL Fly 1g Carts 15/$66 Buy 15 for $66 Amnesia 1G Disposables 5 For $54 Buy 5 for $54 Pro Gro 1G Live Resin Disposables 4 For $100 Buy 4 for $100 Sauce Reserve 1G Disposables 2 For $54 Buy 2 for $54 Berry Green, Go Kartz)",
+   "deal": "Yum Yum 3.5g Prepack 2/$43 (Buy 2 for $43 Top 5 3.5g Prepack 2/$58 Buy 2 for $58 Local Grove 3.5g 2/$60 Buy 2 for $60 Wise Guys - 3.5g Prepack 8/$115 Buy 8 for $115 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria (SPECIAL RESERVE) 28g Prepacks 2 for $170 Buy 2 for $170 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 19 ) Budderface 1g Live Resin Carts 5 For $71 Buy 5 for $71 Dayzees - 1g Live Rosin Disposable - 2 for 70$ DEAL Fly 1g Carts 15/$66 Buy 15 for $66 Amnesia 1G Disposables 5 For $54 Buy 5 for $54 Pro Gro 1G Live Resin Disposables 4 For $100 Buy 4 for $100 Sauce Reserve 1G Disposables 2 For $54 Buy 2 for $54 Berry Green, Go Kartz)",
    "valid": "page said \u201c15 for $67\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -2199,7 +2019,7 @@
     "Monroe"
    ],
    "state": "MI",
-   "deal": "Play Go Kartz AND Berry Green 1g Carts 15/$67 (Buy 15 for $67 Platnium Vape Drip Crude Boys MKX AND Stickee 1g Carts 15/$107 Buy 15 for $107 Gelato Mitten AND Wise Guys 15/$109 Buy 15 for $109 Amnesia/Mac Pharm/No Bad Days 1g Cart 15/$80 Buy 15 for $80 MKX Bundle Deal DEAL Hyman Bundle Deal DEAL Stiiizy - 1g Disposable - 4/$60 Buy 4 for $60 Stiiizy - Pods - 4/$57 Buy 4 for $57 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Giggles 1g Live Rosin Cart - 15 for 75$ Buy 15 for $75 Party Favors - 1g Cart - 15 for 69$ DEAL .5g Live Resin Carts 3/$38 Buy 3 for $38 Pre Rolls Deals ( 18 ) Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION) 50% Off Giving Tree)",
+   "deal": "Play Go Kartz AND Berry Green 1g Carts 15/$67 (Buy 15 for $67 Platnium Vape Drip Crude Boys MKX AND Stickee 1g Carts 15/$107 Buy 15 for $107 Gelato Mitten AND Wise Guys 15/$109 Buy 15 for $109 Amnesia/Mac Pharm/No Bad Days 1g Cart 15/$80 Buy 15 for $80 MKX Bundle Deal DEAL Hyman Bundle Deal DEAL Stiiizy - 1g Disposable - 4/$60 Buy 4 for $60 Stiiizy - Pods - 4/$57 Buy 4 for $57 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Giggles 1g Live Rosin Cart - 15 for 75$ Buy 15 for $75 Party Favors - 1g Cart - 15 for 69$ DEAL .5g Live Resin Carts 3/$38 Buy 3 for $38 Pre Rolls Deals ( 17 ) Giving Tree)",
    "valid": "page said \u201c5 for $28\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -2219,7 +2039,7 @@
     "Monroe"
    ],
    "state": "MI",
-   "deal": "Giving Tree 1g Prerolls 5/$28 (Buy 5 for $28 Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Michigander Fire 1g Prerolls 2/$18 Buy 2 for $18 Thunder Canna 14-Pack Prerolls 2/$25 Buy 2 for $25 Jesters 1.5g Infused Prerolls 2/$15 Buy 2 for $15 Kush Cannon 1.8g Infused Donut 2/$45 Buy 2 for $45 Lowtek 1g Prerolls 28/$75 Buy 28 for $75 Mac Pharms 28-Pack Prerolls 2/$45 Buy 2 for $45 Michigrown ProGro AND M.I. Jane Prerolls 7 For $35 Buy 7 for $35 Tokers Choice - 1.5g Liquid Diamond Infused Rocket - 10/$30 Buy 10 for $30 Monroe - Dragonfly 1.25g Infused Prerolls 12/$32 Buy 12 for $32 Mac Pharms Infused 1.2g Preroll 12 For $32 Buy 12 for $32 Michigander Fire Bundle Deal DEAL 28/$25 KOB - Dragonfly Prerolls Buy 28 for $25 28/$35 Fly Prerolls Buy 28 for $35 Edibles Deals ( 17 ) Afternoon Delite - 200mg Gummies - Strawberry Banana (ONLY) - BOGO Buy 1, Get 1 Free Midnight Roots - 40% OFF 40% Off MuhaMeds - 200mg Gummies 10/$32 Buy 10 for $32 Northern Connections Infused Drink Mixes BOGO Buy 1, Get 1 Free Amnesia 200MG Zerds Gummies 10 For $45 Buy 10 for $45 Barracuda 2/$23 Buy 2 for $23 Play AND Good Good Gummies 10 For $18 Buy 10 for $18 Smokiez - 200mg Gummies - 6 for $28 Buy 6 for $28 Five Star True North Bundle Deal DEAL Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Mother Puckers OG 200mg Edibles Buy 3 for $15 Mother Puckers SUPER CHARGED 200mg - 3 for $16 Buy 3 for $16 Squishies - 200mg Rosin Gummies - 5 for $30 Buy 5 for $30 Chill Syrup 2/$16 Buy 2 for $16 Alien Brainz 10 For $28 Buy 10 for $28 Afternoon Delite Gummies 10 For $22 Buy 10 for $22 MKX Gummies 6 For $22 Buy 6 for $22 Concentrates Deals ( 9 ) 710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE Buy 2, Get 1 Free Afternoon Delite 1g Rosin 2/$30 Buy 2 for $30 Afternoon Delite 1g Resin 5/$25 Buy 5 for $25 Afternoon Delite 5g Rosin 2/$115 Buy 2 for $115 Anarchy 1g Concentrate 14/$85 Buy 14 for $85 Cannalicious 7g Live Resin Baller Jar - 2 for 80$ DEAL Fresh Canna AND Stickee 1g Live Resin 14/$108 Buy 14 for $108 Peachy 1G Live Rosin 2 For $71 Buy 2 for $71 Monopoly Melts 1G Rosin 2 For $90 Buy 2 for $90 Apparel Deals ( 1 ) Select KOB MERCH 50% OFF 50% Off Clones Deals ( 1 ) Exotic Nurseries Clones 2 For $50 Buy 2 for $50 Visit our Monroe dispensary or browse all King of Budz locations . Get deals delivered . More Ways to Save at King of Budz Monroe FREE)",
+   "deal": "Giving Tree 1g Prerolls 5/$28 (Buy 5 for $28 Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Michigander Fire 1g Prerolls 2/$18 Buy 2 for $18 Thunder Canna 14-Pack Prerolls 2/$25 Buy 2 for $25 Jesters 1.5g Infused Prerolls 2/$15 Buy 2 for $15 Kush Cannon 1.8g Infused Donut 2/$45 Buy 2 for $45 Lowtek 1g Prerolls 28/$75 Buy 28 for $75 Mac Pharms 28-Pack Prerolls 2/$45 Buy 2 for $45 Michigrown ProGro AND M.I. Jane Prerolls 7 For $35 Buy 7 for $35 Tokers Choice - 1.5g Liquid Diamond Infused Rocket - 10/$30 Buy 10 for $30 Monroe - Dragonfly 1.25g Infused Prerolls 12/$32 Buy 12 for $32 Mac Pharms Infused 1.2g Preroll 12 For $32 Buy 12 for $32 Michigander Fire Bundle Deal DEAL 28/$25 KOB - Dragonfly Prerolls Buy 28 for $25 28/$35 Fly Prerolls Buy 28 for $35 Edibles Deals ( 16 ) Afternoon Delite - 200mg Gummies - Strawberry Banana (ONLY) - BOGO Buy 1, Get 1 Free Midnight Roots - 40% OFF 40% Off MuhaMeds - 200mg Gummies 10/$32 Buy 10 for $32 Northern Connections Infused Drink Mixes BOGO Buy 1, Get 1 Free Amnesia 200MG Zerds Gummies 10 For $45 Buy 10 for $45 Barracuda 2/$23 Buy 2 for $23 Play AND Good Good Gummies 10 For $18 Buy 10 for $18 Smokiez - 200mg Gummies - 6 for $28 Buy 6 for $28 Five Star True North Bundle Deal DEAL Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Mother Puckers OG 200mg Edibles Buy 3 for $15 Mother Puckers SUPER CHARGED 200mg - 3 for $16 Buy 3 for $16 Squishies - 200mg Rosin Gummies - 5 for $30 Buy 5 for $30 Alien Brainz 10 For $28 Buy 10 for $28 Afternoon Delite Gummies 10 For $22 Buy 10 for $22 MKX Gummies 6 For $22 Buy 6 for $22 Concentrates Deals ( 8 ) Afternoon Delite 1g Rosin 2/$30 Buy 2 for $30 Afternoon Delite 1g Resin 5/$25 Buy 5 for $25 Afternoon Delite 5g Rosin 2/$115 Buy 2 for $115 Anarchy 1g Concentrate 14/$85 Buy 14 for $85 Cannalicious 7g Live Resin Baller Jar - 2 for 80$ DEAL Fresh Canna AND Stickee 1g Live Resin 14/$108 Buy 14 for $108 Peachy 1G Live Rosin 2 For $71 Buy 2 for $71 Monopoly Melts 1G Rosin 2 For $90 Buy 2 for $90 Apparel Deals ( 1 ) Select KOB MERCH 50% OFF 50% Off Clones Deals ( 1 ) Exotic Nurseries Clones 2 For $50 Buy 2 for $50 Visit our Monroe dispensary or browse all King of Budz locations . Get deals delivered . More Ways to Save at King of Budz Monroe FREE)",
    "valid": "page said \u201cFirst-Time Goodie Bag\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -2239,48 +2059,8 @@
     "New Buffalo"
    ],
    "state": "MI",
-   "deal": "710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE (Buy 2, Get 1 Free)",
-   "valid": "page said \u201c2 Hours Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://www.kingofbudz.com/michigan/new-buffalo/deals/710-labs-all-concentrates-only-excludes-deli-buy-2-get-1-free",
-   "loc": [
-    4
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz New Buffalo",
-   "city": "New Buffalo",
-   "cities": [
-    "New Buffalo"
-   ],
-   "state": "MI",
-   "deal": "Michigrown - 20% OFF",
-   "valid": "page said \u201c2 Hours Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://www.kingofbudz.com/michigan/new-buffalo/deals/michigrown-20-percent-off",
-   "loc": [
-    4
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz New Buffalo",
-   "city": "New Buffalo",
-   "cities": [
-    "New Buffalo"
-   ],
-   "state": "MI",
    "deal": "Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION)",
-   "valid": "page said \u201c3 Days Left\u201d when checked",
+   "valid": "page said \u201c2 Days Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2299,7 +2079,27 @@
     "New Buffalo"
    ],
    "state": "MI",
-   "deal": "Good Good + Mac Pharms Gummies 10/$20 (Buy 10 for $20 Concentrates Deals ( 11 ) 710 Labs - ALL CONCENTRATES ONLY (EXCLUDES DELI) - Buy 2 Get 1 FREE Buy 2, Get 1 Free Moxie Rosin 2/$70 Buy 2 for $70 The 8th THCA 2/$14 Buy 2 for $14 Hyman and Michigrown 1g Rosin 3/$90 Buy 3 for $90 Fire N' Ice 1g Rosin 5/$55 Buy 5 for $55 STICKEE 5G LIVE RESIN 3 FOR $80 Buy 3 for $80 Eastside Alchemy 1g Rosin 2/$90 Buy 2 for $90 Cannalicious 7g Live Resin Baller Jar - 2 for 80$ DEAL Cannalicious Shatter 4/$55 Buy 4 for $55 Afternoon Delite + Limit 1g Live Resin 10/$55 Buy 10 for $55 Rollganic + Stoned to the Bone + Afternoon Delite + Fresh Canna 4/$55 Buy 4 for $55 Apparel Deals ( 1 ) Select KOB MERCH 50% OFF 50% Off Subscribe to Daily Deals Join 250,000+ Email Subscribers for exclusive King of Budz New Buffalo dispensary deals on cannabis Visit our New Buffalo dispensary or browse all King of Budz locations . More Ways to Save at King of Budz New Buffalo FREE)",
+   "deal": "Gus Exotics Red 40 3.5g 2/$45 (Buy 2 for $45 GLO Farms 3.5g Prepack - 6 for $110 Buy 6 for $110 Creme Cultivation 3.5g 3/$45 Buy 3 for $45 Doob Squad 28g Prepack Shake - 2 for $72 (Collabs ONLY) Buy 2 for $72 Bootleggers - 28g Prepack - 2/$50 Buy 2 for $50 Local Grove 3.5g 4/$100 Buy 4 for $100 Euphoria 28g Prepacks 2 for $155 (Excludes Special Reserve) Buy 2 for $155 Euphoria (SPECIAL RESERVE) 28g Prepacks 2 for $170 Buy 2 for $170 Euphoria 3.5g Prepacks 2 for $20 (Excludes Special Reserve) Buy 2 for $20 Chronicles - 28g Prepack - 2 for $170 Buy 2 for $170 Vaporizers Deals ( 23 ) Jeeter - ALL 2g VAPES - 30% OFF - Excludes NEW LIMITED EDITION 30% Off Mac Pharms .5g Rosin Dispo 2/$35 Buy 2 for $35 Society C Live Resin Cart 5/$45 Buy 5 for $45 Pressure Pack - 2g Disposable (Non Collabs) - 2 for $25 Buy 2 for $25 Berry Green Carts 5/$25 Buy 5 for $25 Crude Boys 2g Disposable 2/$35 Buy 2 for $35 Sauce 1g Distillate Disposable BOGO Buy 1, Get 1 Free Dayzees - 1g Live Rosin Disposable - 2 for 70$ DEAL Sauce Live Resin Disposables 2/$52 Buy 2 for $52 Sauce 1g Disposable 4/$56 Buy 4 for $56 No Bad Days 1g Carts 5/$24 Buy 5 for $24 Mac Pharms Carts 10/$50 Buy 10 for $50 Jeeter 1g Liquid Diamond Disposables 3 for $55 Buy 3 for $55 Jeeter 1g Liquid Diamond Disposables - 2 for $38 Buy 2 for $38 Giggles 1g Live Rosin Cart - 15 for 75$ Buy 15 for $75 Party Favors - 1g Cart - 15 for 69$ DEAL Party Favors - 3g Disposables - 2 for $35 Buy 2 for $35 Amnesia Carts 15/$76 Buy 15 for $76 Go Kartz + Play + Fly Carts 10/$50 Buy 10 for $50 Stoned to the Bone Rosin Diposables 2/$33 Buy 2 for $33 MKX 1G CART 15/$87 Buy 15 for $87 Mitten + Gelato 1g Carts 6/$44 Buy 6 for $44 Amnesia 1g Disposables 5/$50 Buy 5 for $50 Pre Rolls Deals ( 19 ) Jeeter - 50% OFF ALL PREROLLS (EXLUDEDS LIMITED EDITION) 50% Off Boutiq Infused prerolls 2/$45 Buy 2 for $45 Dope Rope + Dope Smoke $5 DEAL Pro Gro 1g Preroll - Buy 5 Get 5 FREE DEAL Dragon Slayer - 1.2g Infused Preroll - 7 for $20 Buy 7 for $20 Weekly Deal Lowtek - 1g Prerolls 10/$25 Buy 10 for $25 Hyman - 3-Pack 1g Prerolls - 2/$35 Buy 2 for $35 Dope Smoke - 1.2g Liquid Diamond Infused Prerolls - 5/$15 Buy 5 for $15 Boom Chaka Laka Infused Prerolls 2/$15 Buy 2 for $15 Jeeter - 5-Pack .5g Quad Infused Prerolls - 3 for $85 Buy 3 for $85 Jeeter - 1g Quad Infused Preroll - 3 for $35 Buy 3 for $35 Toker's Choice 1.5g Liquid Diamond Infused Prerolls 10/$30 Buy 10 for $30 Euphoria Resin Royales 5/$25 Buy 5 for $25 Thunder Canna 14 - Pack Prerolls - 2/$25 Buy 2 for $25 Cheech AND Chong Infused Prerolls 5 for $34 Buy 5 for $34 Rollz Infused Prerolls 15/$18 Buy 15 for $18 Dragonfly 1g Preroll 25/$22 Buy 25 for $22 Cali-Blaze Prerolls 1.2G 5/$33 Buy 5 for $33 Local Grove Prerolls 5/$39 Buy 5 for $39 Edibles Deals ( 17 ) Pixils 2/$18 Buy 2 for $18 Magic gummies 15/$40 Buy 15 for $40 Flow gummies $16 DEAL Midnight Roots - 40% OFF 40% Off Northern Connections Infused Drink Mixes BOGO Buy 1, Get 1 Free Superfire 200mg Gummies 4/$10 Buy 4 for $10 Mitten Extracts 200mg Gummies 10 For $28 Buy 10 for $28 Smokiez - 200mg Gummies - 6 for $28 Buy 6 for $28 Smokiez - 1:1 Ratio Gummies - 6 for 35$ Buy 6 for $35 Mother Puckers OG 200mg Edibles Buy 3 for $15 Mother Puckers SUPER CHARGED 200mg - 3 for $16 Buy 3 for $16 Squishies - 200mg Rosin Gummies - 5 for $30 Buy 5 for $30 Afternoon Delite Gummies 10/$22 Buy 10 for $22 MKX 200mg Gummies 10/$33 Buy 10 for $33 Choice Chews 200mg Gummies 6/$22 Buy 6 for $22 Good Good, Mac Pharms)",
+   "valid": "page said \u201c10 for $20\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://www.kingofbudz.com/michigan/new-buffalo/deals/gus-exotics-red-40-35g-245",
+   "loc": [
+    4
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz New Buffalo",
+   "city": "New Buffalo",
+   "cities": [
+    "New Buffalo"
+   ],
+   "state": "MI",
+   "deal": "Good Good + Mac Pharms Gummies 10/$20 (Buy 10 for $20 Thunder Canna Gummies 15/$22 Buy 15 for $22 Concentrates Deals ( 10 ) Moxie Rosin 2/$70 Buy 2 for $70 The 8th THCA 2/$14 Buy 2 for $14 Hyman and Michigrown 1g Rosin 3/$90 Buy 3 for $90 Fire N' Ice 1g Rosin 5/$55 Buy 5 for $55 STICKEE 5G LIVE RESIN 3 FOR $80 Buy 3 for $80 Eastside Alchemy 1g Rosin 2/$90 Buy 2 for $90 Cannalicious 7g Live Resin Baller Jar - 2 for 80$ DEAL Cannalicious Shatter 4/$55 Buy 4 for $55 Afternoon Delite + Limit 1g Live Resin 10/$55 Buy 10 for $55 Rollganic + Stoned to the Bone + Afternoon Delite + Fresh Canna 4/$55 Buy 4 for $55 Apparel Deals ( 1 ) Select KOB MERCH 50% OFF 50% Off Subscribe to Daily Deals Join 250,000+ Email Subscribers for exclusive King of Budz New Buffalo dispensary deals on cannabis Visit our New Buffalo dispensary or browse all King of Budz locations . More Ways to Save at King of Budz New Buffalo FREE)",
    "valid": "page said \u201cFirst-Time Goodie Bag\u201d when checked",
    "until": "",
    "kind": "limited",
@@ -5629,107 +5429,7 @@
     "Monroe"
    ],
    "state": "MI",
-   "deal": "$7 OR 5/$30 - NORTH COAST POWER ZOWRS ROSIN GUMMIES 200MG",
-   "valid": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
-   "loc": [
-    23
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Monroe",
-   "city": "Monroe",
-   "cities": [
-    "Monroe"
-   ],
-   "state": "MI",
-   "deal": "$11.50 or 2/$20 - CAVIAR GOLD INFUSED PRE-ROLL 1.3G",
-   "valid": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
-   "loc": [
-    23
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Monroe",
-   "city": "Monroe",
-   "cities": [
-    "Monroe"
-   ],
-   "state": "MI",
-   "deal": "$12 OR 2/$20 - ARMADA CANNABIS CO. LIVE ROSIN SELTZER 50MG",
-   "valid": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
-   "loc": [
-    23
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Monroe",
-   "city": "Monroe",
-   "cities": [
-    "Monroe"
-   ],
-   "state": "MI",
-   "deal": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE: 3/$85 - MUHA MEDS 2X2 4G DISPOSABLES",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
-   "loc": [
-    23
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Monroe",
-   "city": "Monroe",
-   "cities": [
-    "Monroe"
-   ],
-   "state": "MI",
-   "deal": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE: 4/$95 - MUHA MEDS 4G SWITCH DISPOSABLES",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
-   "loc": [
-    23
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Monroe",
-   "city": "Monroe",
-   "cities": [
-    "Monroe"
-   ],
-   "state": "MI",
-   "deal": "$19.99 OR 2/$29 - FLOWER OZ'S",
+   "deal": "BOGO - DOJA PAK 3.5G",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5749,7 +5449,107 @@
     "Monroe"
    ],
    "state": "MI",
-   "deal": "BOGO - EDIBLE GEM",
+   "deal": "BOGO - KIVA BRANDS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
+   "loc": [
+    23
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Monroe",
+   "city": "Monroe",
+   "cities": [
+    "Monroe"
+   ],
+   "state": "MI",
+   "deal": "$7 OR 5/$30 - NORTH COAST POWER ZOWRS ROSIN GUMMIES 200MG",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
+   "loc": [
+    23
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Monroe",
+   "city": "Monroe",
+   "cities": [
+    "Monroe"
+   ],
+   "state": "MI",
+   "deal": "$11.50 or 2/$20 - CAVIAR GOLD INFUSED PRE-ROLL 1.3G",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
+   "loc": [
+    23
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Monroe",
+   "city": "Monroe",
+   "cities": [
+    "Monroe"
+   ],
+   "state": "MI",
+   "deal": "$12 OR 2/$20 - ARMADA CANNABIS CO. LIVE ROSIN SELTZER 50MG",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
+   "loc": [
+    23
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Monroe",
+   "city": "Monroe",
+   "cities": [
+    "Monroe"
+   ],
+   "state": "MI",
+   "deal": "3/$85 - MUHA MEDS 2X2 4G DISPOSABLES",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://shophod.com/stores/house-of-dank-monroe-laplaisance",
+   "loc": [
+    23
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Monroe",
+   "city": "Monroe",
+   "cities": [
+    "Monroe"
+   ],
+   "state": "MI",
+   "deal": "4/$95 - MUHA MEDS 4G SWITCH DISPOSABLES",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7033,7 +6833,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "Percent off 26 Like 50% off a brand",
+   "deal": "Percent off 29 Like 50% off a brand",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7073,7 +6873,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "25% Off Concentrates and RSO (Excludes Green Dot Labs)",
+   "deal": "25% off Flower and Pre-Rolls",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7093,7 +6893,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "50% Off Timeless",
+   "deal": "40% off Alien Labs & Connected Cannabis Co",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7113,7 +6913,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "40% Off Grow Sciences (excludes rosin products)",
+   "deal": "25% Off Green Dot Labs",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7133,7 +6933,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "50% Off Stiiizy AIO Vapes",
+   "deal": "50% Off Abstrakt 2g AIOs",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7153,7 +6953,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "40% Off Wyld (Excludes Wyld Ones)",
+   "deal": "50% Off Baked Bros (Excludes Brix)",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7173,7 +6973,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "50% Off Leafers",
+   "deal": "50% Off The Pharm",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7193,7 +6993,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "50% Off Select BRIQ 2g AIO",
+   "deal": "45% Off Stiiizy 40s Pre-Rolls",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7829,7 +7629,7 @@
     "San Francisco"
    ],
    "state": "CA",
-   "deal": "2 for $24.99 10 products",
+   "deal": "2 for $24.99 9 products",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -9083,7 +8883,7 @@
    "city": "",
    "cities": [],
    "state": "FL",
-   "deal": "2 for $35 7g Ground",
+   "deal": "4 for $100 Mix & Match",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -9099,9 +8899,9 @@
    "city": "",
    "cities": [],
    "state": "FL",
-   "deal": "Shop select 3.5g flower 2 for $50. Find $30 strains from Modern Flower, Sunshine Cannabis, Black Tuna, and more.",
-   "valid": "Valid 12/9\u201312/10",
-   "until": "2026-12-10",
+   "deal": "Top-shelf 3.5g Flower is in reach with 2 for $90, 3 for $120 or 4 for $140 from Cultivar, Khalifa Kush, Alien Labs, and Connected.",
+   "valid": "Valid 12/11\u201312/12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "Statewide promotions page; check your store.",
    "collected": "2026-12-10",
@@ -9115,9 +8915,9 @@
    "city": "",
    "cities": [],
    "state": "FL",
-   "deal": "2 for $20 Classic Gummies",
-   "valid": "Valid 12/9\u201312/10",
-   "until": "2026-12-10",
+   "deal": "4 for $50 Edibles",
+   "valid": "Valid 12/11\u201312/12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "Statewide promotions page; check your store.",
    "collected": "2026-12-10",
@@ -9131,25 +8931,9 @@
    "city": "",
    "cities": [],
    "state": "FL",
-   "deal": "2 for $60 Live Concentrates",
-   "valid": "Valid 12/9\u201312/10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "Statewide promotions page; check your store.",
-   "collected": "2026-12-10",
-   "url": "https://www.trulieve.com/discover/promotions/florida",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Trulieve",
-   "store": "Trulieve (Florida stores)",
-   "city": "",
-   "cities": [],
-   "state": "FL",
-   "deal": "2 for $25 Edibles Bundle",
-   "valid": "Valid 12/9\u201312/10",
-   "until": "2026-12-10",
+   "deal": "Shop 1g TruPODs for $35 or 2 for $60, or CDT TruPODs for $40 or 2 for $70. Plus, get a FREE TruSTIK with your TruPOD bundle.",
+   "valid": "Valid 12/11\u201312/12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "Statewide promotions page; check your store.",
    "collected": "2026-12-10",
@@ -9236,6 +9020,52 @@
    "url": "https://www.trulieve.com/discover/promotions/florida",
    "loc": [],
    "geo": "statewide"
+  },
+  {
+   "chain": "Trulieve",
+   "store": "Trulieve (Florida stores)",
+   "city": "",
+   "cities": [],
+   "state": "FL",
+   "deal": "Pediatric patients can receive 20% off every purchase.",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "Statewide promotions page; check your store.",
+   "collected": "2026-12-10",
+   "url": "https://www.trulieve.com/discover/promotions/florida",
+   "loc": [],
+   "geo": "statewide"
+  },
+  {
+   "chain": "Bud & Rita's",
+   "store": "Bud & Rita's",
+   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
+   "cities": [
+    "Chicago",
+    "Niles",
+    "Wadsworth",
+    "Sycamore",
+    "Forsyth"
+   ],
+   "state": "IL",
+   "deal": "Night Owl Discount \u2013 Moon Walker 1g Blunts 3 for $44",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://budandritas.com/specials/",
+   "loc": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+   ],
+   "geo": "store"
   },
   {
    "chain": "Bud & Rita's",
@@ -9340,186 +9170,6 @@
    ],
    "state": "IL",
    "deal": "20% Off IC Collective",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://budandritas.com/specials/",
-   "loc": [
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bud & Rita's",
-   "store": "Bud & Rita's",
-   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
-   "cities": [
-    "Chicago",
-    "Niles",
-    "Wadsworth",
-    "Sycamore",
-    "Forsyth"
-   ],
-   "state": "IL",
-   "deal": "Weekly (12/7 \u2013 12/13) \u2013 15% Off \u2013 Night Phantom",
-   "valid": "",
-   "until": "2026-12-13",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://budandritas.com/specials/",
-   "loc": [
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bud & Rita's",
-   "store": "Bud & Rita's",
-   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
-   "cities": [
-    "Chicago",
-    "Niles",
-    "Wadsworth",
-    "Sycamore",
-    "Forsyth"
-   ],
-   "state": "IL",
-   "deal": "Weekly \u2013 20% Off \u2013 Sol-Canna (Pre-Rolls excluded)",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://budandritas.com/specials/",
-   "loc": [
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bud & Rita's",
-   "store": "Bud & Rita's",
-   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
-   "cities": [
-    "Chicago",
-    "Niles",
-    "Wadsworth",
-    "Sycamore",
-    "Forsyth"
-   ],
-   "state": "IL",
-   "deal": "Weekly \u2013 20% Off \u2013 The Botanist, Superflux",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://budandritas.com/specials/",
-   "loc": [
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bud & Rita's",
-   "store": "Bud & Rita's",
-   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
-   "cities": [
-    "Chicago",
-    "Niles",
-    "Wadsworth",
-    "Sycamore",
-    "Forsyth"
-   ],
-   "state": "IL",
-   "deal": "Weekly \u2013 25% Off \u2013 OGeez!",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://budandritas.com/specials/",
-   "loc": [
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bud & Rita's",
-   "store": "Bud & Rita's",
-   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
-   "cities": [
-    "Chicago",
-    "Niles",
-    "Wadsworth",
-    "Sycamore",
-    "Forsyth"
-   ],
-   "state": "IL",
-   "deal": "Weekly \u2013 20% Off \u2013 Bedford Grow, Lula\u2019s, and Dabstract",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://budandritas.com/specials/",
-   "loc": [
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bud & Rita's",
-   "store": "Bud & Rita's",
-   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
-   "cities": [
-    "Chicago",
-    "Niles",
-    "Wadsworth",
-    "Sycamore",
-    "Forsyth"
-   ],
-   "state": "IL",
-   "deal": "Weekly \u2013 15% Off \u2013 Jeeter",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -10015,9 +9665,9 @@
     "Rehoboth"
    ],
    "state": "MA",
-   "deal": "30% off orders of $350 or more (cannabis products only).",
-   "valid": "12/04/26 \u2013 12/10/26",
-   "until": "2026-12-10",
+   "deal": "10% off orders of $50 or more (cannabis products only).",
+   "valid": "12/11/26 \u2013 12/17/26",
+   "until": "2026-12-17",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -10039,177 +9689,9 @@
     "Rehoboth"
    ],
    "state": "MA",
-   "deal": "Commcan Eighths 4 For $90: Cuban Linx, Strawberry Daze or White Widow",
-   "valid": "12/04/26 \u2013 12/10/26",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://commcan.com/weekly-deals-news/",
-   "loc": [
-    75,
-    76,
-    77
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "CommCan",
-   "store": "CommCan",
-   "city": "Millis \u00b7 Mansfield \u00b7 Rehoboth",
-   "cities": [
-    "Millis",
-    "Mansfield",
-    "Rehoboth"
-   ],
-   "state": "MA",
-   "deal": "High Dose High & Mellow Gummies: 2 for $50",
-   "valid": "12/04/26 \u2013 12/10/26",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://commcan.com/weekly-deals-news/",
-   "loc": [
-    75,
-    76,
-    77
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "CommCan",
-   "store": "CommCan",
-   "city": "Millis \u00b7 Mansfield \u00b7 Rehoboth",
-   "cities": [
-    "Millis",
-    "Mansfield",
-    "Rehoboth"
-   ],
-   "state": "MA",
-   "deal": "High Dose Overnight & Relief Gummies: 2 for $60",
-   "valid": "12/04/26 \u2013 12/10/26",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://commcan.com/weekly-deals-news/",
-   "loc": [
-    75,
-    76,
-    77
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "CommCan",
-   "store": "CommCan",
-   "city": "Millis \u00b7 Mansfield \u00b7 Rehoboth",
-   "cities": [
-    "Millis",
-    "Mansfield",
-    "Rehoboth"
-   ],
-   "state": "MA",
-   "deal": "CommCan Eighths \u2013 Cuban Linx, Strawberry Daze, White Widow: 2 for $50",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://commcan.com/weekly-deals-news/",
-   "loc": [
-    75,
-    76,
-    77
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "CommCan",
-   "store": "CommCan",
-   "city": "Millis \u00b7 Mansfield \u00b7 Rehoboth",
-   "cities": [
-    "Millis",
-    "Mansfield",
-    "Rehoboth"
-   ],
-   "state": "MA",
-   "deal": "CommCan 1g PreRolls \u2013 Any Strain: 3 for $18",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://commcan.com/weekly-deals-news/",
-   "loc": [
-    75,
-    76,
-    77
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "CommCan",
-   "store": "CommCan",
-   "city": "Millis \u00b7 Mansfield \u00b7 Rehoboth",
-   "cities": [
-    "Millis",
-    "Mansfield",
-    "Rehoboth"
-   ],
-   "state": "MA",
-   "deal": "Bite Gummies & Chocolates: 2 for $30 (Bite Relief not included)",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://commcan.com/weekly-deals-news/",
-   "loc": [
-    75,
-    76,
-    77
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "CommCan",
-   "store": "CommCan",
-   "city": "Millis \u00b7 Mansfield \u00b7 Rehoboth",
-   "cities": [
-    "Millis",
-    "Mansfield",
-    "Rehoboth"
-   ],
-   "state": "MA",
-   "deal": "Any Available 1g Live Resin Badder: $25/ea or 2 for $45",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://commcan.com/weekly-deals-news/",
-   "loc": [
-    75,
-    76,
-    77
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "CommCan",
-   "store": "CommCan",
-   "city": "Millis \u00b7 Mansfield \u00b7 Rehoboth",
-   "cities": [
-    "Millis",
-    "Mansfield",
-    "Rehoboth"
-   ],
-   "state": "MA",
-   "deal": "SIP Syrup 250mg: $20/ea or 2 for $35",
-   "valid": "",
-   "until": "",
+   "deal": "2 for $20 Bite High Dose Gummies \u2013 Social and Sleepy only",
+   "valid": "12/11/26 \u2013 12/17/26",
+   "until": "2026-12-17",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -10415,9 +9897,9 @@
    "city": "",
    "cities": [],
    "state": "MD",
-   "deal": "This week's Strain of the Week features Modern Flower 3.5g Super Lemon G, GMO Lato or Fruit Gushers and Redemption 3.5g Lemon Chery Diesel for $25. Or grab 2 for $45.",
-   "valid": "Valid 12/7\u201312/10",
-   "until": "2026-12-10",
+   "deal": "2 for $35 Co2lors 1g Vapes",
+   "valid": "Valid 12/10\u201312/16",
+   "until": "2026-12-16",
    "kind": "limited",
    "note": "Statewide promotions page; check your store.",
    "collected": "2026-12-10",
@@ -10431,9 +9913,9 @@
    "city": "",
    "cities": [],
    "state": "MD",
-   "deal": "30% Off Select Products",
-   "valid": "Valid 12/7\u201312/10",
-   "until": "2026-12-10",
+   "deal": "30% Off Disposable Vapes",
+   "valid": "Valid 12/11\u201312/12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "Statewide promotions page; check your store.",
    "collected": "2026-12-10",
@@ -10447,25 +9929,9 @@
    "city": "",
    "cities": [],
    "state": "MD",
-   "deal": "Buy any 2 vapes and get 25% off. Mix, match, and save on your go\u2013to vape picks.",
-   "valid": "Valid 12/10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "Statewide promotions page; check your store.",
-   "collected": "2026-12-10",
-   "url": "https://www.trulieve.com/discover/promotions/maryland",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
-   "chain": "Trulieve",
-   "store": "Trulieve (Maryland stores)",
-   "city": "",
-   "cities": [],
-   "state": "MD",
-   "deal": "Medical: $80 Half Oz",
-   "valid": "",
-   "until": "",
+   "deal": "BOGO 30% Off Curio Wellness & District Cannabis. Mix & match select favorites from Curio Wellness and District Cannabis and save on your second item.",
+   "valid": "Valid 12/11",
+   "until": "2026-12-11",
    "kind": "limited",
    "note": "Statewide promotions page; check your store.",
    "collected": "2026-12-10",
@@ -10571,7 +10037,7 @@
     "Kittery"
    ],
    "state": "ME",
-   "deal": "Buy One Get One Free \u2013 Pods",
+   "deal": "Cannabis Specials at Green Truck: Buy One Get One Free \u2013 Pods",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -10636,144 +10102,12 @@
   {
    "chain": "Greenlight",
    "store": "Greenlight (Missouri stores)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "3/$25 THC Design Flower (1g) and Prerolls (1g): Mix & match; must purchase 3 minimum for offer.",
-   "valid": "MONDAY-SATURDAY SPECIALS | December 7-12",
-   "until": "2026-12-12",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Missouri stores)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "2/$20 Gron MEGA Pearls (100mg): Mix & match; must purchase 2 minimum for offer.",
-   "valid": "MONDAY-SATURDAY SPECIALS | December 7-12",
-   "until": "2026-12-12",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Missouri stores)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "25% Off STiiiZY Disposables",
-   "valid": "MONDAY-SATURDAY SPECIALS | December 7-12",
-   "until": "2026-12-12",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Missouri stores)",
-   "city": "",
-   "cities": [],
-   "state": "MO",
-   "deal": "BOGO $1.00 Greenlight SILVER Half-Ounces (14g): Buy one at regular price, get second of equal or lesser value for $1.00. While supplies last.",
-   "valid": "MONDAY-SATURDAY SPECIALS | December 7-12",
-   "until": "2026-12-12",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Missouri stores)",
    "city": "Western Missouri stores",
    "cities": [],
    "state": "MO",
    "deal": "20% Off Purchases Up To $200 (Pre-Tax): Cannot be combined with any other discount.",
-   "valid": "MONDAY-THURSDAY | December 7-10",
-   "until": "2026-12-10",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -10805,8 +10139,8 @@
    "cities": [],
    "state": "MO",
    "deal": "25% Off Purchases Up To $300 (Pre-Tax): Cannot be combined with any other discount.",
-   "valid": "MONDAY-THURSDAY | December 7-10",
-   "until": "2026-12-10",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -10838,8 +10172,8 @@
    "cities": [],
    "state": "MO",
    "deal": "30% Off Purchases Over $300 (Pre-Tax): Cannot be combined with any other discount.",
-   "valid": "MONDAY-THURSDAY | December 7-10",
-   "until": "2026-12-10",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -10871,8 +10205,8 @@
    "cities": [],
    "state": "MO",
    "deal": "\ud83d\udfe2 3/$89 Vivid 8ths (3.5g) + LIMITED OFFER Holiday Tins (while supplies last): Excludes Special Smoke strains. Mix & match; Must purchase 3 minimum for offer.",
-   "valid": "MONDAY-THURSDAY | December 7-10",
-   "until": "2026-12-10",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -10904,8 +10238,8 @@
    "cities": [],
    "state": "MO",
    "deal": "2/$35, 4/$65, OR 8/$125 Greenlight SILVER Tier 8ths (3.5g)",
-   "valid": "MONDAY-THURSDAY | December 7-10",
-   "until": "2026-12-10",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -10937,8 +10271,140 @@
    "cities": [],
    "state": "MO",
    "deal": "2/$55, 4/$99 OR 8/$189 Greenlight PLATINUM 8ths (3.5g)",
-   "valid": "MONDAY-THURSDAY | December 7-10",
-   "until": "2026-12-10",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Missouri stores)",
+   "city": "Western Missouri stores",
+   "cities": [],
+   "state": "MO",
+   "deal": "2/$45, 4/$79 OR 8/$149 Nuthera 8ths (3.5g) <25% THC: Must purchase minimum quantity qualifier for offer.",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Missouri stores)",
+   "city": "Western Missouri stores",
+   "cities": [],
+   "state": "MO",
+   "deal": "2/$55, 4/$99, OR 8/$189 Nuthera 8ths (3.5g) >25% THC: Must purchase minimum quantity qualifier for offer.",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Missouri stores)",
+   "city": "Western Missouri stores",
+   "cities": [],
+   "state": "MO",
+   "deal": "2/$65, 4/$119, OR 8/$219 Good Day Farm Tier 1 8ths (3.5g): Must purchase minimum quantity qualifier for offer.",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Missouri stores)",
+   "city": "Western Missouri stores",
+   "cities": [],
+   "state": "MO",
+   "deal": "2/$55, 4/$99, OR 8/$189 Good Day Farm Tier 2 8ths (3.5g): Must purchase 2 minimum for offer.",
+   "valid": "FRIDAY-SATURDAY | December 11-12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -11034,9 +10500,9 @@
     "Kansas City"
    ],
    "state": "MO",
-   "deal": "Tank: 1g AIO Distillate Vape | BOGO 40% Off",
-   "valid": "december 10",
-   "until": "2026-12-10",
+   "deal": "3.5g Tier 2 Flower ( Peach Crescendo/Triangle Mints/ Grape Gas/Member Berry) | BOGO 40% Off (Mix and Match)",
+   "valid": "december 11",
+   "until": "2026-12-11",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -11055,9 +10521,30 @@
     "Kansas City"
    ],
    "state": "MO",
-   "deal": "Rove: All Vape Skus | BOGO 40% Off (Mix & Match)",
-   "valid": "december 10",
-   "until": "2026-12-10",
+   "deal": "*NEW* 1g Level 5 Infused Prerolls | BOGO 40% Off",
+   "valid": "december 11",
+   "until": "2026-12-11",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://codesdispensary.com/specials/",
+   "loc": [
+    100,
+    101
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Codes",
+   "store": "Codes (Missouri stores)",
+   "city": "Kansas City",
+   "cities": [
+    "Kansas City"
+   ],
+   "state": "MO",
+   "deal": "Tank: 1g AIO Distillate Vape | BOGO 40% Off",
+   "valid": "december 11",
+   "until": "2026-12-11",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -11077,8 +10564,8 @@
    ],
    "state": "MO",
    "deal": "Good Tide: 100mg (10pk) Rosin Gummies | BOGO 50% Off",
-   "valid": "december 10",
-   "until": "2026-12-10",
+   "valid": "december 11",
+   "until": "2026-12-11",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -11098,50 +10585,8 @@
    ],
    "state": "MO",
    "deal": "100mg THC (10pk) Rosin Wellness Gummies | BOGO 50% Off",
-   "valid": "december 10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://codesdispensary.com/specials/",
-   "loc": [
-    100,
-    101
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Codes",
-   "store": "Codes (Missouri stores)",
-   "city": "Kansas City",
-   "cities": [
-    "Kansas City"
-   ],
-   "state": "MO",
-   "deal": "Smokey River: 1g Cured Concentrate | 2 for $45",
-   "valid": "december 10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://codesdispensary.com/specials/",
-   "loc": [
-    100,
-    101
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Codes",
-   "store": "Codes (Missouri stores)",
-   "city": "Kansas City",
-   "cities": [
-    "Kansas City"
-   ],
-   "state": "MO",
-   "deal": "Farmer G: 1g Concentrate | 2 for $55",
-   "valid": "december 10",
-   "until": "2026-12-10",
+   "valid": "december 11",
+   "until": "2026-12-11",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -11161,8 +10606,29 @@
    ],
    "state": "MO",
    "deal": "1g/1.1g Live Resin Badder Concentrate | 3 for $95",
-   "valid": "december 10",
-   "until": "2026-12-10",
+   "valid": "december 11",
+   "until": "2026-12-11",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://codesdispensary.com/specials/",
+   "loc": [
+    100,
+    101
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Codes",
+   "store": "Codes (Missouri stores)",
+   "city": "Kansas City",
+   "cities": [
+    "Kansas City"
+   ],
+   "state": "MO",
+   "deal": "Vivid: 1g/1.1g Live Rosin Concentrate | 3 for $110",
+   "valid": "december 11",
+   "until": "2026-12-11",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -13012,193 +12478,9 @@
    "city": "",
    "cities": [],
    "state": "OH",
-   "deal": "ALL* | Rise & Shine: 15% Off Entire Purchase | IN DISPENSARY",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    127,
-    128,
-    129,
-    130,
-    131,
-    132
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Ohio stores)",
-   "city": "",
-   "cities": [],
-   "state": "OH",
-   "deal": "20% Off Rivieria Creek: Includes concentrates, disposables, flower, Infused preroll packs and gummies.",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    127,
-    128,
-    129,
-    130,
-    131,
-    132
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Ohio stores)",
-   "city": "",
-   "cities": [],
-   "state": "OH",
-   "deal": "$22 OR 2/$42 Find 8ths (3.5g)",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    127,
-    128,
-    129,
-    130,
-    131,
-    132
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Ohio stores)",
-   "city": "",
-   "cities": [],
-   "state": "OH",
-   "deal": "$75 OR 2/$140 Find Half-Ounces (14g)",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    127,
-    128,
-    129,
-    130,
-    131,
-    132
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Ohio stores)",
-   "city": "",
-   "cities": [],
-   "state": "OH",
-   "deal": "2/$24 King City Gardens Prerolls (1g): Mix & match; must purchase 2 minimum for offer.",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    127,
-    128,
-    129,
-    130,
-    131,
-    132
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Ohio stores)",
-   "city": "",
-   "cities": [],
-   "state": "OH",
-   "deal": "5/$85 Dialed In Classics Gummies (100mg): Mix & match; must purchase 5 minimum for offer.",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    127,
-    128,
-    129,
-    130,
-    131,
-    132
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Ohio stores)",
-   "city": "",
-   "cities": [],
-   "state": "OH",
-   "deal": "2/$55 Greenlight Cartridges (1g): Mix & match; must purchase 2 minimum for offer.",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    127,
-    128,
-    129,
-    130,
-    131,
-    132
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Ohio stores)",
-   "city": "",
-   "cities": [],
-   "state": "OH",
-   "deal": "2/$45 Greenlight Disposables (.5g): Mix & match; must purchase 2 minimum for offer.",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
-   "loc": [
-    127,
-    128,
-    129,
-    130,
-    131,
-    132
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Greenlight",
-   "store": "Greenlight (Ohio stores)",
-   "city": "",
-   "cities": [],
-   "state": "OH",
    "deal": "15% Off Entire Purchase: Online orders must be picked up no later than 11am for Rise & Shine special to be applied. Non-stacking with extra Offers during this timeframe.",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -13220,8 +12502,192 @@
    "cities": [],
    "state": "OH",
    "deal": "20% Off Buckeye Relief: Includes in-stock accessories, cartridges, disposables, flower, gummies, and infused & non-infused preroll packs; while supplies last.",
-   "valid": "MONDAY-THURSDAY SPECIALS | December 7-10",
-   "until": "2026-12-10",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Ohio stores)",
+   "city": "",
+   "cities": [],
+   "state": "OH",
+   "deal": "20% Off Galenas: Includes in-stock cartridges, concentrates, flower, and gummies. Non-stacking with other discounts or promotions. Selection may vary by location.",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Ohio stores)",
+   "city": "",
+   "cities": [],
+   "state": "OH",
+   "deal": "20% Off ROVE: Includes accessories, cartridges, pods, and infused preroll packs. Non-stacking with other discounts or promotions. Selection may vary by location.",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Ohio stores)",
+   "city": "",
+   "cities": [],
+   "state": "OH",
+   "deal": "$22 OR 2/$42 Find 8ths (3.5g)",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Ohio stores)",
+   "city": "",
+   "cities": [],
+   "state": "OH",
+   "deal": "$75 OR 2/$140 Find Half-Ounces (14g)",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Ohio stores)",
+   "city": "",
+   "cities": [],
+   "state": "OH",
+   "deal": "2/$24 King City Gardens Prerolls (1g): Mix & match; must purchase 2 minimum for offer.",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Ohio stores)",
+   "city": "",
+   "cities": [],
+   "state": "OH",
+   "deal": "5/$85 Dialed In Classics Gummies (100mg): Mix & match; must purchase 5 minimum for offer.",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Ohio stores)",
+   "city": "",
+   "cities": [],
+   "state": "OH",
+   "deal": "2/$55 Greenlight Cartridges (1g): Mix & match; must purchase 2 minimum for offer.",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://ohio.greenlightdispensary.com/greenlight-marijuana-specials/",
+   "loc": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Greenlight",
+   "store": "Greenlight (Ohio stores)",
+   "city": "",
+   "cities": [],
+   "state": "OH",
+   "deal": "2/$45 Greenlight Disposables (.5g): Mix & match; must purchase 2 minimum for offer.",
+   "valid": "FRIDAY-SATURDAY SPECIALS | December 11-12",
+   "until": "2026-12-12",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
@@ -13318,7 +12784,7 @@
     "Tallmadge"
    ],
    "state": "OH",
-   "deal": "Find your favorite Riviera Creek products 20% Off!",
+   "deal": "30% Off Grow Ohio Products!",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -13342,10 +12808,10 @@
     "Tallmadge"
    ],
    "state": "OH",
-   "deal": "Thursday only at Pure Ohio Wellness!: 30% Off",
+   "deal": "Friday only, find UB Good products 30% off!",
    "valid": "",
    "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
    "url": "https://pureohiowellness.com/",
@@ -13366,34 +12832,10 @@
     "Tallmadge"
    ],
    "state": "OH",
-   "deal": "Thursday only at Pure Ohio Wellness!: 20% Off",
+   "deal": "20% off Lighthouse Sciences products!",
    "valid": "",
    "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-10",
-   "url": "https://pureohiowellness.com/",
-   "loc": [
-    133,
-    134,
-    135
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Pure Ohio Wellness",
-   "store": "Pure Ohio Wellness",
-   "city": "Dayton \u00b7 London \u00b7 Tallmadge",
-   "cities": [
-    "Dayton",
-    "London",
-    "Tallmadge"
-   ],
-   "state": "OH",
-   "deal": "Thursday only at Pure Ohio Wellness!: Find Wyld products 30% Off!",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2026-12-10",
    "url": "https://pureohiowellness.com/",
@@ -14466,6 +13908,46 @@
     "Morgantown"
    ],
    "state": "WV",
+   "deal": "20% Off The Essence",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
+   "loc": [
+    152
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Zen Leaf",
+   "store": "Zen Leaf Morgantown",
+   "city": "Morgantown",
+   "cities": [
+    "Morgantown"
+   ],
+   "state": "WV",
+   "deal": "30% Off Grinders. While supplies last. Cannot be combined with any other discounts or offers. Valid at all WV Zen Leaf locations.",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
+   "loc": [
+    152
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Zen Leaf",
+   "store": "Zen Leaf Morgantown",
+   "city": "Morgantown",
+   "cities": [
+    "Morgantown"
+   ],
+   "state": "WV",
    "deal": "Buy A Puffco, GPen or Dip Device, Get 50% OFF a (the) Essence Concentrate. Limit 1 50% OFF Unit per Customer. While supplies last. Cannot be combined with other discounts or promotions.",
    "valid": "",
    "until": "",
@@ -14507,6 +13989,86 @@
    ],
    "state": "WV",
    "deal": "Free $10 Gift Card with Purchase of $100+ in Gift Cards. While supplies last. Must purchase $100+ in gift cards in one transaction. Gift Cards available in-store only.",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
+   "loc": [
+    152
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Zen Leaf",
+   "store": "Zen Leaf Morgantown",
+   "city": "Morgantown",
+   "cities": [
+    "Morgantown"
+   ],
+   "state": "WV",
+   "deal": "3.5g Flower 7g Flower: 20% OFF",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
+   "loc": [
+    152
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Zen Leaf",
+   "store": "Zen Leaf Morgantown",
+   "city": "Morgantown",
+   "cities": [
+    "Morgantown"
+   ],
+   "state": "WV",
+   "deal": "3.5g Flower 14g Flower: 20% OFF",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
+   "loc": [
+    152
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Zen Leaf",
+   "store": "Zen Leaf Morgantown",
+   "city": "Morgantown",
+   "cities": [
+    "Morgantown"
+   ],
+   "state": "WV",
+   "deal": "3.5g Flower 7g Flower 14g Flower: 20% OFF",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-10",
+   "url": "https://zenleafdispensaries.com/locations/morgantown/medical-menu/menu/discounts",
+   "loc": [
+    152
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Zen Leaf",
+   "store": "Zen Leaf Morgantown",
+   "city": "Morgantown",
+   "cities": [
+    "Morgantown"
+   ],
+   "state": "WV",
+   "deal": "1g Cartridge: 20% OFF",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -16055,9 +15617,9 @@
   "locations": 153,
   "store_points": 126,
   "city_points": 27,
-  "deals_store": 451,
-  "deals_city": 122,
-  "deals_statewide": 40
+  "deals_store": 441,
+  "deals_city": 120,
+  "deals_statewide": 35
  },
  "geo_note": "Store addresses come from each chain's own site and were geocoded with the US Census Bureau geocoder (OpenStreetMap Nominatim as a fallback). 'city' locations are the city centre where the exact store address isn't known. Distances are worked out in your browser; your location stays on your device.",
  "state_note": "Nebraska has a medical law but no operating dispensaries yet, so it is not listed. Georgia (low-THC oil) and Texas (TCUP) are limited medical programs.",
@@ -16068,5 +15630,5 @@
   "note": "Paid placement slot (not live). Sponsored deals will always be labeled and kept separate from, never ranked above, the free list."
  },
  "disclaimer": "21+ only. For adults 21 and older (or registered medical patients). Deals change often and can differ by store: always confirm with the store before you go. Listed from each dispensary's own public page; not an endorsement.",
- "generated": "2026-12-10 18:46 EST"
+ "generated": "2026-12-10 23:45 EST"
 }
