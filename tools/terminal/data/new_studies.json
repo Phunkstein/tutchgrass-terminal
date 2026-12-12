@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12 00:44 EST",
+ "generated": "2026-12-12 05:45 EST",
  "window": {
   "start": "2026-11-12",
   "end": "2026-12-12",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "240f3b5551d9fc58",
+ "fingerprint": "aa53615f05ff6fbd",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -61,6 +61,7 @@
  "by_condition": {
   "sleep": [
    "43164537",
+   "43176944",
    "43117019",
    "43015371",
    "43047344",
@@ -70,6 +71,7 @@
    "43164537",
    "43160279",
    "43159570",
+   "43176944",
    "43136167",
    "43137866",
    "43128283",
@@ -106,6 +108,8 @@
    "43154077",
    "43102610",
    "43102200",
+   "43176764",
+   "43176058",
    "43121503",
    "43033824",
    "43031926",
@@ -138,34 +142,35 @@
   "migraine": [],
   "ibd": [
    "43168111",
+   "43176764",
    "43105421"
   ]
  },
  "pubmed_counts": {
-  "sleep": 27,
-  "pain": 33,
-  "anxiety": 44,
+  "sleep": 29,
+  "pain": 34,
+  "anxiety": 45,
   "mood": 44,
   "ptsd": 9,
   "arthritis": 4,
-  "inflammation": 17,
-  "nausea": 10,
+  "inflammation": 19,
+  "nausea": 11,
   "appetite": 6,
-  "focus": 14,
+  "focus": 15,
   "fibromyalgia": 2,
   "ms": 6,
   "epilepsy": 17,
   "migraine": 3,
-  "ibd": 3
+  "ibd": 5
  },
  "newest": {
-  "sleep": "2026-12-10",
-  "pain": "2026-12-10",
+  "sleep": "2026-12-12",
+  "pain": "2026-12-12",
   "anxiety": "2026-11-25",
   "mood": "2026-12-11",
   "ptsd": "2026-11-28",
   "arthritis": "2026-11-25",
-  "inflammation": "2026-12-09",
+  "inflammation": "2026-12-12",
   "nausea": "2026-11-18",
   "appetite": "2026-11-19",
   "focus": "2026-12-06",
@@ -173,9 +178,71 @@
   "ms": "2026-11-18",
   "epilepsy": "2026-12-04",
   "migraine": null,
-  "ibd": "2026-12-11"
+  "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43176944",
+   "title": "Cannabinoids and Sleep: From Clinical Evidence to Neurobiological Mechanisms.",
+   "journal": "Molecules",
+   "date": "2026-12-12",
+   "pubdate": "2026-12-07",
+   "first_author": "Espinosa-Soto et al.",
+   "doi": "10.3390/molecules31234513",
+   "grade": "review",
+   "grade_label": "Narrative review",
+   "plain": {
+    "did": "An expert overview of existing research.",
+    "found": "These improvements may partly reflect relief of underlying symptoms, particularly pain, rather than a direct effect on sleep regulation. Furthermore, current evidence remains insufficient to confirm the superiority of broad- and full-spectrum formulations over isolated cannabinoids.",
+    "caveat": "An expert overview, not a systematic search. No new data."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176944/",
+   "conditions": [
+    "sleep",
+    "pain"
+   ]
+  },
+  {
+   "pmid": "43176764",
+   "title": "Endocannabinoid Signaling at the Gut-Vascular Interface in Inflammatory Bowel Disease.",
+   "journal": "Molecules",
+   "date": "2026-12-12",
+   "pubdate": "2026-11-26",
+   "first_author": "\u0160anti\u0107 et al.",
+   "doi": "10.3390/molecules31234331",
+   "grade": "review",
+   "grade_label": "Narrative review",
+   "plain": {
+    "did": "An expert overview of existing research.",
+    "found": "Research priorities include intestinal N-acylethanolamine metabolism, selective delivery to relevant immune populations, direct endothelial permeability measurements and paired intestinal and vascular outcomes.",
+    "caveat": "An expert overview, not a systematic search. No new data."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176764/",
+   "conditions": [
+    "inflammation",
+    "ibd"
+   ]
+  },
+  {
+   "pmid": "43176058",
+   "title": "Effect of Cannabidiol on the Anti-Inflammatory Response in Peripheral Blood Mononuclear Cells of Chickens.",
+   "journal": "Int J Mol Sci",
+   "date": "2026-12-12",
+   "pubdate": "2026-11-24",
+   "first_author": "Jongchansidtho et al.",
+   "doi": "10.3390/ijms272310619",
+   "grade": "cells",
+   "grade_label": "Cells only (lab dish)",
+   "plain": {
+    "did": "Lab-dish experiments; no people or animals were dosed.",
+    "found": "CBD reduced IL-10 expression compared with the LPS-treated group. These findings demonstrate the cytotoxicity of CBD and the effects of non-cytotoxic concentrations of CBD in reducing the expression of inflammation related genes, providing preliminary evidence to guide further investigation of its \u2026",
+    "caveat": "Lab-dish results are an early lead, not evidence of a health effect."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176058/",
+   "conditions": [
+    "inflammation"
+   ]
+  },
   {
    "pmid": "43169012",
    "title": "Alcohol, cannabis use, and depression histories as markers of suicide attempts and medically serious suicide attempts: a longitudinal cohort study in Brazil.",
