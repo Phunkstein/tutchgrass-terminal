@@ -3,7 +3,7 @@
   "start": "2025-06-11",
   "end": "2026-12-11"
  },
- "generated": "2026-12-11 00:45 EST",
+ "generated": "2026-12-11 21:45 EST",
  "source": "NCBI PubMed E-utilities",
  "conditions": {
   "sleep": {
@@ -14,7 +14,7 @@
     "insomnia"
    ],
    "cann_matches": 53,
-   "hol_matches": 340,
+   "hol_matches": 339,
    "cannabinoid": [
     {
      "pmid": "43164537",
@@ -69,6 +69,26 @@
    ],
    "holistic": [
     {
+     "pmid": "42632303",
+     "title": "Effects of morning versus evening exercise on sleep: a systematic review of comparative studies with a meta-analysis of randomized controlled trials.",
+     "journal": "Sleep Med Rev",
+     "date": "2026-08-20",
+     "tag": "META-ANALYSIS",
+     "first_author": "Souabni et al.",
+     "doi": "10.1016/j.smrv.2026.102358",
+     "conclusion": "Future research should identify the exercise-related and individual-level factors that moderate sleep responses to exercise timing to inform more personalized chrono-exercise strategies. REGISTRATION: PROSPERO (CRD42021277708)."
+    },
+    {
+     "pmid": "42049276",
+     "title": "Efficacy and safety of acupuncture for breast cancer-related insomnia: a systematic review and meta-analysis.",
+     "journal": "BMJ Support Palliat Care",
+     "date": "2026-06-29",
+     "tag": "META-ANALYSIS",
+     "first_author": "Zhang et al.",
+     "doi": "10.1136/spcare-2025-006052",
+     "conclusion": "Future rigorous RCTs using validated sham controls, standardized protocols, and objective outcomes are needed to confirm efficacy and guide practice. PROSPERO Registration number (ID: CRD42024559828)."
+    },
+    {
      "pmid": "40664502",
      "title": "Effects of various exercise interventions in insomnia patients: a systematic review and network meta-analysis.",
      "journal": "BMJ Evid Based Med",
@@ -77,26 +97,6 @@
      "first_author": "Bu et al.",
      "doi": "10.1136/bmjebm-2024-113512",
      "conclusion": "Exercise is an effective treatment for improving sleep in patients with insomnia. Among the various exercise interventions, yoga, Tai Chi and walking or jogging are more effective than other exercises. To further validate and strengthen these conclusions, large-scale, high-quality and well-designed RCTs are needed."
-    },
-    {
-     "pmid": "41470897",
-     "title": "Dietary Supplement Interventions and Sleep Quality Improvement: A Systematic Review and Meta-Analysis.",
-     "journal": "Nutrients",
-     "date": "2025-12-17",
-     "tag": "META-ANALYSIS",
-     "first_author": "Mei et al.",
-     "doi": "10.3390/nu17243952",
-     "conclusion": "These findings suggest that tryptophan, vitamin D, omega-3, zinc, and antioxidants may enhance sleep quality by decreasing SL, and WASO increases SE and extends TST, respectively."
-    },
-    {
-     "pmid": "40668370",
-     "title": "Evaluating the Effectiveness of Cognitive Behavioral Therapy for Insomnia in School Settings: A Systematic Review and Meta-Analysis.",
-     "journal": "Behav Sleep Med",
-     "date": "2025-07-16",
-     "tag": "META-ANALYSIS",
-     "first_author": "Ewart et al.",
-     "doi": "10.1080/15402002.2025.2529856",
-     "conclusion": "While sleep improvements were only observed for subjective sleep outcomes, this review suggests that school-based CBT-I may be an effective avenue to address adolescent insomnia. Given the limited evidence, we identify key methodological and implementation considerations to guide practice."
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (sleep[tiab] OR insomnia[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/11:2026/12/11[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -185,14 +185,14 @@
      "conclusion": "Physiotherapy techniques are effective in reducing pain in women with endometriosis, especially when applied locally."
     },
     {
-     "pmid": "42878220",
-     "title": "Mantra Meditation for Pain Conditions: A Systematic Review and Meta-Analysis.",
-     "journal": "Pain Res Manag",
-     "date": "2026-01-01",
+     "pmid": "41363159",
+     "title": "Manual therapy with exercise for neck pain.",
+     "journal": "Cochrane Database Syst Rev",
+     "date": "2025-12-09",
      "tag": "META-ANALYSIS",
-     "first_author": "Coitinho Biurra et al.",
-     "doi": "10.1155/prm/7796640",
-     "conclusion": "Further high-quality randomised controlled trials are required to determine the efficacy of MM in pain management. Current evidence suggests MM may improve selected psychological outcomes, including mental QoL, negative mood states and depression in chronic pain. These findings indicate that MM has potential as an adjuvant intervention within holistic, interdisciplinary approaches to pain management."
+     "first_author": "Chacko et al.",
+     "doi": "10.1002/14651858.CD011225.pub2",
+     "conclusion": "The combination of manual therapy with exercise may result in a moderate increase in function but no reduction in pain when compared with placebo for primarily chronic neck pain. A large reduction in pain and moderate increase in function may result when comparing manual therapy with exercise with no treatment. Only non-serious adverse events were reported. Other outcomes had varied certainty. Data on participant-rep"
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (\"chronic pain\"[tiab] OR \"neuropathic pain\"[tiab] OR neuropath*[tiab] OR \"pain\"[ti]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/11:2026/12/11[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -217,16 +217,6 @@
      "first_author": "Rutledge et al.",
      "doi": "10.3389/fnimg.2026.1860919",
      "conclusion": "The current literature on the putative anxiolytic effects of CBD is constrained by methodological variability and limited statistical power. Future studies should employ standardized paradigms, improve reporting practices, and include more diverse and adequately powered samples to clarify the neural correlates of CBD-related effects on stress and anxiety."
-    },
-    {
-     "pmid": "41447562",
-     "title": "The Prevalence of Cannabis Use Disorder in Individuals with Anxiety or Related Disorders: A Systematic Review.",
-     "journal": "J Dual Diagn",
-     "date": "2025-12-25",
-     "tag": "SR",
-     "first_author": "Coles et al.",
-     "doi": "10.1080/15504263.2025.2606019",
-     "conclusion": "Preliminary evidence suggests that individuals with ARDs may be susceptible to developing comorbid CUD. Current comorbidity rates may be higher among veterans with PTSD compared to adults in general population samples; however, due to the limited number of eligible studies and methodological heterogeneity, further research is needed to confirm this difference. Given the recent global increase in cannabis legalization"
     },
     {
      "pmid": "41864773",
@@ -290,7 +280,7 @@
    "goal": "mood",
    "background": [],
    "cann_matches": 53,
-   "hol_matches": 561,
+   "hol_matches": 562,
    "cannabinoid": [
     {
      "pmid": "41793962",
@@ -571,16 +561,6 @@
    ],
    "holistic": [
     {
-     "pmid": "42036268",
-     "title": "EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update.",
-     "journal": "Ann Rheum Dis",
-     "date": "2026-04-26",
-     "tag": "GUIDELINE",
-     "first_author": "Rausch Osthoff et al.",
-     "doi": "10.1016/j.ard.2026.03.006",
-     "conclusion": "The updated EULAR recommendations for PA should guide the development, conduct and evaluation of PA interventions and promotion, including the reduction of SB, in people with IA and OA. These recommendations should be implemented with consideration of individual needs, environmental conditions, and the broader national health care context."
-    },
-    {
      "pmid": "40692184",
      "title": "North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition position paper on the therapeutic drug monitoring in pediatric inflammatory bowel disease.",
      "journal": "J Pediatr Gastroenterol Nutr",
@@ -599,6 +579,16 @@
      "first_author": "Keshani et al.",
      "doi": "10.1093/nutrit/nuaf213",
      "conclusion": "The MD can significantly improve certain inflammation biomarkers, particularly hs-CRP, IL-6, and IL-17, supporting its potential role in reducing inflammation-related risks. However, further high-quality studies will be essential to confirm these findings."
+    },
+    {
+     "pmid": "41183718",
+     "title": "Meta-analysis of yoga-based mind-body interventions in the management of inflammatory bowel disease.",
+     "journal": "Complement Ther Med",
+     "date": "2025-11-01",
+     "tag": "META-ANALYSIS",
+     "first_author": "Pan et al.",
+     "doi": "10.1016/j.ctim.2025.103287",
+     "conclusion": "YMBIs alleviates psychological distress and enhance well-being in IBD patients, though their impact on disease progression remains uncertain. However, their effects on sleep quality and disease activity require further validation through high-quality clinical studies."
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (inflammation[ti] OR inflammatory[ti] OR \"C-reactive\"[tiab] OR cytokine*[ti]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/11:2026/12/11[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -637,14 +627,14 @@
    ],
    "holistic": [
     {
-     "pmid": "43012770",
-     "title": "Efficacy of ginger on chemotherapy-induced nausea and vomiting in breast cancer: A meta-analysis.",
-     "journal": "Medicine (Baltimore)",
-     "date": "2026-10-30",
+     "pmid": "42490841",
+     "title": "Efficacy and safety of acupuncture for chemotherapy-induced nausea and vomiting: a systematic review and meta-analysis of randomized controlled trial.",
+     "journal": "Front Neurol",
+     "date": "2026-07-03",
      "tag": "META-ANALYSIS",
-     "first_author": "Tian et al.",
-     "doi": "10.1097/MD.0000000000051071",
-     "conclusion": "Ginger appears to be safe for BC patients; however, its inhibitory effect on CINV remains inconclusive. Due to the limited number of available studies, accurate conclusions regarding the effectiveness of ginger in managing CINV in BC patients cannot be drawn. More rigorously designed, large-sample, high-quality randomized controlled trials are needed to validate the specific effects of ginger in this patient populati"
+     "first_author": "Chen et al.",
+     "doi": "10.3389/fneur.2026.1774507",
+     "conclusion": "This study confirms that acupuncture is effective as an adjunctive therapy for CINV. While future large-scale, rigorously designed RCTs are warranted to further validate these findings, the current evidence provides a robust rationale for its integration into clinical practice."
     },
     {
      "pmid": "40862831",
@@ -742,7 +732,7 @@
    "goal": "focus",
    "background": [],
    "cann_matches": 21,
-   "hol_matches": 405,
+   "hol_matches": 406,
    "cannabinoid": [
     {
      "pmid": "42704497",
@@ -817,14 +807,14 @@
      "conclusion": "Current low-certainty evidence suggests CBT is a promising and scalable intervention that shows potential in managing PSF, alleviating fatigue, and improving sleep and quality of life. To maximize potential therapeutic benefits, clinical programs might consider protocols lasting more than six weeks. However, due to high statistical heterogeneity and a pervasive lack of safety reporting, these findings should be inter"
     },
     {
-     "pmid": "41189304",
-     "title": "Effectiveness and acceptability of cognitive-behavioural therapy delivery formats for obsessive-compulsive disorder: network meta-analysis.",
-     "journal": "Br J Psychiatry",
-     "date": "2026-03-01",
+     "pmid": "41483880",
+     "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD.",
+     "journal": "J Affect Disord",
+     "date": "2026-01-01",
      "tag": "META-ANALYSIS",
-     "first_author": "Wang et al.",
-     "doi": "10.1192/bjp.2024.197",
-     "conclusion": "Most CBT delivery formats serve as potential alternatives to conventional individual CBT. Unguided self-help has lower but still moderate effects in reducing OCD symptom severity, and it holds important potential for assisting a larger number of individuals with OCD who face barriers to accessing treatments."
+     "first_author": "Liu et al.",
+     "doi": "10.1016/j.jad.2025.121107",
+     "conclusion": "CBT demonstrates efficacy for core and associated symptoms of adult ADHD, with the optimal intervention strategy varying meaningfully by outcome and modality. A symptom-guided, stepped-care approach is supported: group-based CBT formats are preferable for targeting core symptoms and executive function, while individual CBT better addresses emotional dysregulation and quality of life. The combination of CBT with medic"
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (cognition[ti] OR cognitive[ti] OR memory[ti] OR attention[ti] OR ADHD[ti]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/11:2026/12/11[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -873,16 +863,6 @@
    ],
    "holistic": [
     {
-     "pmid": "41546125",
-     "title": "Brazilian Society of Rheumatology's fibromyalgia treatment guidelines - part I: monitoring and non-pharmacological management.",
-     "journal": "Adv Rheumatol",
-     "date": "2026-01-16",
-     "tag": "GUIDELINE",
-     "first_author": "Heymann et al.",
-     "doi": "10.1186/s42358-025-00507-x",
-     "conclusion": "Effective management requires a structured, interdisciplinary approach that emphasizes treatment adherence and patient education.This guidelines from the Brazilian Society of Rheumatology (SBR) provide an updated review of the 2010 recommendations, incorporating recent evidence to refine both pharmacological and non-pharmacological therapeutic strategies, and are presented in two separate articles, covering aspects o"
-    },
-    {
      "pmid": "42551246",
      "title": "Effects of resistance exercise dose on pain intensity and disease impact among individuals with fibromyalgia: a systematic review with meta-analysis.",
      "journal": "Ann Phys Rehabil Med",
@@ -901,6 +881,16 @@
      "first_author": "Rech et al.",
      "doi": "10.1016/j.jbmt.2026.05.010",
      "conclusion": "Resistance-based exercise programs provide modest but meaningful benefits for managing multiple symptoms of fibromyalgia. A low-dose, moderate-intensity protocol may be sufficient to yield improvements and should be recommended as part of a multidisciplinary treatment approach."
+    },
+    {
+     "pmid": "41906320",
+     "title": "A Systematic Review and Meta-Analysis Examining the Effect of Mindfulness Based Stress Reduction on Pain Severity and Quality of Life in People Living With Fibromyalgia.",
+     "journal": "Eur J Pain",
+     "date": "2026-04-01",
+     "tag": "META-ANALYSIS",
+     "first_author": "Walsh et al.",
+     "doi": "10.1002/ejp.70239",
+     "conclusion": "MBSR improves pain catastrophising and quality of life in people with FM at short and long term follow up; pain severity and depression were not significantly alleviated versus active control. OSF Registration: DOI 10.17605/OSF.IO/TJ5HX."
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (fibromyalgia[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/11:2026/12/11[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -914,7 +904,7 @@
     "ms_spasticity"
    ],
    "cann_matches": 9,
-   "hol_matches": 56,
+   "hol_matches": 55,
    "cannabinoid": [
     {
      "pmid": "42506315",
@@ -959,6 +949,16 @@
    ],
    "holistic": [
     {
+     "pmid": "42118325",
+     "title": "Oral antipyretics for fatigue alleviation and exercise enhancement in adults with multiple sclerosis: a systematic review and meta-analysis.",
+     "journal": "Neurol Sci",
+     "date": "2026-05-12",
+     "tag": "META-ANALYSIS",
+     "first_author": "Ibrahim et al.",
+     "doi": "10.1007/s10072-026-09090-5",
+     "conclusion": "Aspirin and acetaminophen may offer benefits in alleviating fatigue, enhancing thermoregulation, and improving exercise endurance in MS patients. These findings suggest that nurses should consider the potential role of aspirin in symptom management, with further research needed to confirm efficacy and safety."
+    },
+    {
      "pmid": "42089766",
      "title": "Efficacy of Manual Massage Therapy on Spasticity in Patients with Stroke and Cerebral Palsy: A Systematic Review and Meta-Analysis.",
      "journal": "NeuroRehabilitation",
@@ -977,16 +977,6 @@
      "first_author": "Piatti et al.",
      "doi": "10.1177/09574271261444952",
      "conclusion": "The meta-analysis showed significant efficacy of VPT against control using the DHI as outcome measure (Hedges' g = 1.451, CI [0.190, 2.713]).In conclusion, VPT is a safe approach in reducing dizziness-related disability of PwMS. Further studies are needed to refine assessment methods and explore individualized approaches."
-    },
-    {
-     "pmid": "41678965",
-     "title": "Effects of respiratory muscle training on respiratory function, exercise capacity and quality of life in people with multiple sclerosis: a systematic review and meta-analysis.",
-     "journal": "Mult Scler Relat Disord",
-     "date": "2026-02-03",
-     "tag": "META-ANALYSIS",
-     "first_author": "Chen et al.",
-     "doi": "10.1016/j.msard.2026.107034",
-     "conclusion": "RMT effectively improves respiratory muscle strength and pulmonary function in individuals with MS, and positively impacts specific Physical Functioning domains of HRQoL. However, current evidence does not support an improvement in functional exercise capacity. Despite the limited number of included studies, RMT shows promise as an adjunctive therapy for targeted respiratory rehabilitation. This study provides a foun"
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (\"multiple sclerosis\"[tiab] OR spasticity[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/11:2026/12/11[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -1177,16 +1167,6 @@
      "conclusion": "This report has been compiled by pediatric gastroenterologists on behalf of the North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition IBD committee after extensive review of the current literature. The purpose of this clinical position statement is to provide guidance to clinicians in the use of TDM to optimize the treatment of children with IBD."
     },
     {
-     "pmid": "42942906",
-     "title": "Dietary Polyphenols as Adjunctive Therapy for Inflammatory Bowel Disease: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
-     "journal": "Nutrients",
-     "date": "2026-10-12",
-     "tag": "META-ANALYSIS",
-     "first_author": "Dong et al.",
-     "doi": "10.3390/nu18203335",
-     "conclusion": "Curcumin has the most extensive adjunctive evidence base in UC but effect estimates for several outcomes were imprecise or sensitive to study design. Evidence in CD is still lacking."
-    },
-    {
      "pmid": "42536534",
      "title": "A systematic review and meta-analysis of acupuncture for intestinal protection and underlying mechanisms in animal models of ulcerative colitis.",
      "journal": "Medicine (Baltimore)",
@@ -1195,6 +1175,16 @@
      "first_author": "Zhang et al.",
      "doi": "10.1097/MD.0000000000049951",
      "conclusion": "The findings indicate that in animal models of UC, acupuncture may confer protection through the inhibition of inflammatory responses and the restoration of the intestinal mucosal barrier."
+    },
+    {
+     "pmid": "42437372",
+     "title": "Meta-Analysis: Crohn's Disease Exclusion Diet for Induction and Maintenance in Crohn's Disease.",
+     "journal": "Aliment Pharmacol Ther",
+     "date": "2026-07-12",
+     "tag": "META-ANALYSIS",
+     "first_author": "Batra et al.",
+     "doi": "10.1111/apt.70857",
+     "conclusion": "CDED-based dietary interventions appear to be efficacious for inducing remission in Crohn's disease. Well-designed randomised trials are required to further validate the use of CDED as a whole food approach in the induction and maintenance of remission in Crohn's Disease."
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (Crohn*[tiab] OR colitis[tiab] OR \"inflammatory bowel\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/11:2026/12/11[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
