@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13 00:44 EST",
+ "generated": "2026-12-13 04:45 EST",
  "window": {
   "start": "2026-11-13",
   "end": "2026-12-13",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "26e78e5651900a87",
+ "fingerprint": "2e540ea0bdec3736",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -81,13 +81,16 @@
    "43061767",
    "43035867",
    "43122126",
-   "43047344"
+   "43047344",
+   "43179622"
   ],
   "anxiety": [
+   "43180026",
    "43079000"
   ],
   "mood": [
    "43169012",
+   "43180026",
    "43130552",
    "43128283",
    "43102452",
@@ -102,6 +105,7 @@
    "43079676"
   ],
   "inflammation": [
+   "43180164",
    "43159251",
    "43154077",
    "43102610",
@@ -146,12 +150,12 @@
  },
  "pubmed_counts": {
   "sleep": 27,
-  "pain": 33,
-  "anxiety": 44,
-  "mood": 43,
+  "pain": 34,
+  "anxiety": 45,
+  "mood": 44,
   "ptsd": 8,
   "arthritis": 4,
-  "inflammation": 18,
+  "inflammation": 19,
   "nausea": 11,
   "appetite": 6,
   "focus": 15,
@@ -164,8 +168,8 @@
  "newest": {
   "sleep": "2026-12-12",
   "pain": "2026-12-12",
-  "anxiety": "2026-11-25",
-  "mood": "2026-12-11",
+  "anxiety": "2026-12-12",
+  "mood": "2026-12-12",
   "ptsd": "2026-11-28",
   "arthritis": "2026-11-25",
   "inflammation": "2026-12-12",
@@ -198,6 +202,67 @@
    "conditions": [
     "sleep",
     "pain"
+   ]
+  },
+  {
+   "pmid": "43179622",
+   "title": "Cannabidiol modulation of glycine receptors: An emerging mechanism for chronic pain treatment.",
+   "journal": "Mol Pharmacol",
+   "date": "2026-12-12",
+   "pubdate": "2026-11-02",
+   "first_author": "Han et al.",
+   "doi": "10.1016/j.molpha.2026.100161",
+   "grade": "review",
+   "grade_label": "Narrative review",
+   "plain": {
+    "did": "An expert overview of existing research.",
+    "found": "Cannabidiol, a nonpsychoactive phytocannabinoid, has been shown to potentiate GlyR function via positive allosteric modulation. Therefore, the pharmacological targeting of GlyRs by cannabidiol represents an emerging nonopioid therapeutic approach for chronic pain.",
+    "caveat": "An expert overview, not a systematic search. No new data."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179622/",
+   "conditions": [
+    "pain"
+   ]
+  },
+  {
+   "pmid": "43180026",
+   "title": "Vaporized \u03949-tetrahydrocannabinol in utero, with or without adolescent UCMS, induces adulthood anxiety-like behaviors and long-term changes in brain function in rats.",
+   "journal": "Neuropharmacology",
+   "date": "2026-12-12",
+   "pubdate": "2026-12-12",
+   "first_author": "Penman et al.",
+   "doi": "10.1016/j.neuropharm.2026.111312",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "This study is the first to examine prenatal THC effects on BGluM in adulthood. Prenatal THC and/or adolescent UCMS induced brain function changes in regions associated with anxiety/depressive-like behaviors clinically, mirroring the behaviors measured.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180026/",
+   "conditions": [
+    "anxiety",
+    "mood"
+   ]
+  },
+  {
+   "pmid": "43180164",
+   "title": "Towards a mechanistic framework for endocannabinoid system-mediated metabolic and inflammatory exercise responses: Current evidence, future directions, and therapeutic implications.",
+   "journal": "J Sport Health Sci",
+   "date": "2026-12-12",
+   "pubdate": "2026-12-12",
+   "first_author": "Kural et al.",
+   "doi": "10.1016/j.jshs.2026.101202",
+   "grade": "review",
+   "grade_label": "Narrative review",
+   "plain": {
+    "did": "An expert overview of existing research.",
+    "found": "Changes in the peripheral ECS during exercise may contribute to exercise adaptations in both health and metabolic disease. Targeting the ECS could lead to new therapeutic strategies for improving metabolic and inflammatory adaptations to exercise in people with metabolic disease.",
+    "caveat": "An expert overview, not a systematic search. No new data."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180164/",
+   "conditions": [
+    "inflammation"
    ]
   },
   {
