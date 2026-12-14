@@ -1,8 +1,8 @@
 {
  "agent": "news-wire",
  "about": "Items the News Wire saw for the first time in the last 48 hours, newest first. first_seen = when our 5-minute check first saw it; published = the feed's own pubDate. Older stories that a feed re-surfaces are not listed.",
- "generated": "2026-12-14T08:43:14-0500",
- "generated_ts": 1797255794,
+ "generated": "2026-12-14T08:53:13-0500",
+ "generated_ts": 1797256394,
  "window_hours": 48,
  "check_every_minutes": 5,
  "sources": [
@@ -33,12 +33,25 @@
   },
   {
    "source": "Google News: intl cannabis",
-   "status": "unavailable",
-   "items": 0
+   "status": "ok",
+   "items": 12
   }
  ],
  "new_this_run": 1,
  "items": [
+  {
+   "id": "sampledinoneprovincebannedinanothercanadascannabissamplingco",
+   "title": "Sampled in One Province, Banned in Another: Canada\u2019s Cannabis Sampling Contradiction",
+   "link": "https://stratcann.com/news/canadas-cannabis-sampling-contradiction/",
+   "source": "StratCann (Canada)",
+   "category": "US federal",
+   "is_law": true,
+   "states": [],
+   "published": "2026-12-14T08:53:00-0500",
+   "published_ts": 1797256380.0,
+   "first_seen": "2026-12-14T08:53:13-0500",
+   "first_seen_ts": 1797256394
+  },
   {
    "id": "personalinterventionfromtrumpcanhelpsavefullspectrumcbdfromh",
    "title": "\u2018Personal Intervention\u2019 From Trump Can Help Save Full-Spectrum CBD From Hemp Ban, Charlotte\u2019s Web CEO Says",
@@ -165,22 +178,6 @@
    "published_ts": 1797088482.0,
    "first_seen": "2026-12-12T10:18:14-0500",
    "first_seen_ts": 1797088694
-  },
-  {
-   "id": "texasregulatorswillkeepenforcingstatehemplawsasfederalbantak",
-   "title": "Texas Regulators Will Keep Enforcing State Hemp Laws As Federal Ban Takes Effect, With New Lieutenant Governor Reiterating Support For THC Industry",
-   "link": "https://www.marijuanamoment.net/texas-regulators-will-keep-enforcing-state-hemp-laws-as-federal-ban-takes-effect-with-new-lieutenant-governor-reiterating-support-for-thc-industry/",
-   "source": "Marijuana Moment",
-   "category": "US federal",
-   "is_law": true,
-   "states": [
-    "New",
-    "Texas"
-   ],
-   "published": "2026-12-12T08:45:42-0500",
-   "published_ts": 1797083142.0,
-   "first_seen": "2026-12-12T08:48:15-0500",
-   "first_seen_ts": 1797083295
   }
  ]
 }
