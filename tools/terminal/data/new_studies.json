@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15 00:37 EST",
+ "generated": "2026-12-15 07:45 EST",
  "window": {
   "start": "2026-11-15",
   "end": "2026-12-15",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "312d50a3fff4cc5d",
+ "fingerprint": "9e39e5e12397a119",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -60,6 +60,7 @@
  },
  "by_condition": {
   "sleep": [
+   "43189307",
    "43164537",
    "43176944",
    "43117019",
@@ -127,7 +128,8 @@
    "43110068",
    "43143165",
    "43135982",
-   "43079910"
+   "43079910",
+   "43189664"
   ],
   "fibromyalgia": [
    "43160279"
@@ -148,16 +150,16 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 28,
+  "sleep": 30,
   "pain": 33,
-  "anxiety": 44,
+  "anxiety": 46,
   "mood": 41,
   "ptsd": 8,
   "arthritis": 4,
   "inflammation": 17,
-  "nausea": 10,
+  "nausea": 11,
   "appetite": 7,
-  "focus": 14,
+  "focus": 16,
   "fibromyalgia": 2,
   "ms": 5,
   "epilepsy": 15,
@@ -165,7 +167,7 @@
   "ibd": 4
  },
  "newest": {
-  "sleep": "2026-12-12",
+  "sleep": "2026-12-15",
   "pain": "2026-12-13",
   "anxiety": "2026-12-13",
   "mood": "2026-12-13",
@@ -174,7 +176,7 @@
   "inflammation": "2026-12-13",
   "nausea": "2026-11-18",
   "appetite": "2026-11-19",
-  "focus": "2026-12-06",
+  "focus": "2026-12-15",
   "fibromyalgia": "2026-12-09",
   "ms": "2026-11-18",
   "epilepsy": "2026-12-04",
@@ -182,6 +184,46 @@
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43189307",
+   "title": "Corrigendum to \"Integrative therapies for chronic insomnia: A randomized controlled trial of a traditional Thai Herbal Remedy and Cannabis sativa oil\" [Sleep Medicine: X 11 (2026) 100173].",
+   "journal": "Sleep Med X",
+   "date": "2026-12-15",
+   "pubdate": "2026-11-21",
+   "first_author": "Pakdee et al.",
+   "doi": "10.1016/j.sleepx.2026.100205",
+   "grade": "noplacebo",
+   "grade_label": "Human trial, no placebo",
+   "plain": {
+    "did": "A trial in people tested a cannabis product without a placebo comparison.",
+    "found": "[This corrects the article DOI: 10.1016/j.sleepx.2026.100173.].",
+    "caveat": "No placebo group, so expectation alone can explain part of the effect."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43189307/",
+   "conditions": [
+    "sleep"
+   ]
+  },
+  {
+   "pmid": "43189664",
+   "title": "Selected minor cannabinoids in attention-deficit/hyperactivity disorder: a translational scoping review of neuropharmacological mechanisms and research priorities.",
+   "journal": "Front Pharmacol",
+   "date": "2026-12-15",
+   "pubdate": "2026-11-17",
+   "first_author": "Lessa J\u00fanior et al.",
+   "doi": "10.3389/fphar.2026.1978737",
+   "grade": "meta",
+   "grade_label": "Meta-analysis / systematic review",
+   "plain": {
+    "did": "Researchers searched for and pooled the results of earlier studies.",
+    "found": "Current evidence supports compound-specific neuropharmacological hypotheses, not established treatment efficacy for ADHD. CBG warrants rigorous peer-reviewed replication integrating dose-exposure relationships and cognitive safety;",
+    "caveat": "Pools earlier studies. Only as strong as the studies it includes."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43189664/",
+   "conditions": [
+    "focus"
+   ]
+  },
   {
    "pmid": "43179622",
    "title": "Cannabidiol modulation of glycine receptors: An emerging mechanism for chronic pain treatment.",
