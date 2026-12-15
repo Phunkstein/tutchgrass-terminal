@@ -1,6 +1,6 @@
 # Cannabis Agent Terminal: Scientist report
 
-Generated 2026-12-15 16:45 EST. Research summary, not medical advice. Talk to a doctor.
+Generated 2026-12-15 17:44 EST. Research summary, not medical advice. Talk to a doctor.
 
 _Strain names are typical examples only; the same name can test very differently by grower and batch. Go by the lab COA (THC, CBD, minor cannabinoids, terpenes), not the name._
 
@@ -123,7 +123,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** CBD reduced anxiety from a simulated public-speaking test in people with social anxiety, toward healthy-control levels. In a 2024 human lab study, vaporized D-limonene added to THC selectively reduced THC-induced anxiety, so limonene-rich chemovars may make THC easier to tolerate. Linalool shows calming effects in mice only.
 - **Strains that typically express this profile:** ACDC (very high CBD), Ringo's Gift, Remedy (high CBD) (typically; check the COA)
 - **Cautions:** High THC can trigger or worsen anxiety and panic. Heavy adolescent use is linked to later depression and suicidality. CBD interacts with some antidepressants and benzodiazepines via liver enzymes.
-- **New PubMed papers, last 30 days:** 42
+- **New PubMed papers, last 30 days:** 43
 - **Citations:**
   - [SR] Han et al. (2024). Therapeutic potential of cannabidiol (CBD) in anxiety disorders: A systematic review and meta-analysis. *Psychiatry Res*. PMID [38924898](https://pubmed.ncbi.nlm.nih.gov/38924898/). DOI [10.1016/j.psychres.2024.116049](https://doi.org/10.1016/j.psychres.2024.116049)
   - [RCT] Bergamaschi et al. (2011). Cannabidiol reduces the anxiety induced by simulated public speaking in treatment-naïve social phobia patients. *Neuropsychopharmacology*. PMID [21307846](https://pubmed.ncbi.nlm.nih.gov/21307846/). DOI [10.1038/npp.2011.6](https://doi.org/10.1038/npp.2011.6)
@@ -205,7 +205,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** Sativex (THC:CBD) gave a significant analgesic effect and lowered disease activity in the first controlled RA trial (small effect). Oral CBD in hand OA and psoriatic arthritis was no better than placebo. In rats, local CBD calmed early joint inflammation and prevented later OA pain and nerve damage.
 - **Strains that typically express this profile:** Pennywise (~1:1), Harlequin, Cannatonic (typically; check the COA)
 - **Cautions:** Do not stop disease-modifying RA drugs. Falls risk in older adults with THC. Interactions with blood thinners and NSAIDs-adjacent meds; check with pharmacist.
-- **New PubMed papers, last 30 days:** 4
+- **New PubMed papers, last 30 days:** 5
 - **Citations:**
   - [RCT] Blake et al. (2006). Preliminary assessment of the efficacy, tolerability and safety of a cannabis-based medicine (Sativex) in the treatment of pain caused by rheumatoid arthritis. *Rheumatology (Oxford)*. PMID [16282192](https://pubmed.ncbi.nlm.nih.gov/16282192/). DOI [10.1093/rheumatology/kei183](https://doi.org/10.1093/rheumatology/kei183)
   - [RCT] Vela et al. (2022). Cannabidiol treatment in hand osteoarthritis and psoriatic arthritis: a randomized, double-blind, placebo-controlled trial. *Pain*. PMID [34510141](https://pubmed.ncbi.nlm.nih.gov/34510141/). DOI [10.1097/j.pain.0000000000002466](https://doi.org/10.1097/j.pain.0000000000002466)
