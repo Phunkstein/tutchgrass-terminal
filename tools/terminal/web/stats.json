@@ -1,7 +1,7 @@
 {
  "product": "Cannabis Agent Terminal",
- "generated": "2026-12-16 11:44:48 EST",
- "generated_ts": 1797439488.3913226,
+ "generated": "2026-12-16 12:45:23 EST",
+ "generated_ts": 1797443123.8989227,
  "disclaimer": "Research summary, not medical advice. Talk to a doctor.",
  "agents": {
   "scientist": {
@@ -10,8 +10,8 @@
    "badge": "LIVE",
    "rule": "cite only retrieved PubMed records",
    "status": "12 conditions \u00b7 54 citations \u00b7 0 unverified dropped",
-   "ts": 1797439488.3913226,
-   "secs": 8.6
+   "ts": 1797443123.8989227,
+   "secs": 6.1
   },
   "lab": {
    "name": "Terpene & Cannabinoid Lab",
@@ -19,7 +19,7 @@
    "badge": "UPDATE",
    "rule": "health angle + grow/preserve angle",
    "status": "today: CBN (cannabinol) \u00b7 8 compounds in rotation",
-   "ts": 1797439488.3913226,
+   "ts": 1797443123.8989227,
    "secs": 0.0
   },
   "holistic": {
@@ -28,7 +28,7 @@
    "badge": "UPDATE",
    "rule": "guidelines, SRs, RCTs only",
    "status": "12 conditions \u00b7 6 interaction/caution notes",
-   "ts": 1797439488.3913226,
+   "ts": 1797443123.8989227,
    "secs": 0.0
   },
   "wire": {
@@ -36,17 +36,17 @@
    "job": "new papers + health/policy news",
    "badge": "LIVE",
    "rule": "US + international; health filter",
-   "status": "6 medical + 6 cultivation papers (14 d) \u00b7 16 news \u00b7 9/9 sources ok",
-   "ts": 1797439488.3913226,
-   "secs": 6.9
+   "status": "6 medical + 6 cultivation papers (14 d) \u00b7 12 news \u00b7 7/9 sources ok",
+   "ts": 1797443123.8989227,
+   "secs": 5.5
   },
   "social": {
    "name": "Social",
    "job": "what people ask on X",
    "badge": "READ",
    "rule": "read-only; nothing posted",
-   "status": "15 posts \u00b7 0 X News stories \u00b7 cached 2026-12-16 11:44 EST",
-   "ts": 1797439488.3913226
+   "status": "15 posts \u00b7 0 X News stories \u00b7 cached 2026-12-16 12:45 EST",
+   "ts": 1797443123.8989227
   },
   "grower": {
    "name": "Grower Notes",
@@ -54,13 +54,13 @@
    "badge": "UPDATE",
    "rule": "studies cited; anecdotal flagged",
    "status": "8 studied factors \u00b7 1 anecdotal practice flagged",
-   "ts": 1797439488.3913226,
+   "ts": 1797443123.8989227,
    "secs": 0.0
   }
  },
  "scientist": {
   "agent": "scientist",
-  "generated": "2026-12-16 11:44 EST",
+  "generated": "2026-12-16 12:45 EST",
   "disclaimer": "Research summary, not medical advice. Talk to a doctor.",
   "strain_note": "Strain names are typical examples only; the same name can test very differently by grower and batch. Go by the lab COA (THC, CBD, minor cannabinoids, terpenes), not the name.",
   "method": "PubMed E-utilities esearch+efetch (queries in cache/pubmed.json) plus National Academies 2017 report; syntheses written from retrieved abstracts only.",
@@ -1014,7 +1014,7 @@
  },
  "lab": {
   "agent": "lab",
-  "generated": "2026-12-16 11:44 EST",
+  "generated": "2026-12-16 12:45 EST",
   "spotlight_id": "cbn",
   "spotlight_rule": "rotates daily (day-of-year mod 8)",
   "compounds": [
@@ -2711,8 +2711,8 @@
    {
     "source": "MJBizDaily",
     "url": "https://mjbizdaily.com/feed/",
-    "status": "ok",
-    "items": 30
+    "status": "unavailable",
+    "error": "not well-formed (invalid token): line 1, column 1341"
    },
    {
     "source": "New Cannabis Ventures",
@@ -2729,8 +2729,8 @@
    {
     "source": "StratCann (Canada)",
     "url": "https://stratcann.com/feed/",
-    "status": "ok",
-    "items": 12
+    "status": "unavailable",
+    "error": "not well-formed (invalid token): line 1, column 1341"
    },
    {
     "source": "Google News: intl cannabis",
@@ -2911,6 +2911,17 @@
   "news_us": [
    {
     "source": "Marijuana Moment",
+    "title": "Medical Marijuana Companies Say Faster Ruling In DEA Lawsuit Is Difference Between Businesses \u2018Damaged\u2019 And \u2018Gone For Good\u2019",
+    "link": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
+    "summary": "Medical marijuana companies suing the Drug Enforcement Administration (DEA) over supply chain restrictions under rescheduling are pushing back against the Justice Department\u2019s opposition to fast-tracking their case\u2014telling a federal appeals court that getting ",
+    "ts": 1797441321.0,
+    "date": "2026-12-16 12:15",
+    "category": "US federal",
+    "is_law": true,
+    "states": []
+   },
+   {
+    "source": "Marijuana Moment",
     "title": "Marijuana Opponents Say Trump\u2019s Hemp CBD Medicare Plan Creates A \u2018Cartel\u2019 Of \u2018Federally Sanctioned Cannabinoid Dealers\u2019",
     "link": "https://www.marijuanamoment.net/marijuana-opponents-say-trumps-hemp-cbd-medicare-plan-creates-a-cartel-of-federally-sanctioned-cannabinoid-dealers/",
     "summary": "Anti-marijuana groups and a cannabis-focused pharmaceutical company are pushing back against the Trump administration\u2019s claim that they lack standing to challenge an initiative to cover up to $500 worth of hemp-derived products each year for eligible Medicare ",
@@ -2934,88 +2945,18 @@
     ]
    },
    {
-    "source": "StratCann (Canada)",
-    "title": "Medical Cannabis Registrations Continue to Decline as Health Canada Increases Oversight",
-    "link": "https://stratcann.com/news/medical-cannabis-registrations-continue-to-decline-as-health-canada-increases-oversight/",
-    "summary": "Active medical cannabis registrations with a federal licence holder and active personal and designated production authorizations both continued to decline in 2026, as has the... The post Medical Cannabis Registrations Continue to Decline as Health Canada Incre",
-    "ts": 1797361048.0,
-    "date": "2026-12-15 13:57",
-    "category": "US federal",
-    "is_law": false,
-    "states": []
-   },
-   {
-    "source": "Marijuana Moment",
-    "title": "Feds Urge Court To Reject Medical Marijuana Companies\u2019 Request To Fast-Track Lawsuit On DEA Supply Chain Rules",
-    "link": "https://www.marijuanamoment.net/feds-urge-court-to-reject-medical-marijuana-companies-request-to-fast-track-lawsuit-on-dea-supply-chain-rules/",
-    "summary": "The Justice Department is urging a federal appeals court to reject a request from medical marijuana companies to fast-track their lawsuit challenging Drug Enforcement Administration (DEA) supply chain restrictions under rescheduling\u2014arguing that the businesses",
-    "ts": 1797349754.0,
-    "date": "2026-12-15 10:49",
+    "source": "Business of Cannabis (intl)",
+    "title": "Cannabis News Today \u2014 Tuesday, 8 December 2026: Hemp ban fight intensifies as Farm Bill deal eases crop rules",
+    "link": "https://businessofcannabis.com/cannabis-news-today-tuesday-8-december-2026-hemp-ban-fight-intensifies-as-farm-b/",
+    "summary": "Congress has until Friday to decide the fate of the US hemp THC trade, and the arguments sharpened over the weekend. A negotiated Farm Bill would ease rules for hemp growers without stopping the\u2026",
+    "ts": 1796722320.0,
+    "date": "2026-12-08 04:32",
     "category": "US federal",
     "is_law": true,
-    "states": []
-   },
-   {
-    "source": "MJBizDaily",
-    "title": "FinCEN eases reporting requirements for medical marijuana banking",
-    "link": "https://mjbizdaily.com/news/fincen-eases-reporting-requirements-for-medical-marijuana-banking/619593/",
-    "summary": "Financial institutions don't have to file suspicious activity reports solely because of a customer's marijuana activity. FinCEN eases reporting requirements for medical marijuana banking is a post from: MJBizDaily: Financial, Legal & Cannabusiness news for can",
-    "ts": 1797029839.0,
-    "date": "2026-12-11 17:57",
-    "category": "Industry",
-    "is_law": true,
-    "states": []
-   },
-   {
-    "source": "MJBizDaily",
-    "title": "Michigan marijuana growers could see property tax relief after court ruling",
-    "link": "https://mjbizdaily.com/news/michigan-marijuana-growers-could-see-property-tax-relief-after-court-ruling/619571/",
-    "summary": "Michigan court rules marijuana grows are agricultural property, opening the door to school millage and personal property tax exemptions. Michigan marijuana growers could see property tax relief after court ruling is a post from: MJBizDaily: Financial, Legal & ",
-    "ts": 1796949993.0,
-    "date": "2026-12-10 19:46",
-    "category": "US states",
-    "is_law": true,
-    "states": [
-     "Michigan"
-    ]
-   },
-   {
-    "source": "MJBizDaily",
-    "title": "Virginia opens cannabis equity screening ahead of adult-use launch",
-    "link": "https://mjbizdaily.com/news/virginia-opens-cannabis-equity-screening-ahead-of-adult-use-launch/619556/",
-    "summary": "The CCA begins verifying impact applicants as small operators warn a July 1 launch leaves little time to catch up with medical processors. Virginia opens cannabis equity screening ahead of adult-use launch is a post from: MJBizDaily: Financial, Legal & Cannabu",
-    "ts": 1796943842.0,
-    "date": "2026-12-10 18:04",
-    "category": "US states",
-    "is_law": false,
-    "states": [
-     "Virginia"
-    ]
-   },
-   {
-    "source": "MJBizDaily",
-    "title": "Cultivation or compliance? How cannabis operators can expand globally in 2027.",
-    "link": "https://mjbizdaily.com/news/cultivation-or-compliance-how-cannabis-operators-can-expand-globally-in-2027/619471/",
-    "summary": "Global cannabis competition is already heating up in new key markets, but long-term winners can guarantee success with a focus on compliance over cultivation capacity. Cultivation or compliance? How cannabis operators can expand globally in 2027. is a post fro",
-    "ts": 1796673192.0,
-    "date": "2026-12-07 14:53",
-    "category": "Industry",
-    "is_law": false,
     "states": []
    }
   ],
   "news_intl": [
-   {
-    "source": "StratCann (Canada)",
-    "title": "German Advisory Body Recommends Medical Cannabis THC Limits",
-    "link": "https://stratcann.com/news/german-advisory-body-recommends-medical-cannabis-thc-limits/",
-    "summary": "Germany's Health Finance Commission recommends a 15% THC limit for standard medical cannabis prescriptions, reclassifying higher-potency flower under stricter rules. The post German Advisory Body Recommends Medical Cannabis THC Limits appeared first on StratCa",
-    "ts": 1797426000.0,
-    "date": "2026-12-16 08:00",
-    "category": "International",
-    "is_law": false,
-    "states": []
-   },
    {
     "source": "Business of Cannabis (intl)",
     "title": "Inside the ACMD's Medical Cannabis Review",
@@ -3023,6 +2964,17 @@
     "summary": "The long-awaited ACMD review of the UK's medical cannabis framework has now been published. We examine the report, and the evidence it's based upon.",
     "ts": 1797419524.0,
     "date": "2026-12-16 06:12",
+    "category": "International",
+    "is_law": false,
+    "states": []
+   },
+   {
+    "source": "Google News: intl cannabis",
+    "title": "Medical Cannabis Registrations Continue to Decline as Health Canada Increases Oversight - StratCann",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODBOUGY5LV9vbTExUU15SXhGc1dBWmN2VF9Xc2V6YnZ4SWpNWHFCZ0JCNGJGRXZlYkkweVZyWWRNSUdIZjRIZzMwbDVKRmlXSEJ1ZF9HOGwwSjhmN2VvTUxjVTliZDlUQVdtdWpIdVg3UmNNNVkzVTZLU09nQjZSNEF3bE51dVZMQ0JUN004cEJLOFoyczdDbG55ZHlxQi0tU3Y1TEhkLTNKOXFWT2tSMGJSaXpIQQ?oc=5",
+    "summary": "",
+    "ts": 1797361048.0,
+    "date": "2026-12-15 13:57",
     "category": "International",
     "is_law": false,
     "states": []
@@ -3072,17 +3024,6 @@
     "states": []
    },
    {
-    "source": "StratCann (Canada)",
-    "title": "Avicanna Subsidiary SMGH Completes Commercial Export of Medical Cannabis to Australia",
-    "link": "https://stratcann.com/news/avicanna-subsidiary-smgh-export-thc-cannabis-australia/",
-    "summary": "Avicanna Inc. has announced that its majority-owned Colombian subsidiary, Santa Marta Golden Hemp SAS (SMGH), has completed its first commercial export of organic psychoactive (THC)... The post Avicanna Subsidiary SMGH Completes Commercial Export of Medical Ca",
-    "ts": 1797290030.0,
-    "date": "2026-12-14 18:13",
-    "category": "International",
-    "is_law": false,
-    "states": []
-   },
-   {
     "source": "Business of Cannabis (intl)",
     "title": "CB1 Medical, Omura and Dalgety Partner to Launch Pre-filled Medical Cannabis Flower Sticks in UK First",
     "link": "https://businessofcannabis.com/cb1-medical-omura-and-dalgety-partner-to-launch-pre-filled-medical-cannabis/",
@@ -3092,19 +3033,30 @@
     "category": "International",
     "is_law": false,
     "states": []
+   },
+   {
+    "source": "Google News: intl cannabis",
+    "title": "Germany's Medical Cannabis Range Grows More Diverse, Led by Canada - News-Press NOW",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNb18xVnZuWU9QdENvaHV6WGo3RjdjcWxQZk4yMGREdmhyRkNsRkpaZVhmbUF1OWp4eHlRN2U4OUhKUm94Ymc2a1EzMFBBRTBkRFNWUlRvM21wdk5rRjlVQjhvbEJmM2ZNNldqc1VoT3M1bTVuaGthY0F5TFN2ZkxLbnlkcTlXWXAtRm1OSHc5TmotcTZHNzZrcE9wYnJiSDM0bzY2bkRyTFV5ODdsQUxBT0FmRGdFYmRyVlRpY0FPREJqU2FFWTlQMHNjY3dpd1NtWnREdU1RSFBCWHNRSGRabzhhR2s3QTZUZ1VCdTN2OGI2WG0xOVJ1ald5MkdONG5s?oc=5",
+    "summary": "",
+    "ts": 1796995030.0,
+    "date": "2026-12-11 08:17",
+    "category": "International",
+    "is_law": false,
+    "states": []
    }
   ],
-  "news_health_total": 16,
-  "generated": "2026-12-16 11:44 EST"
+  "news_health_total": 15,
+  "generated": "2026-12-16 12:45 EST"
  },
  "social": {
   "agent": "social",
   "mode": "free",
-  "generated": "2026-12-16 11:44 EST",
+  "generated": "2026-12-16 12:45 EST",
   "platforms": [
    "Bluesky"
   ],
-  "source": "Bluesky public search (top posts, 7-day window, 162 read this run)",
+  "source": "Bluesky public search (top posts, 7-day window, 160 read this run)",
   "queries": 12,
   "query_list": [
    "cannabis sleep",
@@ -3300,249 +3252,263 @@
  },
  "feed": [
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Chronic pain / neuropathic pain",
    "reason": "moderate evidence; top pick: Low-dose THC or 1:1 THC:CBD; beta-caryophyllene-rich chemovars (6 citations, 34 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Fibromyalgia",
    "reason": "limited evidence; top pick: Balanced ~1:1 THC:CBD flower (Bediol-type) (4 citations, 2 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Multiple sclerosis spasticity",
    "reason": "strong evidence; top pick: 1:1 THC:CBD (nabiximols-type) (5 citations, 7 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Epilepsy (Dravet, Lennox-Gastaut, TSC)",
    "reason": "strong evidence; top pick: High-CBD, near-zero THC (pharmaceutical CBD) (4 citations, 8 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Insomnia",
    "reason": "limited evidence; top pick: Evening 2:3 THC:CBD oil; myrcene-forward chemovars (6 citations, 32 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Anxiety",
    "reason": "limited evidence; top pick: CBD-dominant, low THC; limonene-forward (6 citations, 43 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "PTSD",
    "reason": "limited evidence; top pick: Balanced or CBD-leaning; nabilone-type THC for nightmares (with a doctor) (4 citations, 5 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Crohn's disease / IBD",
    "reason": "limited evidence; top pick: 4:1 CBD:THC oral oil for symptoms; caryophyllene-rich (4 citations, 5 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Migraine (acute attacks)",
    "reason": "limited evidence; top pick: ~1:2 THC:CBD vaporized flower at attack onset (2 citations, 5 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Arthritis (rheumatoid and osteoarthritis)",
    "reason": "limited evidence; top pick: 1:1 THC:CBD (nabiximols-type); topical CBD unproven in humans (4 citations, 4 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Chemotherapy-induced nausea and vomiting",
    "reason": "strong evidence; top pick: 1:1 THC:CBD low-dose capsules alongside standard antiemetics (3 citations, 4 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Appetite loss / cachexia (cancer, HIV)",
    "reason": "limited evidence; top pick: THC-dominant, low/no THCV (6 citations, 7 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "lab",
    "kind": "SPOTLIGHT",
    "what": "CBN (cannabinol)",
    "reason": "daily rotation (day-of-year mod 8); evidence: limited / unproven; 5 citations"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CBD + warfarin (blood thinner)",
    "reason": "Case reports: starting CBD required about a 30% cut in warfarin dose to keep INR in range. Very low-quality data suggest both THC and CBD can raise INR. Get INR monitored"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CYP450 interactions",
    "reason": "THC and CBD interact with drugs using common CYP450 pathways; Penn State's free CANN-DIR checker (cann-dir.psu.edu) screens them. Interactions matter mainly above ~30 mg/"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CBD + clobazam / valproate",
    "reason": "CBD raises clobazam levels and adds sedation. With valproate it is linked to liver-enzyme rises."
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Heart risk",
    "reason": "Meta-analysis of real-world data: cannabis use associated with major adverse cardiovascular events (cohort RR 1.32). Use more than 4\u00d7/month was associated with MI history"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Cannabinoid hyperemesis",
    "reason": "Cyclic vomiting with heavy, frequent use that eases with hot showers. Stopping cannabis is the best treatment."
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Start low, go slow",
    "reason": "Sparse pharmacology data support a 'start low and go slow' approach to cannabis medicines."
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Harvest timing",
    "reason": "2 horticulture citations: In 25 genotypes, 22 hit peak cannabinoid concentration between 'mostly amber' and 'fully amber' stigma (pistil) color; a"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "UV-B supplementation",
    "reason": "1 horticulture citations: UV-B exposure did not raise yield or THC/CBD; total terpene content fell as UV dose rose, and THC/CBD fell in one cultiv"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Light spectrum",
    "reason": "3 horticulture citations: LED spectra changed cannabinoid concentrations vs HPS (one LED gave the highest CBG) without changing total cannabinoid "
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Light intensity",
    "reason": "2 horticulture citations: Indoors, flower yield rose linearly with canopy light up to 1,800 \u00b5mol\u00b7m\u207b\u00b2\u00b7s\u207b\u00b9 with no change in cannabinoid potency and"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Drying",
    "reason": "3 horticulture citations: Drying temperature, rate and storage all affect what survives. In a microwave-drying study across 40\u201380 \u00b0C, 50 \u00b0C best k"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Curing & storage",
    "reason": "5 horticulture citations: Glass jars retained the starting volatile profile better than open trays or plastic boxes, though acid cannabinoids slow"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Water, nutrients & stress",
    "reason": "4 horticulture citations: Water stress in CBD-type plants lowered CBD, raised THC under veg-stage stress and raised CBN; main terpenes stayed geno"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Genetics beat everything",
    "reason": "4 horticulture citations: The THC:CBD ratio follows CBDAS genotype (predictable codominant inheritance). CBG dominance is a single recessive trait"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "grower",
    "kind": "ANECDOTAL",
    "what": "Jar humidity (grower practice)",
    "reason": "grower practice, no study retrieved: Common grower practice: cure in jars with a hygrometer, settling around 58\u201362% RH, burping when high. This is ANECDOTAL "
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Alcohol, cannabis use, and depression histories as markers of suicide attempts and medically serious suicide a",
    "reason": "newest PubMed (medical); Lancet Reg Health Am"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Preclinical efficacy of an intranasal cannabidiol microemulsion treatment in a murine model of chronic rhinosi",
    "reason": "newest PubMed (medical); Rhinology; animal/cell study"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "wire",
    "kind": "PAPER",
    "what": "White Matter Microstructure in Early Psychosis and Comorbid Cannabis Use Disorder: A Fixel-Based Analysis Appr",
    "reason": "newest PubMed (medical); Hum Brain Mapp"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Research note: Energy values of hemp heart fines for broiler chickens determined using the regression method.",
    "reason": "newest PubMed (cultivation); Poult Sci"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Cannabinoids and Sleep: From Clinical Evidence to Neurobiological Mechanisms.",
    "reason": "newest PubMed (cultivation); Molecules"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Hemp (Cannabis sativa L.) Through Time: Different Histories, Shared Heritage Across Six Countries.",
    "reason": "newest PubMed (cultivation); Plants (Basel)"
   },
   {
-   "ts": "2026-12-16 11:44:48",
+   "ts": "2026-12-16 12:45:23",
+   "agent": "wire",
+   "kind": "SKIP",
+   "what": "MJBizDaily",
+   "reason": "source unavailable: not well-formed (invalid token): line 1, column 1341"
+  },
+  {
+   "ts": "2026-12-16 12:45:23",
+   "agent": "wire",
+   "kind": "SKIP",
+   "what": "StratCann (Canada)",
+   "reason": "source unavailable: not well-formed (invalid token): line 1, column 1341"
+  },
+  {
+   "ts": "2026-12-16 12:45:23",
    "agent": "social",
    "kind": "READ",
    "what": "X search (cached)",
-   "reason": "Bluesky public search (top posts, 7-day window, 162 read this run); topics: pain 8, sleep 5, nausea 1, arthritis 1, anxiety 1"
+   "reason": "Bluesky public search (top posts, 7-day window, 160 read this run); topics: pain 8, sleep 5, nausea 1, arthritis 1, anxiety 1"
   }
  ],
  "source_status": {
@@ -3570,8 +3536,8 @@
    {
     "source": "MJBizDaily",
     "url": "https://mjbizdaily.com/feed/",
-    "status": "ok",
-    "items": 30
+    "status": "unavailable",
+    "error": "not well-formed (invalid token): line 1, column 1341"
    },
    {
     "source": "New Cannabis Ventures",
@@ -3588,8 +3554,8 @@
    {
     "source": "StratCann (Canada)",
     "url": "https://stratcann.com/feed/",
-    "status": "ok",
-    "items": 12
+    "status": "unavailable",
+    "error": "not well-formed (invalid token): line 1, column 1341"
    },
    {
     "source": "Google News: intl cannabis",
