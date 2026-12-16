@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15 17:45 EST",
+ "generated": "2026-12-15 23:45 EST",
  "window": {
   "start": "2026-11-15",
   "end": "2026-12-15",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "26913551b3f5b9d1",
+ "fingerprint": "0bc5cb2037d5d889",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -60,12 +60,12 @@
  },
  "by_condition": {
   "sleep": [
+   "43192888",
    "43189307",
    "43164537",
    "43176944",
    "43117019",
-   "43047344",
-   "43060641"
+   "43047344"
   ],
   "pain": [
    "43164537",
@@ -86,8 +86,7 @@
    "43179622"
   ],
   "anxiety": [
-   "43180026",
-   "43079000"
+   "43180026"
   ],
   "mood": [
    "43169012",
@@ -150,10 +149,10 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 30,
-  "pain": 33,
-  "anxiety": 47,
-  "mood": 41,
+  "sleep": 31,
+  "pain": 34,
+  "anxiety": 48,
+  "mood": 42,
   "ptsd": 8,
   "arthritis": 5,
   "inflammation": 17,
@@ -184,6 +183,26 @@
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43192888",
+   "title": "Can off-the-shelf sentiment models characterise ME/CFS forum discourse on psychoactive substances? An audited, stance-aware natural language processing study.",
+   "journal": "Prog Neuropsychopharmacol Biol Psychiatry",
+   "date": "2026-12-15",
+   "pubdate": "2026-12-15",
+   "first_author": "Kujawski et al.",
+   "doi": "10.1016/j.pnpbp.2026.112052",
+   "grade": "obs",
+   "grade_label": "Observational",
+   "plain": {
+    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
+    "found": "Cannabinoid threads co-occurred with pain and sleep (52.6% each, Wilson 31.7-72.7); psychedelic/dissociative threads centred on clinical-trial appraisal.",
+    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192888/",
+   "conditions": [
+    "sleep"
+   ]
+  },
   {
    "pmid": "43189307",
    "title": "Corrigendum to \"Integrative therapies for chronic insomnia: A randomized controlled trial of a traditional Thai Herbal Remedy and Cannabis sativa oil\" [Sleep Medicine: X 11 (2026) 100173].",
@@ -908,7 +927,6 @@
    },
    "url": "https://pubmed.ncbi.nlm.nih.gov/43079000/",
    "conditions": [
-    "anxiety",
     "mood"
    ]
   },
@@ -950,26 +968,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43079910/",
    "conditions": [
     "focus"
-   ]
-  },
-  {
-   "pmid": "43060641",
-   "title": "Associations Between Cannabis Use and Sleep Outcomes in a Sample of Pregnant Women.",
-   "journal": "medRxiv",
-   "date": "2026-11-20",
-   "pubdate": "2026-11-02",
-   "first_author": "Gorelik et al.",
-   "doi": "10.64898/2026.10.30.26366959",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
-    "found": "Elevated third trimester insomnia symptoms among pregnant women using cannabis compared to women who did not use cannabis suggest a potential trimester-sensitive association.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43060641/",
-   "conditions": [
-    "sleep"
    ]
   },
   {
