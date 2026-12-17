@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16 23:45 EST",
+ "generated": "2026-12-17 00:44 EST",
  "window": {
-  "start": "2026-11-16",
-  "end": "2026-12-16",
+  "start": "2026-11-17",
+  "end": "2026-12-17",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "88c2be66d14b9874",
+ "fingerprint": "f652927ed9b0c947",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -83,8 +83,9 @@
    "43118890",
    "43064628",
    "43061767",
-   "43035867",
-   "43122126"
+   "43122126",
+   "43047344",
+   "43179622"
   ],
   "anxiety": [
    "43180026"
@@ -103,7 +104,6 @@
    "43060820"
   ],
   "arthritis": [
-   "43035947",
    "43079676"
   ],
   "inflammation": [
@@ -150,11 +150,11 @@
  },
  "pubmed_counts": {
   "sleep": 30,
-  "pain": 36,
-  "anxiety": 48,
-  "mood": 43,
+  "pain": 33,
+  "anxiety": 46,
+  "mood": 41,
   "ptsd": 7,
-  "arthritis": 4,
+  "arthritis": 3,
   "inflammation": 15,
   "nausea": 11,
   "appetite": 7,
@@ -301,6 +301,26 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43189664/",
    "conditions": [
     "focus"
+   ]
+  },
+  {
+   "pmid": "43179622",
+   "title": "Cannabidiol modulation of glycine receptors: An emerging mechanism for chronic pain treatment.",
+   "journal": "Mol Pharmacol",
+   "date": "2026-12-13",
+   "pubdate": "2026-11-02",
+   "first_author": "Han et al.",
+   "doi": "10.1016/j.molpha.2026.100161",
+   "grade": "review",
+   "grade_label": "Narrative review",
+   "plain": {
+    "did": "An expert overview of existing research.",
+    "found": "Cannabidiol, a nonpsychoactive phytocannabinoid, has been shown to potentiate GlyR function via positive allosteric modulation. Therefore, the pharmacological targeting of GlyRs by cannabidiol represents an emerging nonopioid therapeutic approach for chronic pain.",
+    "caveat": "An expert overview, not a systematic search. No new data."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179622/",
+   "conditions": [
+    "pain"
    ]
   },
   {
@@ -1148,6 +1168,7 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43047344/",
    "conditions": [
     "sleep",
+    "pain",
     "nausea"
    ]
   },
@@ -1170,47 +1191,7 @@
    "conditions": [
     "ms"
    ]
-  },
-  {
-   "pmid": "43035867",
-   "title": "The Association of Cannabis Use With Pain, Mental Health Outcomes, and Medical Cannabis Legal Status in Persons With Chronic Traumatic Brain Injury: A NIDILRR and VA TBI Model Systems Collaborative Project.",
-   "journal": "J Head Trauma Rehabil",
-   "date": "2026-11-16",
-   "pubdate": "2026-11-16",
-   "first_author": "Rabinowitz et al.",
-   "doi": "10.1097/HTR.0000000000001215",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at data on 3365 people (nobody was assigned a treatment).",
-    "found": "Most individuals with TBI seem to use cannabis for symptom management regardless of its legal status. Our findings suggest that future work should consider whether legal barriers to medical cannabis access may contribute to mental health disparities in this population.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43035867/",
-   "conditions": [
-    "pain"
-   ]
-  },
-  {
-   "pmid": "43035947",
-   "title": "Significant changes in circulating endocannabinoids correlate with disease severity in rheumatoid arthritis: a cross-sectional study.",
-   "journal": "Rheumatology (Oxford)",
-   "date": "2026-11-16",
-   "pubdate": "2026-11-14",
-   "first_author": "Govrin et al.",
-   "doi": "10.1093/rheumatology/keag621",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
-    "found": "Specific endocannabinoids and endocannabinoid-like molecules are dysregulated in RA and correlate with disease activity, suggesting potential roles as biomarkers and therapeutic targets.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43035947/",
-   "conditions": [
-    "arthritis"
-   ]
   }
  ],
- "week_start": "2026-12-09"
+ "week_start": "2026-12-10"
 }
