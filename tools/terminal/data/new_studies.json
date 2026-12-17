@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16 11:45 EST",
+ "generated": "2026-12-16 19:45 EST",
  "window": {
   "start": "2026-11-16",
   "end": "2026-12-16",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "4b67d6518d5bcb9b",
+ "fingerprint": "6dd3d303ca689f9b",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -69,6 +69,7 @@
    "43060641"
   ],
   "pain": [
+   "43197609",
    "43164537",
    "43194205",
    "43160279",
@@ -83,8 +84,7 @@
    "43064628",
    "43061767",
    "43035867",
-   "43122126",
-   "43047344"
+   "43122126"
   ],
   "anxiety": [
    "43180026"
@@ -149,7 +149,7 @@
  },
  "pubmed_counts": {
   "sleep": 30,
-  "pain": 35,
+  "pain": 36,
   "anxiety": 48,
   "mood": 42,
   "ptsd": 7,
@@ -182,6 +182,26 @@
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43197609",
+   "title": "Efficacy and safety of cannabinoids for pain treatment: systematic overview of reviews and updated meta-analysis and meta-regression of RCTs.",
+   "journal": "Scand J Pain",
+   "date": "2026-12-16",
+   "pubdate": "2026-12-16",
+   "first_author": "Aviram et al.",
+   "doi": "10.1515/sjpain-2026-0041",
+   "grade": "meta",
+   "grade_label": "Meta-analysis / systematic review",
+   "plain": {
+    "did": "Researchers searched for and pooled the results of earlier studies.",
+    "found": "OUTLOOK: CBMs provide modest short-term analgesic benefit, but durability is uncertain and non-serious AEs are frequent. Use should be individualized and periodically reassessed.",
+    "caveat": "Pools earlier studies. Only as strong as the studies it includes."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43197609/",
+   "conditions": [
+    "pain"
+   ]
+  },
   {
    "pmid": "43194205",
    "title": "Care experiences and attitudes towards medical cannabis among people with chronic pain in Sweden: findings from a national survey.",
@@ -1107,7 +1127,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43047344/",
    "conditions": [
     "sleep",
-    "pain",
     "nausea"
    ]
   },
