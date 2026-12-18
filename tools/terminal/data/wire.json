@@ -44,8 +44,8 @@
   {
    "source": "Google News: intl cannabis",
    "url": "https://news.google.com/rss/search?q=cannabis+(Germany+OR+Canada+OR+Thailand+OR+Europe+OR+Australia+OR+UK)+when:7d&hl=en-US&gl=US&ceid=US:en",
-   "status": "ok",
-   "items": 12
+   "status": "unavailable",
+   "error": "not well-formed (invalid token): line 1, column 252"
   },
   {
    "source": "Cannabis Health News (UK)",
@@ -67,6 +67,19 @@
    ],
    "preclinical": false,
    "url": "https://pubmed.ncbi.nlm.nih.gov/43169012/"
+  },
+  {
+   "track": "medical",
+   "pmid": "43159570",
+   "title": "CB2 cannabinoid receptor-specific therapeutic antibody agonists for treatment of chemotherapy-induced peripheral neuropathy.",
+   "journal": "Pain",
+   "year": "2027",
+   "first_author": "Alves Jesus et al.",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "preclinical": true,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43159570/"
   },
   {
    "track": "medical",
@@ -119,19 +132,6 @@
    ],
    "preclinical": false,
    "url": "https://pubmed.ncbi.nlm.nih.gov/43204199/"
-  },
-  {
-   "track": "medical",
-   "pmid": "43203604",
-   "title": "A Combination of Isolated THC and CBD Effects on Alzheimer\u2019s Patients: A Randomized, Double Blind, Placebo\u2010controlled Clinical Trial.",
-   "journal": "Alzheimers Dement",
-   "year": "2026",
-   "first_author": "Silva et al.",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "preclinical": false,
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43203604/"
   }
  ],
  "papers_cultivation": [
@@ -336,17 +336,6 @@
  ],
  "news_intl": [
   {
-   "source": "Google News: intl cannabis",
-   "title": "UK Drugs Advisory Group Calls for Tighter Medical Cannabis Controls - Cannabis Wire",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmdsaU4wLWEtLU9GYm5hRzR5REpYdXlPMkRKQ3BEdVFrZm1fbjZhcGtfTmhsT2pwNm1KZWlEWV9yM2JKWDhkQ0xSWDBfOE9PXzBzT3NuSGxtX2VGMVpNT2VFejdKQVhvVDh2R2tNSW1JcE5jdVFtbHZrdkwzamxhQTZFTExkUEE0RWUwNG1JNFZCcVh3VXVPTzFwUktPa2RER3JPU19OVjA?oc=5",
-   "summary": "",
-   "ts": 1797611850.0,
-   "date": "2026-12-18 11:37",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
    "source": "Cannabis Health News (UK)",
    "title": "Beyond the Headlines: Key Takeaways from the ACMD\u2019s Medical Cannabis Review",
    "link": "https://cannabishealthnews.co.uk/2026/12/17/beyond-the-headlines-key-takeaways-from-the-acmds-medical-cannabis-review/",
@@ -367,8 +356,30 @@
    "category": "International",
    "is_law": false,
    "states": []
+  },
+  {
+   "source": "StratCann (Canada)",
+   "title": "German Advisory Body Recommends Medical Cannabis THC Limits",
+   "link": "https://stratcann.com/news/german-advisory-body-recommends-medical-cannabis-thc-limits/",
+   "summary": "Germany's Health Finance Commission recommends a 15% THC limit for standard medical cannabis prescriptions, reclassifying higher-potency flower under stricter rules. The post German Advisory Body Recommends Medical Cannabis THC Limits appeared first on StratCa",
+   "ts": 1797426000.0,
+   "date": "2026-12-16 08:00",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "Business of Cannabis (intl)",
+   "title": "Inside the ACMD's Medical Cannabis Review",
+   "link": "https://businessofcannabis.com/inside-the-acmds-medical-cannabis-review/",
+   "summary": "The long-awaited ACMD review of the UK's medical cannabis framework has now been published. We examine the report, and the evidence it's based upon.",
+   "ts": 1797419524.0,
+   "date": "2026-12-16 06:12",
+   "category": "International",
+   "is_law": false,
+   "states": []
   }
  ],
- "news_health_total": 18,
- "generated": "2026-12-18 18:02 EST"
+ "news_health_total": 19,
+ "generated": "2026-12-18 18:45 EST"
 }
