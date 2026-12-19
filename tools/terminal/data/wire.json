@@ -4,7 +4,7 @@
   {
    "source": "PubMed newest (medical, 14 d)",
    "status": "ok",
-   "items": 6
+   "items": 7
   },
   {
    "source": "PubMed newest (cultivation, 14 d)",
@@ -44,8 +44,8 @@
   {
    "source": "Google News: intl cannabis",
    "url": "https://news.google.com/rss/search?q=cannabis+(Germany+OR+Canada+OR+Thailand+OR+Europe+OR+Australia+OR+UK)+when:7d&hl=en-US&gl=US&ceid=US:en",
-   "status": "unavailable",
-   "error": "not well-formed (invalid token): line 1, column 252"
+   "status": "ok",
+   "items": 12
   },
   {
    "source": "Cannabis Health News (UK)",
@@ -122,16 +122,30 @@
   },
   {
    "track": "medical",
-   "pmid": "43204199",
-   "title": "A Low Dose THC:CBD Cannabis Oil for the Treatment of AD Patients: A Real\u2010world Retrospective Study.",
-   "journal": "Alzheimers Dement",
+   "pmid": "43203398",
+   "title": "Relief and Reward, Yet Losing Ground: A Developmental Psychopathology Perspective on Cannabis Use and ADHD in Young People.",
+   "journal": "Clin Child Fam Psychol Rev",
    "year": "2026",
-   "first_author": "de Souza et al.",
+   "first_author": "Muris et al.",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "preclinical": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203398/"
+  },
+  {
+   "track": "medical",
+   "pmid": "43203300",
+   "title": "Perceived benefits and risks of cannabis: cancer survivors' discussions with medical providers.",
+   "journal": "Support Care Cancer",
+   "year": "2026",
+   "first_author": "Nugent et al.",
    "pubtypes": [
     "Journal Article"
    ],
    "preclinical": false,
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43204199/"
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203300/"
   }
  ],
  "papers_cultivation": [
@@ -217,6 +231,17 @@
   }
  ],
  "news_us": [
+  {
+   "source": "MJBizDaily",
+   "title": "\u2018Real short term hardship\u2019 across cannabis industry as DEA judge recommends against full marijuana rescheduling",
+   "link": "https://mjbizdaily.com/news/real-short-term-hardship-across-cannabis-industry-as-dea-judge-recommends-against-full-marijuana-rescheduling/619732/",
+   "summary": "The cannabis industry absorbed a blow Friday after the DEA's top administrative law judge said the Trump Justice Department failed to make a case that adult-use cannabis should be a Schedule 3 drug, down from Schedule 1. \u2018Real short term hardship\u2019 across canna",
+   "ts": 1797637528.0,
+   "date": "2026-12-18 18:45",
+   "category": "US federal",
+   "is_law": true,
+   "states": []
+  },
   {
    "source": "Marijuana Moment",
    "title": "Federal Appeals Court Agrees To Fast-Track Medical Marijuana Companies\u2019 Lawsuit Over DEA Supply Chain Restrictions",
@@ -321,20 +346,31 @@
    "category": "US federal",
    "is_law": true,
    "states": []
-  },
-  {
-   "source": "Marijuana Moment",
-   "title": "Hemp Businesses Ask Judge To Reconsider Federal THC Ban Ruling, Releasing Emails Showing Agencies Giving Industry A \u2018Bureaucratic Runaround\u2019",
-   "link": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
-   "summary": "Hemp businesses suing to block the newly enacted federal THC product ban are asking a judge to reconsider his rejection of their emergency request\u2014arguing that federal agencies gave the industry a \u201cbureaucratic runaround\u201d for months before the prohibition took",
-   "ts": 1797597480.0,
-   "date": "2026-12-18 07:38",
-   "category": "US federal",
-   "is_law": true,
-   "states": []
   }
  ],
  "news_intl": [
+  {
+   "source": "StratCann (Canada)",
+   "title": "Rubicon Organics Completes Key Investments to Boost Capacity and Margins in 2027",
+   "link": "https://stratcann.com/news/rubicon-organics-completes-key-investments-to-boost-capacity-and-margins-in-2027/",
+   "summary": "Rubicon has completed the installation of upgraded cultivation lighting across its Pacifica greenhouse facility in Delta, BC, and an in-house hydrocarbon extraction lab to produce... The post Rubicon Organics Completes Key Investments to Boost Capacity and Mar",
+   "ts": 1797639502.0,
+   "date": "2026-12-18 19:18",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
+  {
+   "source": "Google News: intl cannabis",
+   "title": "UK Drugs Advisory Group Calls for Tighter Medical Cannabis Controls - Cannabis Wire",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmdsaU4wLWEtLU9GYm5hRzR5REpYdXlPMkRKQ3BEdVFrZm1fbjZhcGtfTmhsT2pwNm1KZWlEWV9yM2JKWDhkQ0xSWDBfOE9PXzBzT3NuSGxtX2VGMVpNT2VFejdKQVhvVDh2R2tNSW1JcE5jdVFtbHZrdkwzamxhQTZFTExkUEE0RWUwNG1JNFZCcVh3VXVPTzFwUktPa2RER3JPU19OVjA?oc=5",
+   "summary": "",
+   "ts": 1797611850.0,
+   "date": "2026-12-18 11:37",
+   "category": "International",
+   "is_law": false,
+   "states": []
+  },
   {
    "source": "Cannabis Health News (UK)",
    "title": "Beyond the Headlines: Key Takeaways from the ACMD\u2019s Medical Cannabis Review",
@@ -345,41 +381,8 @@
    "category": "International",
    "is_law": true,
    "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "Avant Brands Secures EU-GMP Certification for Kelowna Flowr Facility",
-   "link": "https://stratcann.com/news/avant-brands-secures-eu-gmp-certification-for-kelowna-flowr-facility/",
-   "summary": "The certification process was supported and facilitated by ROOBS GmbH, a German pharmaceutical company specializing in medical cannabis that acted as Avant's EU GMP sponsor... The post Avant Brands Secures EU-GMP Certification for Kelowna Flowr Facility appear",
-   "ts": 1797449375.0,
-   "date": "2026-12-16 14:29",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "StratCann (Canada)",
-   "title": "German Advisory Body Recommends Medical Cannabis THC Limits",
-   "link": "https://stratcann.com/news/german-advisory-body-recommends-medical-cannabis-thc-limits/",
-   "summary": "Germany's Health Finance Commission recommends a 15% THC limit for standard medical cannabis prescriptions, reclassifying higher-potency flower under stricter rules. The post German Advisory Body Recommends Medical Cannabis THC Limits appeared first on StratCa",
-   "ts": 1797426000.0,
-   "date": "2026-12-16 08:00",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
-  {
-   "source": "Business of Cannabis (intl)",
-   "title": "Inside the ACMD's Medical Cannabis Review",
-   "link": "https://businessofcannabis.com/inside-the-acmds-medical-cannabis-review/",
-   "summary": "The long-awaited ACMD review of the UK's medical cannabis framework has now been published. We examine the report, and the evidence it's based upon.",
-   "ts": 1797419524.0,
-   "date": "2026-12-16 06:12",
-   "category": "International",
-   "is_law": false,
-   "states": []
   }
  ],
  "news_health_total": 19,
- "generated": "2026-12-18 18:45 EST"
+ "generated": "2026-12-18 19:45 EST"
 }
