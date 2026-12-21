@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20 05:45 EST",
+ "generated": "2026-12-21 00:45 EST",
  "window": {
-  "start": "2026-11-20",
-  "end": "2026-12-20",
+  "start": "2026-11-21",
+  "end": "2026-12-21",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "1eee257c8a405752",
+ "fingerprint": "073d01eb54837e99",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -66,7 +66,7 @@
    "43176944",
    "43213033",
    "43117019",
-   "43060641"
+   "43079676"
   ],
   "pain": [
    "43159570",
@@ -81,9 +81,8 @@
    "43150725",
    "43120678",
    "43118890",
-   "43064628",
-   "43061767",
-   "43122126"
+   "43122126",
+   "43179622"
   ],
   "anxiety": [
    "43180026"
@@ -98,8 +97,7 @@
    "43079000"
   ],
   "ptsd": [
-   "43103175",
-   "43060820"
+   "43103175"
   ],
   "arthritis": [
    "43207504",
@@ -142,20 +140,20 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 30,
-  "pain": 36,
-  "anxiety": 43,
-  "mood": 37,
-  "ptsd": 5,
+  "sleep": 25,
+  "pain": 31,
+  "anxiety": 40,
+  "mood": 34,
+  "ptsd": 3,
   "arthritis": 4,
   "inflammation": 13,
-  "nausea": 12,
-  "appetite": 7,
-  "focus": 16,
+  "nausea": 9,
+  "appetite": 6,
+  "focus": 15,
   "fibromyalgia": 1,
   "ms": 3,
-  "epilepsy": 15,
-  "migraine": 4,
+  "epilepsy": 14,
+  "migraine": 3,
   "ibd": 4
  },
  "newest": {
@@ -354,6 +352,26 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43189664/",
    "conditions": [
     "focus"
+   ]
+  },
+  {
+   "pmid": "43179622",
+   "title": "Cannabidiol modulation of glycine receptors: An emerging mechanism for chronic pain treatment.",
+   "journal": "Mol Pharmacol",
+   "date": "2026-12-13",
+   "pubdate": "2026-11-02",
+   "first_author": "Han et al.",
+   "doi": "10.1016/j.molpha.2026.100161",
+   "grade": "review",
+   "grade_label": "Narrative review",
+   "plain": {
+    "did": "An expert overview of existing research.",
+    "found": "Cannabidiol, a nonpsychoactive phytocannabinoid, has been shown to potentiate GlyR function via positive allosteric modulation. Therefore, the pharmacological targeting of GlyRs by cannabidiol represents an emerging nonopioid therapeutic approach for chronic pain.",
+    "caveat": "An expert overview, not a systematic search. No new data."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179622/",
+   "conditions": [
+    "pain"
    ]
   },
   {
@@ -1004,6 +1022,27 @@
    ]
   },
   {
+   "pmid": "43079676",
+   "title": "Cannabidiol for chronic pain in rheumatoid arthritis and ankylosing spondylitis: a randomized, placebo-controlled trial with exploratory tetrahydrocannabinol add-on.",
+   "journal": "J Cannabis Res",
+   "date": "2026-11-25",
+   "pubdate": "2026-08-31",
+   "first_author": "Hendricks et al.",
+   "doi": "10.1186/s42238-026-00496-8",
+   "grade": "rct",
+   "grade_label": "Human RCT (placebo)",
+   "plain": {
+    "did": "A randomized trial in 66 people compared a cannabis product with placebo.",
+    "found": "Low-dose CBD did not yield meaningful pain relief. The addition of low-dose THC was associated with improvements in pain and sleep quality. These findings should be regarded as hypothesis-generating and require confirmation in blinded randomized controlled trials.",
+    "caveat": "Randomized against placebo: the strongest single-study design. Check the size and dose."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079676/",
+   "conditions": [
+    "sleep",
+    "arthritis"
+   ]
+  },
+  {
    "pmid": "43079000",
    "title": "Sex-specific reprogramming of immune and endocannabinoid networks in the placenta following prenatal cannabinoid exposure.",
    "journal": "Mol Psychiatry",
@@ -1021,26 +1060,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43079000/",
    "conditions": [
     "mood"
-   ]
-  },
-  {
-   "pmid": "43079676",
-   "title": "Cannabidiol for chronic pain in rheumatoid arthritis and ankylosing spondylitis: a randomized, placebo-controlled trial with exploratory tetrahydrocannabinol add-on.",
-   "journal": "J Cannabis Res",
-   "date": "2026-11-25",
-   "pubdate": "2026-08-31",
-   "first_author": "Hendricks et al.",
-   "doi": "10.1186/s42238-026-00496-8",
-   "grade": "rct",
-   "grade_label": "Human RCT (placebo)",
-   "plain": {
-    "did": "A randomized trial in 66 people compared a cannabis product with placebo.",
-    "found": "Low-dose CBD did not yield meaningful pain relief. The addition of low-dose THC was associated with improvements in pain and sleep quality. These findings should be regarded as hypothesis-generating and require confirmation in blinded randomized controlled trials.",
-    "caveat": "Randomized against placebo: the strongest single-study design. Check the size and dose."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43079676/",
-   "conditions": [
-    "arthritis"
    ]
   },
   {
@@ -1062,87 +1081,7 @@
    "conditions": [
     "focus"
    ]
-  },
-  {
-   "pmid": "43060641",
-   "title": "Associations Between Cannabis Use and Sleep Outcomes in a Sample of Pregnant Women.",
-   "journal": "medRxiv",
-   "date": "2026-11-20",
-   "pubdate": "2026-11-02",
-   "first_author": "Gorelik et al.",
-   "doi": "10.64898/2026.10.30.26366959",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
-    "found": "Elevated third trimester insomnia symptoms among pregnant women using cannabis compared to women who did not use cannabis suggest a potential trimester-sensitive association.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43060641/",
-   "conditions": [
-    "sleep"
-   ]
-  },
-  {
-   "pmid": "43064628",
-   "title": "Cannabis Use Among U.S. Adults Reporting Pain: A Qualitative Study.",
-   "journal": "Pain Manag Nurs",
-   "date": "2026-11-20",
-   "pubdate": "2026-11-20",
-   "first_author": "Vera et al.",
-   "doi": "10.1016/j.pmn.2026.10.011",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
-    "found": "These findings illustrate participants' perspectives on cannabis as an adjunctive or alternative therapy for pain management to reduce symptoms and improve quality of life.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43064628/",
-   "conditions": [
-    "pain"
-   ]
-  },
-  {
-   "pmid": "43061767",
-   "title": "Low Prevalence of Adverse Outcomes in an 18-Month Follow-Up of Individuals With Chronic Pain Recently Certified for Medical Cannabis.",
-   "journal": "Subst Use Addctn J",
-   "date": "2026-11-20",
-   "pubdate": "2026-11-20",
-   "first_author": "Zolotov et al.",
-   "doi": "10.1177/29767342261496711",
-   "grade": "obs",
-   "grade_label": "Observational",
-   "plain": {
-    "did": "Researchers looked at data on 223 people (nobody was assigned a treatment).",
-    "found": "In this cohort of adults with chronic pain newly certified for medical cannabis, adverse outcomes were infrequent during the 18-month follow-up, despite participants reporting regular use throughout the study.",
-    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43061767/",
-   "conditions": [
-    "pain"
-   ]
-  },
-  {
-   "pmid": "43060820",
-   "title": "Adjunctive delta-9-tetrahydrocannabinol during prolonged exposure therapy for PTSD: A randomized, double-blind feasibility pilot trial with mechanistic assessment of extinction recall.",
-   "journal": "Res Sq",
-   "date": "2026-11-20",
-   "pubdate": "2026-11-05",
-   "first_author": "Rabinak et al.",
-   "doi": "10.21203/rs.3.rs-11423157/v1",
-   "grade": "rct",
-   "grade_label": "Human RCT (placebo)",
-   "plain": {
-    "did": "A randomized trial in people compared a cannabis product with placebo.",
-    "found": "During extinction recall, THC was associated with greater hippocampal differentiation between extinguished and unextinguished threat cues, whereas behavioral and psychophysiological measures did not differ between groups.",
-    "caveat": "Randomized against placebo: the strongest single-study design. Check the size and dose."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43060820/",
-   "conditions": [
-    "ptsd"
-   ]
   }
  ],
- "week_start": "2026-12-13"
+ "week_start": "2026-12-14"
 }
