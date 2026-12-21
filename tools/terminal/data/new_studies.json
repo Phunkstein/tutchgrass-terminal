@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21 00:45 EST",
+ "generated": "2026-12-21 12:45 EST",
  "window": {
   "start": "2026-11-21",
   "end": "2026-12-21",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "073d01eb54837e99",
+ "fingerprint": "af97841804c30c58",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -60,11 +60,11 @@
  },
  "by_condition": {
   "sleep": [
+   "43213033",
    "43192888",
    "43189307",
    "43164537",
    "43176944",
-   "43213033",
    "43117019",
    "43079676"
   ],
@@ -114,7 +114,9 @@
    "43121503",
    "43129782"
   ],
-  "nausea": [],
+  "nausea": [
+   "43212940"
+  ],
   "appetite": [],
   "focus": [
    "43110068",
@@ -132,7 +134,9 @@
    "43135982",
    "43126412"
   ],
-  "migraine": [],
+  "migraine": [
+   "43212940"
+  ],
   "ibd": [
    "43168111",
    "43176764",
@@ -157,36 +161,36 @@
   "ibd": 4
  },
  "newest": {
-  "sleep": "2026-12-19",
+  "sleep": "2026-12-18",
   "pain": "2026-12-16",
   "anxiety": "2026-12-13",
   "mood": "2026-12-16",
   "ptsd": "2026-11-28",
   "arthritis": "2026-12-18",
   "inflammation": "2026-12-13",
-  "nausea": null,
+  "nausea": "2026-12-18",
   "appetite": null,
   "focus": "2026-12-17",
   "fibromyalgia": "2026-12-09",
   "ms": null,
   "epilepsy": "2026-12-04",
-  "migraine": null,
+  "migraine": "2026-12-18",
   "ibd": "2026-12-12"
  },
  "papers": [
   {
    "pmid": "43213033",
-   "title": "Abstract Supplement: Drug Development.",
+   "title": "Omega\u20103 Fish Oil And Cannabidiol Ameliorates Hippocampal\u2010hypothalamic Toxicity Induced By Sleep Deprivation In Adult Male Wistar Rats.",
    "journal": "Alzheimers Dement",
-   "date": "2026-12-19",
-   "pubdate": "2026-12-01",
+   "date": "2026-12-18",
+   "pubdate": "2026-12-18",
    "first_author": "Oderinde et al.",
    "doi": "10.1002/alz71969_000543",
    "grade": "mice",
    "grade_label": "Mice / rats only",
    "plain": {
     "did": "Experiments in mice or rats; no people were studied.",
-    "found": "Co-administration of omega-3 fish oil and cannabidiol showed ameliorative potentials in sleep-deprivation-induced dysfunction in the Hippocampal-Hypothalamic structures of Wistar rats by increasing spatial memory functions, reducing corticosterone, and restoring histoarchitectural distortions.",
+    "found": "Co\u2010administration of omega\u20103 fish oil and cannabidiol showed ameliorative potentials in sleep\u2010deprivation\u2010induced dysfunction in the Hippocampal\u2010Hypothalamic structures of Wistar rats by increasing spatial memory functions, reducing corticosterone, and restoring histoarchitectural distortions",
     "caveat": "Animal results often do not carry over to people."
    },
    "url": "https://pubmed.ncbi.nlm.nih.gov/43213033/",
@@ -212,6 +216,27 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43207504/",
    "conditions": [
     "arthritis"
+   ]
+  },
+  {
+   "pmid": "43212940",
+   "title": "Safety And Tolerability Of Dronabinol In Alzheimer\u2019s Disease: A Bayesian Meta\u2010analysis Of European Randomized Trials.",
+   "journal": "Alzheimers Dement",
+   "date": "2026-12-18",
+   "pubdate": "2026-12-18",
+   "first_author": "Karna et al.",
+   "doi": "10.1002/alz71969_005552",
+   "grade": "rct",
+   "grade_label": "Human RCT (placebo)",
+   "plain": {
+    "did": "A randomized trial in 761 people compared a cannabis product with placebo.",
+    "found": "Across European randomized controlled trials, dronabinol demonstrates an acceptable tolerability profile in Alzheimer\u2019s disease but is associated with increased risks of dizziness, dry mouth, and headache. Fatigue and nausea appear comparable to placebo.",
+    "caveat": "Randomized against placebo: the strongest single-study design. Check the size and dose."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212940/",
+   "conditions": [
+    "nausea",
+    "migraine"
    ]
   },
   {
