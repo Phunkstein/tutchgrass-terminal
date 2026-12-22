@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21 18:45 EST",
+ "generated": "2026-12-21 23:45 EST",
  "window": {
   "start": "2026-11-21",
   "end": "2026-12-21",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "8457ef1de3f7183a",
+ "fingerprint": "c5948fe491ff038b",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -69,6 +69,7 @@
   ],
   "pain": [
    "43159570",
+   "43223819",
    "43197609",
    "43164537",
    "43194205",
@@ -80,8 +81,7 @@
    "43150725",
    "43120678",
    "43118890",
-   "43122126",
-   "43179622"
+   "43122126"
   ],
   "anxiety": [
    "43180026"
@@ -140,15 +140,15 @@
  },
  "pubmed_counts": {
   "sleep": 23,
-  "pain": 31,
-  "anxiety": 39,
-  "mood": 33,
+  "pain": 32,
+  "anxiety": 40,
+  "mood": 34,
   "ptsd": 3,
   "arthritis": 4,
   "inflammation": 13,
   "nausea": 8,
   "appetite": 6,
-  "focus": 15,
+  "focus": 16,
   "fibromyalgia": 1,
   "ms": 3,
   "epilepsy": 14,
@@ -157,7 +157,7 @@
  },
  "newest": {
   "sleep": "2026-12-15",
-  "pain": "2026-12-16",
+  "pain": "2026-12-21",
   "anxiety": "2026-12-13",
   "mood": "2026-12-16",
   "ptsd": "2026-11-28",
@@ -173,6 +173,26 @@
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43223819",
+   "title": "Topical Cannabidiol and Urea for Neuropathic Symptoms and Skin Condition in Diabetic Foot: A Randomized Controlled Trial.",
+   "journal": "Clin Ther",
+   "date": "2026-12-21",
+   "pubdate": "2026-12-21",
+   "first_author": "Tejeda-Ram\u00edrez et al.",
+   "doi": "10.1016/j.clinthera.2026.11.013",
+   "grade": "rct",
+   "grade_label": "Human RCT (placebo)",
+   "plain": {
+    "did": "A randomized trial in people compared a cannabis product with placebo.",
+    "found": "Topical CBD-containing formulations were associated with improvements in neuropathic symptoms in this preliminary study, while the addition of 10% urea may provide additional benefits for skin quality. Larger randomized clinical trials are required to confirm these findings.",
+    "caveat": "Randomized against placebo: the strongest single-study design. Check the size and dose."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223819/",
+   "conditions": [
+    "pain"
+   ]
+  },
   {
    "pmid": "43207504",
    "title": "Efficacy and safety of cannabidiol in rheumatoid arthritis patients: A randomized placebo-controlled clinical trial.",
@@ -331,26 +351,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43189664/",
    "conditions": [
     "focus"
-   ]
-  },
-  {
-   "pmid": "43179622",
-   "title": "Cannabidiol modulation of glycine receptors: An emerging mechanism for chronic pain treatment.",
-   "journal": "Mol Pharmacol",
-   "date": "2026-12-13",
-   "pubdate": "2026-11-02",
-   "first_author": "Han et al.",
-   "doi": "10.1016/j.molpha.2026.100161",
-   "grade": "review",
-   "grade_label": "Narrative review",
-   "plain": {
-    "did": "An expert overview of existing research.",
-    "found": "Cannabidiol, a nonpsychoactive phytocannabinoid, has been shown to potentiate GlyR function via positive allosteric modulation. Therefore, the pharmacological targeting of GlyRs by cannabidiol represents an emerging nonopioid therapeutic approach for chronic pain.",
-    "caveat": "An expert overview, not a systematic search. No new data."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43179622/",
-   "conditions": [
-    "pain"
    ]
   },
   {
