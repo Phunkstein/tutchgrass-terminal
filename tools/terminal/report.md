@@ -1,6 +1,6 @@
 # Cannabis Agent Terminal: Scientist report
 
-Generated 2026-12-22 04:44 EST. Research summary, not medical advice. Talk to a doctor.
+Generated 2026-12-22 05:45 EST. Research summary, not medical advice. Talk to a doctor.
 
 _Strain names are typical examples only; the same name can test very differently by grower and batch. Go by the lab COA (THC, CBD, minor cannabinoids, terpenes), not the name._
 
@@ -186,7 +186,7 @@ Evidence tags: SR = systematic review/meta-analysis, RCT = human randomized tria
 - **Why (plain words):** In the RCT, 6% THC + 11% CBD beat placebo for pain relief (67.2% vs 46.6%), pain freedom, and most-bothersome-symptom freedom at 2 hours, with benefit lasting to 24-48 hours. THC alone helped pain relief but not pain freedom. In a patient survey, a high-THC strain with dominant caryophyllene and myrcene (OG Shark) was most preferred; survey data only.
 - **Strains that typically express this profile:** Harlequin, Cannatonic, OG Shark (THC-dominant; survey favorite) (typically; check the COA)
 - **Cautions:** Frequent use of any acute headache treatment can drive more frequent headaches; discuss with your neurologist. THC impairs driving. Single trial; replication needed.
-- **New PubMed papers, last 30 days:** 5
+- **New PubMed papers, last 30 days:** 6
 - **Citations:**
   - [RCT] Schuster et al. (2026). Vaporized cannabis versus placebo for acute migraine: A randomized, double-blind, placebo-controlled crossover trial. *Headache*. PMID [41469488](https://pubmed.ncbi.nlm.nih.gov/41469488/). DOI [10.1111/head.70025](https://doi.org/10.1111/head.70025)
   - [HUMAN-OBS] Baron et al. (2018). Patterns of medicinal cannabis use, strain analysis, and substitution effect among patients with migraine, headache, arthritis, and chronic pain in a medicinal cannabis cohort. *J Headache Pain*. PMID [29797104](https://pubmed.ncbi.nlm.nih.gov/29797104/). DOI [10.1186/s10194-018-0862-2](https://doi.org/10.1186/s10194-018-0862-2)
