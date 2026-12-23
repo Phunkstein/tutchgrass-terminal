@@ -1,7 +1,7 @@
 {
  "product": "Cannabis Agent Terminal",
- "generated": "2026-12-23 16:45:26 EST",
- "generated_ts": 1798062326.192656,
+ "generated": "2026-12-23 17:45:11 EST",
+ "generated_ts": 1798065911.3649588,
  "disclaimer": "Research summary, not medical advice. Talk to a doctor.",
  "agents": {
   "scientist": {
@@ -10,8 +10,8 @@
    "badge": "LIVE",
    "rule": "cite only retrieved PubMed records",
    "status": "12 conditions \u00b7 54 citations \u00b7 0 unverified dropped",
-   "ts": 1798062326.192656,
-   "secs": 6.7
+   "ts": 1798065911.3649588,
+   "secs": 7.5
   },
   "lab": {
    "name": "Terpene & Cannabinoid Lab",
@@ -19,7 +19,7 @@
    "badge": "UPDATE",
    "rule": "health angle + grow/preserve angle",
    "status": "today: CBG (cannabigerol) \u00b7 8 compounds in rotation",
-   "ts": 1798062326.192656,
+   "ts": 1798065911.3649588,
    "secs": 0.0
   },
   "holistic": {
@@ -28,7 +28,7 @@
    "badge": "UPDATE",
    "rule": "guidelines, SRs, RCTs only",
    "status": "12 conditions \u00b7 6 interaction/caution notes",
-   "ts": 1798062326.192656,
+   "ts": 1798065911.3649588,
    "secs": 0.0
   },
   "wire": {
@@ -37,16 +37,16 @@
    "badge": "LIVE",
    "rule": "US + international; health filter",
    "status": "5 medical + 7 cultivation papers (14 d) \u00b7 13 news \u00b7 9/9 sources ok",
-   "ts": 1798062326.192656,
-   "secs": 4.1
+   "ts": 1798065911.3649588,
+   "secs": 9.5
   },
   "social": {
    "name": "Social",
    "job": "what people ask on X",
    "badge": "READ",
    "rule": "read-only; nothing posted",
-   "status": "14 posts \u00b7 0 X News stories \u00b7 cached 2026-12-23 16:45 EST",
-   "ts": 1798062326.192656
+   "status": "15 posts \u00b7 0 X News stories \u00b7 cached 2026-12-23 17:44 EST",
+   "ts": 1798065911.3649588
   },
   "grower": {
    "name": "Grower Notes",
@@ -54,13 +54,13 @@
    "badge": "UPDATE",
    "rule": "studies cited; anecdotal flagged",
    "status": "8 studied factors \u00b7 1 anecdotal practice flagged",
-   "ts": 1798062326.192656,
+   "ts": 1798065911.3649588,
    "secs": 0.0
   }
  },
  "scientist": {
   "agent": "scientist",
-  "generated": "2026-12-23 16:45 EST",
+  "generated": "2026-12-23 17:45 EST",
   "disclaimer": "Research summary, not medical advice. Talk to a doctor.",
   "strain_note": "Strain names are typical examples only; the same name can test very differently by grower and batch. Go by the lab COA (THC, CBD, minor cannabinoids, terpenes), not the name.",
   "method": "PubMed E-utilities esearch+efetch (queries in cache/pubmed.json) plus National Academies 2017 report; syntheses written from retrieved abstracts only.",
@@ -1014,7 +1014,7 @@
  },
  "lab": {
   "agent": "lab",
-  "generated": "2026-12-23 16:45 EST",
+  "generated": "2026-12-23 17:44 EST",
   "spotlight_id": "cbg",
   "spotlight_rule": "rotates daily (day-of-year mod 8)",
   "compounds": [
@@ -3008,17 +3008,6 @@
     ]
    },
    {
-    "source": "Marijuana Moment",
-    "title": "Medicare Patients Could Get Up To $500 A Year In Medical Marijuana And Hemp Products From Doctors Under Expanded Program, Feds Confirm",
-    "link": "https://www.marijuanamoment.net/medicare-patients-could-get-up-to-500-a-year-in-medical-marijuana-and-hemp-products-from-doctors-under-expanded-program-feds-confirm/",
-    "summary": "Federal health officials have restored an announcement that a Trump administration program allowing doctors to provide certain hemp products to Medicare patients will expand to include state-licensed medical marijuana next year\u2014days after deleting that languag",
-    "ts": 1797961748.0,
-    "date": "2026-12-22 12:49",
-    "category": "US federal",
-    "is_law": true,
-    "states": []
-   },
-   {
     "source": "MJBizDaily",
     "title": "Texas bill would eliminate medical marijuana qualifying conditions, authorize flower sales",
     "link": "https://mjbizdaily.com/news/texas-bill-would-eliminate-medical-marijuana-qualifying-conditions-authorize-flower-sales/619765/",
@@ -3029,6 +3018,19 @@
     "is_law": true,
     "states": [
      "Texas"
+    ]
+   },
+   {
+    "source": "MJBizDaily",
+    "title": "Why DEA marijuana registration is causing Mississippi cannabis operators to close",
+    "link": "https://mjbizdaily.com/news/mississippi-cannabis-operators-are-closing-over-dea-marijuana-registration-confusion/619771/",
+    "summary": "Unsure what the U.S. Drug Enforcement Administration registration process requires them to do, state law-compliant medical cannabis operators in Mississippi are voluntarily closing. Why DEA marijuana registration is causing Mississippi cannabis operators to cl",
+    "ts": 1797899887.0,
+    "date": "2026-12-21 19:38",
+    "category": "US federal",
+    "is_law": true,
+    "states": [
+     "Mississippi"
     ]
    }
   ],
@@ -3067,17 +3069,17 @@
     "states": []
    }
   ],
-  "news_health_total": 18,
-  "generated": "2026-12-23 16:45 EST"
+  "news_health_total": 17,
+  "generated": "2026-12-23 17:45 EST"
  },
  "social": {
   "agent": "social",
   "mode": "free",
-  "generated": "2026-12-23 16:45 EST",
+  "generated": "2026-12-23 17:44 EST",
   "platforms": [
    "Bluesky"
   ],
-  "source": "Bluesky public search (top posts, 7-day window, 102 read this run)",
+  "source": "Bluesky public search (top posts, 7-day window, 110 read this run)",
   "queries": 12,
   "query_list": [
    "cannabis sleep",
@@ -3094,8 +3096,8 @@
    "terpenes cannabis grow"
   ],
   "topic_counts": {
-   "sleep": 4,
-   "pain": 8,
+   "sleep": 5,
+   "pain": 7,
    "anxiety": 2
   },
   "posts": [
@@ -3105,10 +3107,21 @@
     "handle": "midlifemom.bsky.social",
     "platform": "Bluesky",
     "date": "Dec 22 06:05 PM",
-    "likes": 82,
+    "likes": 84,
     "views": 0,
     "text": "I\u2019m 67 years old and a medical cannabis edible user. Works far better than other options for pain, mental health and sleep",
     "url": "https://bsky.app/profile/midlifemom.bsky.social/post/3n5c63duoxc2b"
+   },
+   {
+    "audience": "health",
+    "topic": "sleep",
+    "handle": "bob-parker.bsky.social",
+    "platform": "Bluesky",
+    "date": "Dec 21 10:10 AM",
+    "likes": 48,
+    "views": 0,
+    "text": "My wife used to take Ambien. Her sleep was anything but restful. Sometimes she would sleepwalk and once she woke up with bruises and no idea what had happened. Now she takes CBD instead. Vast improvement! Her sleep is deep and restful. As for myself, Indica does the trick every time!",
+    "url": "https://bsky.app/profile/bob-parker.bsky.social/post/3n56t3ou76224"
    },
    {
     "audience": "health",
@@ -3210,17 +3223,6 @@
     "url": "https://bsky.app/profile/chipmarsh.bsky.social/post/3n56vgxyef22d"
    },
    {
-    "audience": "health",
-    "topic": "pain",
-    "handle": "findyourpeace.bsky.social",
-    "platform": "Bluesky",
-    "date": "Dec 22 02:00 PM",
-    "likes": 5,
-    "views": 0,
-    "text": "I use medical cannabis for pain. My doctor (in Virginia) can't write the prescription but with his ok, I get it from a doctor outside Virginia. It's the only thing that works for me. Oxy makes me sick, tramadol does nothing and my doctor says some of his other patients do what I do too.",
-    "url": "https://bsky.app/profile/findyourpeace.bsky.social/post/3n5bqfyq2n22v"
-   },
-   {
     "audience": "grow",
     "topic": "trichomes",
     "handle": "newmexicobart.bsky.social",
@@ -3252,6 +3254,17 @@
     "views": 0,
     "text": "Oh man some Jack Herer?! What a great strain! I have not seen that since back in the day! And she is looking good! I would break out the ole loupe, inspect the trichomes, make sure they all have a nice polyp shape and that about 80%-90% are milky and about 10%-20% are amber before harvesting.",
     "url": "https://bsky.app/profile/dandub1982.bsky.social/post/3n4zqnry2ys2d"
+   },
+   {
+    "audience": "grow",
+    "topic": "harvest timing",
+    "handle": "zoepuck100d.bsky.social",
+    "platform": "Bluesky",
+    "date": "Dec 23 12:58 PM",
+    "likes": 1,
+    "views": 0,
+    "text": "Out here in NorCal,we're enjoying the harvest season along with the Christmas season. Thanks for the toke! Maybe there'll be reasonable sensible cannabis laws from the future fed government. I'm trying to stay hopeful. We're lucky out here on the Left Coast. Good deal of compassionate use here.",
+    "url": "https://bsky.app/profile/zoepuck100d.bsky.social/post/3n5e5fvejrc2h"
    }
   ],
   "threads": [],
@@ -3260,249 +3273,249 @@
  },
  "feed": [
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Chronic pain / neuropathic pain",
    "reason": "moderate evidence; top pick: Low-dose THC or 1:1 THC:CBD; beta-caryophyllene-rich chemovars (6 citations, 29 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Fibromyalgia",
    "reason": "limited evidence; top pick: Balanced ~1:1 THC:CBD flower (Bediol-type) (4 citations, 1 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Multiple sclerosis spasticity",
    "reason": "strong evidence; top pick: 1:1 THC:CBD (nabiximols-type) (5 citations, 5 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Epilepsy (Dravet, Lennox-Gastaut, TSC)",
    "reason": "strong evidence; top pick: High-CBD, near-zero THC (pharmaceutical CBD) (4 citations, 7 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Insomnia",
    "reason": "limited evidence; top pick: Evening 2:3 THC:CBD oil; myrcene-forward chemovars (6 citations, 26 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Anxiety",
    "reason": "limited evidence; top pick: CBD-dominant, low THC; limonene-forward (6 citations, 37 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "PTSD",
    "reason": "limited evidence; top pick: Balanced or CBD-leaning; nabilone-type THC for nightmares (with a doctor) (4 citations, 3 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Crohn's disease / IBD",
    "reason": "limited evidence; top pick: 4:1 CBD:THC oral oil for symptoms; caryophyllene-rich (4 citations, 5 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Migraine (acute attacks)",
    "reason": "limited evidence; top pick: ~1:2 THC:CBD vaporized flower at attack onset (2 citations, 6 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Arthritis (rheumatoid and osteoarthritis)",
    "reason": "limited evidence; top pick: 1:1 THC:CBD (nabiximols-type); topical CBD unproven in humans (4 citations, 4 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Chemotherapy-induced nausea and vomiting",
    "reason": "strong evidence; top pick: 1:1 THC:CBD low-dose capsules alongside standard antiemetics (3 citations, 4 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "scientist",
    "kind": "PICK",
    "what": "Appetite loss / cachexia (cancer, HIV)",
    "reason": "limited evidence; top pick: THC-dominant, low/no THCV (6 citations, 7 new PubMed papers in 30 d)"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "lab",
    "kind": "SPOTLIGHT",
    "what": "CBG (cannabigerol)",
    "reason": "daily rotation (day-of-year mod 8); evidence: limited (one small human RCT); 4 citations"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CBD + warfarin (blood thinner)",
    "reason": "Case reports: starting CBD required about a 30% cut in warfarin dose to keep INR in range. Very low-quality data suggest both THC and CBD can raise INR. Get INR monitored"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CYP450 interactions",
    "reason": "THC and CBD interact with drugs using common CYP450 pathways; Penn State's free CANN-DIR checker (cann-dir.psu.edu) screens them. Interactions matter mainly above ~30 mg/"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "CBD + clobazam / valproate",
    "reason": "CBD raises clobazam levels and adds sedation. With valproate it is linked to liver-enzyme rises."
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Heart risk",
    "reason": "Meta-analysis of real-world data: cannabis use associated with major adverse cardiovascular events (cohort RR 1.32). Use more than 4\u00d7/month was associated with MI history"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Cannabinoid hyperemesis",
    "reason": "Cyclic vomiting with heavy, frequent use that eases with hot showers. Stopping cannabis is the best treatment."
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "holistic",
    "kind": "CAUTION",
    "what": "Start low, go slow",
    "reason": "Sparse pharmacology data support a 'start low and go slow' approach to cannabis medicines."
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Harvest timing",
    "reason": "2 horticulture citations: In 25 genotypes, 22 hit peak cannabinoid concentration between 'mostly amber' and 'fully amber' stigma (pistil) color; a"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "UV-B supplementation",
    "reason": "1 horticulture citations: UV-B exposure did not raise yield or THC/CBD; total terpene content fell as UV dose rose, and THC/CBD fell in one cultiv"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Light spectrum",
    "reason": "3 horticulture citations: LED spectra changed cannabinoid concentrations vs HPS (one LED gave the highest CBG) without changing total cannabinoid "
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Light intensity",
    "reason": "2 horticulture citations: Indoors, flower yield rose linearly with canopy light up to 1,800 \u00b5mol\u00b7m\u207b\u00b2\u00b7s\u207b\u00b9 with no change in cannabinoid potency and"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Drying",
    "reason": "3 horticulture citations: Drying temperature, rate and storage all affect what survives. In a microwave-drying study across 40\u201380 \u00b0C, 50 \u00b0C best k"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Curing & storage",
    "reason": "5 horticulture citations: Glass jars retained the starting volatile profile better than open trays or plastic boxes, though acid cannabinoids slow"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Water, nutrients & stress",
    "reason": "4 horticulture citations: Water stress in CBD-type plants lowered CBD, raised THC under veg-stage stress and raised CBN; main terpenes stayed geno"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "FACTOR",
    "what": "Genetics beat everything",
    "reason": "4 horticulture citations: The THC:CBD ratio follows CBDAS genotype (predictable codominant inheritance). CBG dominance is a single recessive trait"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "grower",
    "kind": "ANECDOTAL",
    "what": "Jar humidity (grower practice)",
    "reason": "grower practice, no study retrieved: Common grower practice: cure in jars with a hygrometer, settling around 58\u201362% RH, burping when high. This is ANECDOTAL "
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Alcohol, cannabis use, and depression histories as markers of suicide attempts and medically serious suicide a",
    "reason": "newest PubMed (medical); Lancet Reg Health Am"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "wire",
    "kind": "PAPER",
    "what": "CB2 cannabinoid receptor-specific therapeutic antibody agonists for treatment of chemotherapy-induced peripher",
    "reason": "newest PubMed (medical); Pain; animal/cell study"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Impact of decriminalisation of non-medical cannabis use on cannabis-related healthcare seeking: a systematic r",
    "reason": "newest PubMed (medical); BMJ Ment Health"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Structure-guided interfacial engineering of curcumin-loaded hemp oil bodies by polysaccharides: Molecular dete",
    "reason": "newest PubMed (cultivation); Food Chem"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Research note: Energy values of hemp heart fines for broiler chickens determined using the regression method.",
    "reason": "newest PubMed (cultivation); Poult Sci"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "wire",
    "kind": "PAPER",
    "what": "Cannabinoids and Sleep: From Clinical Evidence to Neurobiological Mechanisms.",
    "reason": "newest PubMed (cultivation); Molecules"
   },
   {
-   "ts": "2026-12-23 16:45:26",
+   "ts": "2026-12-23 17:45:11",
    "agent": "social",
    "kind": "READ",
    "what": "X search (cached)",
-   "reason": "Bluesky public search (top posts, 7-day window, 102 read this run); topics: pain 8, sleep 4, anxiety 2"
+   "reason": "Bluesky public search (top posts, 7-day window, 110 read this run); topics: pain 7, sleep 5, anxiety 2"
   }
  ],
  "source_status": {
