@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23 00:44 EST",
+ "generated": "2026-12-23 05:44 EST",
  "window": {
   "start": "2026-11-23",
   "end": "2026-12-23",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "e222ebab222bf31b",
+ "fingerprint": "c90d5413395b64af",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -111,6 +111,7 @@
    "43176764",
    "43176058",
    "43121503",
+   "43229315",
    "43129782"
   ],
   "nausea": [],
@@ -140,12 +141,12 @@
  },
  "pubmed_counts": {
   "sleep": 23,
-  "pain": 31,
-  "anxiety": 39,
-  "mood": 33,
+  "pain": 32,
+  "anxiety": 40,
+  "mood": 34,
   "ptsd": 3,
   "arthritis": 4,
-  "inflammation": 12,
+  "inflammation": 13,
   "nausea": 9,
   "appetite": 6,
   "focus": 16,
@@ -162,7 +163,7 @@
   "mood": "2026-12-16",
   "ptsd": "2026-11-28",
   "arthritis": "2026-12-18",
-  "inflammation": "2026-12-13",
+  "inflammation": "2026-12-23",
   "nausea": null,
   "appetite": null,
   "focus": "2026-12-17",
@@ -173,6 +174,26 @@
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43229315",
+   "title": "Comparative plasma pro-inflammatory cytokine levels in people living with HIV who use opioids and cannabis concurrently versus non-users in Kampala, Uganda: a cross-sectional study.",
+   "journal": "BMC Res Notes",
+   "date": "2026-12-23",
+   "pubdate": "2026-10-03",
+   "first_author": "Sande et al.",
+   "doi": "10.1186/s13104-026-08042-8",
+   "grade": "obs",
+   "grade_label": "Observational",
+   "plain": {
+    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
+    "found": "In multivariable analyses, only IL-15 remained significantly associated with concurrent users, with elevated levels specifically observed among male users (GMR = 1.30, 95% CI: 1.00-1.67, FDR = 0.095).",
+    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229315/",
+   "conditions": [
+    "inflammation"
+   ]
+  },
   {
    "pmid": "43223819",
    "title": "Topical Cannabidiol and Urea for Neuropathic Symptoms and Skin Condition in Diabetic Foot: A Randomized Controlled Trial.",
