@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24 05:45 EST",
+ "generated": "2026-12-24 11:45 EST",
  "window": {
   "start": "2026-11-24",
   "end": "2026-12-24",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "600aa50e5460d8e5",
+ "fingerprint": "1dd36e764ce0a957",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -69,6 +69,7 @@
   ],
   "pain": [
    "43159570",
+   "43128283",
    "43223819",
    "43197609",
    "43164537",
@@ -77,7 +78,6 @@
    "43176944",
    "43136167",
    "43137866",
-   "43128283",
    "43150725",
    "43120678",
    "43118890"
@@ -88,10 +88,10 @@
   "mood": [
    "43169012",
    "43102452",
+   "43128283",
    "43198421",
    "43180026",
    "43130552",
-   "43128283",
    "43079000"
   ],
   "ptsd": [
@@ -126,7 +126,9 @@
   "fibromyalgia": [
    "43160279"
   ],
-  "ms": [],
+  "ms": [
+   "43237360"
+  ],
   "epilepsy": [
    "43135982",
    "43126412"
@@ -139,18 +141,18 @@
   ]
  },
  "pubmed_counts": {
-  "sleep": 22,
+  "sleep": 23,
   "pain": 33,
-  "anxiety": 40,
+  "anxiety": 41,
   "mood": 35,
   "ptsd": 5,
   "arthritis": 4,
   "inflammation": 12,
   "nausea": 9,
-  "appetite": 6,
+  "appetite": 7,
   "focus": 16,
   "fibromyalgia": 1,
-  "ms": 3,
+  "ms": 4,
   "epilepsy": 15,
   "migraine": 3,
   "ibd": 4
@@ -167,12 +169,32 @@
   "appetite": null,
   "focus": "2026-12-17",
   "fibromyalgia": "2026-12-09",
-  "ms": null,
+  "ms": "2026-12-24",
   "epilepsy": "2026-12-04",
   "migraine": null,
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43237360",
+   "title": "Cannabis-based product use in multiple sclerosis: a Swiss nationwide, registry-based observational study.",
+   "journal": "Swiss Med Wkly",
+   "date": "2026-12-24",
+   "pubdate": "2026-11-12",
+   "first_author": "Horv\u00e1th et al.",
+   "doi": "10.57187/4747",
+   "grade": "obs",
+   "grade_label": "Observational",
+   "plain": {
+    "did": "Researchers looked at data on 2193 people (nobody was assigned a treatment).",
+    "found": "Cannabis-based product use among people with MS exceeded rates seen in the general population in Switzerland. Higher symptom burden and greater disability may be key drivers of use.",
+    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237360/",
+   "conditions": [
+    "ms"
+   ]
+  },
   {
    "pmid": "43229315",
    "title": "Comparative plasma pro-inflammatory cytokine levels in people living with HIV who use opioids and cannabis concurrently versus non-users in Kampala, Uganda: a cross-sectional study.",
@@ -724,7 +746,7 @@
    "title": "Discovery and Optimization of Novel \u03b1-Ketoheterocycle-Based Reversible FAAH Inhibitors with Dual Antidepressant and Analgesic Activities against Depression-Pain Comorbidity.",
    "journal": "J Med Chem",
    "date": "2026-12-03",
-   "pubdate": "2026-12-03",
+   "pubdate": "2026-12-24",
    "first_author": "Yang et al.",
    "doi": "10.1021/acs.jmedchem.6c03327",
    "grade": "mice",
