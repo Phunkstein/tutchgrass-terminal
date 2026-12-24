@@ -44,8 +44,8 @@
   {
    "source": "Google News: intl cannabis",
    "url": "https://news.google.com/rss/search?q=cannabis+(Germany+OR+Canada+OR+Thailand+OR+Europe+OR+Australia+OR+UK)+when:7d&hl=en-US&gl=US&ceid=US:en",
-   "status": "ok",
-   "items": 12
+   "status": "unavailable",
+   "error": "not well-formed (invalid token): line 1, column 252"
   },
   {
    "source": "Cannabis Health News (UK)",
@@ -83,6 +83,20 @@
   },
   {
    "track": "medical",
+   "pmid": "43234349",
+   "title": "Investigating sex/gender differences in Cannabis withdrawal: A systematic review of human and animal studies.",
+   "journal": "Prog Neuropsychopharmacol Biol Psychiatry",
+   "year": "2026",
+   "first_author": "Malamud et al.",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "preclinical": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234349/"
+  },
+  {
+   "track": "medical",
    "pmid": "43228460",
    "title": "Impact of decriminalisation of non-medical cannabis use on cannabis-related healthcare seeking: a systematic review.",
    "journal": "BMJ Ment Health",
@@ -97,29 +111,16 @@
   },
   {
    "track": "medical",
-   "pmid": "43223819",
-   "title": "Topical Cannabidiol and Urea for Neuropathic Symptoms and Skin Condition in Diabetic Foot: A Randomized Controlled Trial.",
-   "journal": "Clin Ther",
+   "pmid": "43233941",
+   "title": "Effects of cannabinoid-rich Cannabis sativa oils and WIN 55,212-2 on proliferation and cellular organization in Giardia intestinalis.",
+   "journal": "Phytomedicine",
    "year": "2026",
-   "first_author": "Tejeda-Ram\u00edrez et al.",
+   "first_author": "De Freitas et al.",
    "pubtypes": [
     "Journal Article"
    ],
-   "preclinical": false,
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43223819/"
-  },
-  {
-   "track": "medical",
-   "pmid": "43223691",
-   "title": "Cannabis cue reactivity in individuals with cannabis use disorder: A functional magnetic resonance imaging study.",
-   "journal": "Addiction",
-   "year": "2026",
-   "first_author": "Greenwood et al.",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "preclinical": false,
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43223691/"
+   "preclinical": true,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43233941/"
   }
  ],
  "papers_cultivation": [
@@ -331,30 +332,19 @@
   },
   {
    "source": "MJBizDaily",
-   "title": "Fewer cannabis retailers, large-scale cultivation allowed in Virginia ahead of market launch",
-   "link": "https://mjbizdaily.com/news/fewer-cannabis-fewer-retailers-large-scale-cultivation-allowed-in-virginia-ahead-of-market-launch/619697/",
-   "summary": "Virginia cannabis regulators have scaled back the number of retailers and large-scale cultivators that will be allowed to operate when adult-use marijuana sales begin in July. Fewer cannabis retailers, large-scale cultivation allowed in Virginia ahead of marke",
-   "ts": 1797542945.0,
-   "date": "2026-12-17 16:29",
-   "category": "US states",
+   "title": "Why DEA marijuana registration is causing Mississippi cannabis operators to close",
+   "link": "https://mjbizdaily.com/news/mississippi-cannabis-operators-are-closing-over-dea-marijuana-registration-confusion/619771/",
+   "summary": "Unsure what the U.S. Drug Enforcement Administration registration process requires them to do, state law-compliant medical cannabis operators in Mississippi are voluntarily closing. Why DEA marijuana registration is causing Mississippi cannabis operators to cl",
+   "ts": 1797899887.0,
+   "date": "2026-12-21 19:38",
+   "category": "US federal",
    "is_law": true,
    "states": [
-    "Virginia"
+    "Mississippi"
    ]
   }
  ],
  "news_intl": [
-  {
-   "source": "Google News: intl cannabis",
-   "title": "Demand for medical cannabis is soaring \u2013 could it soon be available on NHS? - The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk1qS2t0YU1lNmh2WXFrbW9ybUJDUGJsYmdsYmhWb3FIalA2bHM3VDY0LUtLYS1Bdkg0Q3VqUE15MXdkWldwemx3Q1gxNFNubGtGRjBLaDJidUVZQ3BzZWFSaWJsOG1tS0lpUDktYm1lcndySndsOU1vUzVSUVQxLVVuRDM1dmZjcGVaS3cxemxKd0IxOFprenN5bw?oc=5",
-   "summary": "",
-   "ts": 1798079460.0,
-   "date": "2026-12-23 21:31",
-   "category": "International",
-   "is_law": false,
-   "states": []
-  },
   {
    "source": "Business of Cannabis (intl)",
    "title": "Germany's 201-tonne import boom exposes cannabis's working-capital bottleneck",
@@ -365,8 +355,19 @@
    "category": "International",
    "is_law": false,
    "states": []
+  },
+  {
+   "source": "Cannabis Health News (UK)",
+   "title": "What does the price per milligram reveal about CBD value?",
+   "link": "https://cannabishealthnews.co.uk/2026/12/21/what-does-the-price-per-milligram-reveal-about-cbd-value/",
+   "summary": "A cheaper bottle of CBD oil does not necessarily contain cheaper CBD. When looking for the best CBD shop in the UK, comparing the price per milligram expresses the chosen purchase price per stated\u2026",
+   "ts": 1797862528.0,
+   "date": "2026-12-21 09:15",
+   "category": "International",
+   "is_law": false,
+   "states": []
   }
  ],
- "news_health_total": 14,
- "generated": "2026-12-23 22:45 EST"
+ "news_health_total": 16,
+ "generated": "2026-12-23 23:45 EST"
 }
