@@ -3,7 +3,7 @@
   "start": "2025-06-26",
   "end": "2026-12-26"
  },
- "generated": "2026-12-26 00:46 EST",
+ "generated": "2026-12-26 21:45 EST",
  "source": "NCBI PubMed E-utilities",
  "conditions": {
   "sleep": {
@@ -16,6 +16,16 @@
    "cann_matches": 55,
    "hol_matches": 343,
    "cannabinoid": [
+    {
+     "pmid": "43164537",
+     "title": "Cannabinoid-based medicines for sleep outcomes in pain trials: a systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Scand J Pain",
+     "date": "2026-12-11",
+     "tag": "META-ANALYSIS",
+     "first_author": "Aviram et al.",
+     "doi": "10.1515/sjpain-2026-0047",
+     "conclusion": "Randomized evidence does not demonstrate a robust, generalizable sleep benefit of CBMs in pain populations. Any subjective sleep signal appears small, context-dependent, partly aligned with analgesic response, and must be weighed against increased sedation-type AEs."
+    },
     {
      "pmid": "42863850",
      "title": "Medical cannabis for the treatment of insomnia.",
@@ -55,16 +65,6 @@
      "first_author": "Velzeboer et al.",
      "doi": "10.1016/j.smrv.2025.102164",
      "conclusion": "Variability in study outcomes highlights the influence of factors such as dosage, cannabinoid composition, prior cannabis use, and health conditions. Further research using standardised protocols and larger samples is needed to clarify the relationship between cannabis and sleep architecture and to address the discrepancies between subjective sleep improvements and objective sleep metrics."
-    },
-    {
-     "pmid": "40929927",
-     "title": "Effectiveness of cannabinoids on subjective sleep quality in people with and without insomnia or poor sleep: A systematic review and meta-analysis of randomised studies.",
-     "journal": "Sleep Med Rev",
-     "date": "2025-08-29",
-     "tag": "META-ANALYSIS",
-     "first_author": "da Silva et al.",
-     "doi": "10.1016/j.smrv.2025.102156",
-     "conclusion": "Cannabinoids, particularly non-CBD formulations, improve sleep quality, justifying further investigation as therapeutic options for insomnia or poor sleep."
     }
    ],
    "holistic": [
@@ -79,16 +79,6 @@
      "conclusion": "Future research should identify the exercise-related and individual-level factors that moderate sleep responses to exercise timing to inform more personalized chrono-exercise strategies. REGISTRATION: PROSPERO (CRD42021277708)."
     },
     {
-     "pmid": "42553631",
-     "title": "Exercise interventions to improve sleep quality in university students: a systematic review and meta-analysis of randomized controlled trials.",
-     "journal": "Front Public Health",
-     "date": "2026-07-21",
-     "tag": "META-ANALYSIS",
-     "first_author": "Nanjie et al.",
-     "doi": "10.3389/fpubh.2026.1871771",
-     "conclusion": "Structured exercise interventions may improve overall sleep quality in university students, with the most consistent benefits observed for the PSQI sleep-duration and habitual sleep-efficiency component scores. However, substantial heterogeneity, a prediction interval that included no effect, and very low to low certainty of evidence limit confidence in the pooled findings. Larger, rigorously designed randomized tria"
-    },
-    {
      "pmid": "40664502",
      "title": "Effects of various exercise interventions in insomnia patients: a systematic review and network meta-analysis.",
      "journal": "BMJ Evid Based Med",
@@ -97,6 +87,16 @@
      "first_author": "Bu et al.",
      "doi": "10.1136/bmjebm-2024-113512",
      "conclusion": "Exercise is an effective treatment for improving sleep in patients with insomnia. Among the various exercise interventions, yoga, Tai Chi and walking or jogging are more effective than other exercises. To further validate and strengthen these conclusions, large-scale, high-quality and well-designed RCTs are needed."
+    },
+    {
+     "pmid": "41727231",
+     "title": "Physical exercise programmes to improve insomnia or poor sleep quality in non-hospitalised elderly people: a systematic review and meta-analysis.",
+     "journal": "PeerJ",
+     "date": "2026-02-16",
+     "tag": "META-ANALYSIS",
+     "first_author": "De Paz-Mont\u00f3n et al.",
+     "doi": "10.7717/peerj.20764",
+     "conclusion": "The findings support the implementation of physical activity programs as cost-effective, safe, and practical interventions to enhance sleep quality in community and healthcare settings."
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (sleep[tiab] OR insomnia[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/26:2026/12/26[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -165,16 +165,6 @@
    ],
    "holistic": [
     {
-     "pmid": "43200275",
-     "title": "Effectiveness of physiotherapy-guided self-management programmes for adult patients with chronic non-specific low back pain in low- and middle-income countries: A systematic review and meta-analysis.",
-     "journal": "J Bodyw Mov Ther",
-     "date": "2026-08-26",
-     "tag": "META-ANALYSIS",
-     "first_author": "Motha et al.",
-     "doi": "10.1016/j.jbmt.2026.08.031",
-     "conclusion": "Physiotherapy-guided SMPs may improve pain and disability in adults with CNLBP, although the evidence is limited. Further high-quality randomised controlled trials in LMICs are needed."
-    },
-    {
      "pmid": "42659890",
      "title": "Randomized controlled trials evaluating exercise interventions for plantar fasciopathy pain: a systematic review and meta-analysis.",
      "journal": "Musculoskelet Sci Pract",
@@ -183,6 +173,16 @@
      "first_author": "Gon\u00e7alves et al.",
      "doi": "10.1016/j.msksp.2026.103644",
      "conclusion": "In conclusion, we found uncertain benefit of exercise interventions for plantar fasciitis pain intensity reduction, especially in short-term exercise protocols (\u22643 months)."
+    },
+    {
+     "pmid": "42215311",
+     "title": "Effects of Physical Exercise on Pain in Patients With Lumbar Disc Herniation: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+     "journal": "Musculoskeletal Care",
+     "date": "2026-06-01",
+     "tag": "META-ANALYSIS",
+     "first_author": "Linhares et al.",
+     "doi": "10.1002/msc.70231",
+     "conclusion": "This meta-analysis concluded that physical exercise improves pain-related outcomes in adult patients. Notably, the forest plot demonstrated a significant mean difference. These findings suggest that physical exercise is associated with a better prognosis in the treatment of lumbar disc herniation."
     },
     {
      "pmid": "41643247",
@@ -295,16 +295,6 @@
    ],
    "holistic": [
     {
-     "pmid": "42117057",
-     "title": "Exercise Training Improves Depression and Anxiety in Patients with COPD: A Dose-Response Meta-Analysis of Randomized Controlled Trials.",
-     "journal": "Int J Chron Obstruct Pulmon Dis",
-     "date": "2026-05-06",
-     "tag": "META-ANALYSIS",
-     "first_author": "Chen et al.",
-     "doi": "10.2147/COPD.S578054",
-     "conclusion": "Exercise training is an effective non-pharmacological intervention for depression and anxiety in COPD patients. Integrating exercise into comprehensive COPD management is recommended, with exploratory evidence suggesting benefit when cumulative durations exceed 1500 minutes. More high-quality, long-term follow-up RCTs are needed to clarify optimal exercise regimens and mechanisms."
-    },
-    {
      "pmid": "41667154",
      "title": "Effect of exercise on depression and anxiety symptoms: systematic umbrella review with meta-meta-analysis.",
      "journal": "Br J Sports Med",
@@ -323,6 +313,16 @@
      "first_author": "Clegg et al.",
      "doi": "10.1002/14651858.CD004366.pub7",
      "conclusion": "Exercise may be moderately more effective than a control intervention for reducing symptoms of depression. Exercise appears to be no more or less effective than psychological or pharmacological treatments, though this conclusion is based on a few small trials. Long-term follow-up was rare. The addition of 35 RCTs (at least 2526 participants) to this update has had very little effect on the estimate of the benefit of "
+    },
+    {
+     "pmid": "40591016",
+     "title": "Exercise effects on symptoms of depression and anxiety vary by patient, clinical, and intervention characteristics in cancer survivors: Results from pooled analyses of individual participant data of 26 RCTs.",
+     "journal": "Support Care Cancer",
+     "date": "2025-07-01",
+     "tag": "META-ANALYSIS",
+     "first_author": "Kenkhuis et al.",
+     "doi": "10.1007/s00520-025-09646-9",
+     "conclusion": "The findings of this study highlight the heterogeneous response to exercise interventions across various patient subgroups. Patients with moderate-to-severe anxiety or depression, those with a low/medium education, and those not living together with a partner may particularly benefit."
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (depression[tiab] OR depressive[tiab] OR mood[ti]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/26:2026/12/26[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -477,16 +477,6 @@
      "conclusion": "The updated EULAR recommendations for PA should guide the development, conduct and evaluation of PA interventions and promotion, including the reduction of SB, in people with IA and OA. These recommendations should be implemented with consideration of individual needs, environmental conditions, and the broader national health care context."
     },
     {
-     "pmid": "42827396",
-     "title": "Effects of Yoga on Rheumatoid Arthritis: A Systematic Review and Meta-Analysis.",
-     "journal": "Int J Rheum Dis",
-     "date": "2026-10-01",
-     "tag": "META-ANALYSIS",
-     "first_author": "Suresh et al.",
-     "doi": "10.1111/1756-185x.70896",
-     "conclusion": "This meta-analysis indicates that yoga significantly improves mental health by reducing stress, anxiety, depression & lowers inflammation through reduced IL-6 levels. However, its effect on physical health and TNF-\u03b1 was not consistent, suggesting more research is needed. Further large-scale studies are needed to validate and standardize its use."
-    },
-    {
      "pmid": "42486497",
      "title": "Exercise for osteoarthritis of the hip.",
      "journal": "Cochrane Database Syst Rev",
@@ -495,6 +485,16 @@
      "first_author": "Hall et al.",
      "doi": "10.1002/14651858.CD007912.pub3",
      "conclusion": "Compared with attention control or placebo, exercise may have little to no effect on pain and may improve physical function slightly. There was no evidence for quality of life or participant-reported treatment success. Exercise may have little to no effect on withdrawals. Evidence regarding adverse events is very uncertain. Compared with no treatment, usual care or limited education, exercise probably improves pain a"
+    },
+    {
+     "pmid": "42332451",
+     "title": "Efficacy of non-pharmacological interventions for knee osteoarthritis in the elderly: A systematic review and meta-analysis.",
+     "journal": "Medicine (Baltimore)",
+     "date": "2026-06-19",
+     "tag": "META-ANALYSIS",
+     "first_author": "Liu et al.",
+     "doi": "10.1097/MD.0000000000048984",
+     "conclusion": "Non-pharmacological interventions effectively relieve pain and improve function in elderly KOA patients. Exercise therapy is the most consistent and reliable intervention."
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (arthritis[tiab] OR osteoarthritis[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/26:2026/12/26[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -732,7 +732,7 @@
    "goal": "focus",
    "background": [],
    "cann_matches": 21,
-   "hol_matches": 414,
+   "hol_matches": 415,
    "cannabinoid": [
     {
      "pmid": "42704497",
@@ -939,16 +939,6 @@
    ],
    "holistic": [
     {
-     "pmid": "43145197",
-     "title": "Sleep disturbances in multiple sclerosis: a systematic review and meta-analysis of pharmacological and non-pharmacological interventions.",
-     "journal": "Neurol Sci",
-     "date": "2026-12-07",
-     "tag": "META-ANALYSIS",
-     "first_author": "Sharma et al.",
-     "doi": "10.1007/s10072-026-09567-3",
-     "conclusion": "Interventions produced a modest average improvement in self-reported sleep quality, but the certainty of evidence is very low and no intervention class was clearly superior. CBT-I, the guideline-recommended first-line treatment for chronic insomnia, requires confirmation in larger MS trials; exercise, complementary, and educational interventions may serve as adjuncts, and pharmacotherapy may be reserved for specific "
-    },
-    {
      "pmid": "41612786",
      "title": "Association between Mediterranean Diet and Development of Multiple Sclerosis: A Systematic Review and Meta-Analysis.",
      "journal": "Brain Behav",
@@ -967,6 +957,16 @@
      "first_author": "Chen et al.",
      "doi": "10.1016/j.ctim.2025.103276",
      "conclusion": "Acupuncture therapies are potential treatment options for MS, and are relatively safe. However, owing to the limitations of this study, these conclusions should be interpreted with caution."
+    },
+    {
+     "pmid": "41135694",
+     "title": "Novel efficacy evidence and mechanistic explorations of motion-style scalp acupuncture in post-stroke muscle spasticity management: Systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Neuroscience",
+     "date": "2025-10-22",
+     "tag": "META-ANALYSIS",
+     "first_author": "Zhong et al.",
+     "doi": "10.1016/j.neuroscience.2025.10.030",
+     "conclusion": "MSSA demonstrates superior efficacy in improving PSS and associated motor dysfunction compared to standard therapies, with a favorable safety profile. Future high-quality RCTs are needed to confirm long-term benefits. The employment of advanced assessments (e.g., fMRI-based functional brain connectivity, muscle ultrasound) illuminates MSSA's antispastic mechanisms across central-peripheral perspectives, furnishing ro"
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (\"multiple sclerosis\"[tiab] OR spasticity[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/26:2026/12/26[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
@@ -1035,16 +1035,6 @@
    ],
    "holistic": [
     {
-     "pmid": "43110772",
-     "title": "Ketogenic diet therapy for autoimmune epilepsy: A systematic review and meta-analysis of predominantly case-based evidence, including an exploratory comparison with infectious encephalitis.",
-     "journal": "Epilepsy Res",
-     "date": "2026-11-26",
-     "tag": "META-ANALYSIS",
-     "first_author": "Chen et al.",
-     "doi": "10.1016/j.eplepsyres.2026.107962",
-     "conclusion": "Published reports describe favorable seizure-related outcomes after KD initiation in selected patients with AE. However, the evidence remains limited because the pooled estimates are derived from heterogeneous, predominantly uncontrolled case reports and small case series, yielding very-low-certainty, hypothesis-generating rather than definitive evidence."
-    },
-    {
      "pmid": "42390279",
      "title": "Systematic review and meta-analysis of lifestyle modification interventions and their impact on seizure reduction and quality of life.",
      "journal": "Epilepsia",
@@ -1053,6 +1043,16 @@
      "first_author": "Spurgeon et al.",
      "doi": "10.1002/epi.70316",
      "conclusion": "Larger, well-designed trials with standardized outcomes are needed to clarify how these interventions can complement epilepsy treatment. This systematic review and meta-analysis serves as a foundation for future research to better define the role of lifestyle interventions in epilepsy care."
+    },
+    {
+     "pmid": "42391224",
+     "title": "Ketogenic diet therapies for the treatment of drug-resistant epilepsy in children and adults: A systematic review.",
+     "journal": "PLoS One",
+     "date": "2026-07-02",
+     "tag": "META-ANALYSIS",
+     "first_author": "Vaccarezza et al.",
+     "doi": "10.1371/journal.pone.0333334",
+     "conclusion": "Adherence to treatment may be slightly lower with KDT in both children and adults/adolescents compared to usual treatment, though results are inconsistent. Regarding quality of life and cognitive and behavioral outcomes, studies are scarce, heterogeneous, and of very low certainty, limiting the ability to draw strong conclusions."
     },
     {
      "pmid": "42097005",
