@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28 00:45 EST",
+ "generated": "2026-12-28 05:45 EST",
  "window": {
   "start": "2026-11-28",
   "end": "2026-12-28",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "ff5084828a07ec80",
+ "fingerprint": "b549750aa9fc2537",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -81,12 +81,14 @@
    "43120678"
   ],
   "anxiety": [
-   "43180026"
+   "43180026",
+   "43244282"
   ],
   "mood": [
    "43180026",
    "43169012",
    "43198421",
+   "43244282",
    "43128283",
    "43130552"
   ],
@@ -110,6 +112,7 @@
   "appetite": [],
   "focus": [
    "43110068",
+   "43244282",
    "43203398",
    "43143165",
    "43135982",
@@ -135,14 +138,14 @@
  "pubmed_counts": {
   "sleep": 18,
   "pain": 31,
-  "anxiety": 38,
-  "mood": 30,
+  "anxiety": 39,
+  "mood": 31,
   "ptsd": 4,
   "arthritis": 3,
   "inflammation": 10,
   "nausea": 7,
   "appetite": 8,
-  "focus": 13,
+  "focus": 14,
   "fibromyalgia": 1,
   "ms": 3,
   "epilepsy": 10,
@@ -152,14 +155,14 @@
  "newest": {
   "sleep": "2026-12-15",
   "pain": "2026-12-21",
-  "anxiety": "2026-12-13",
-  "mood": "2026-12-16",
+  "anxiety": "2026-12-28",
+  "mood": "2026-12-28",
   "ptsd": "2026-11-28",
   "arthritis": "2026-12-18",
   "inflammation": "2026-12-23",
   "nausea": null,
   "appetite": null,
-  "focus": "2026-12-17",
+  "focus": "2026-12-28",
   "fibromyalgia": "2026-12-09",
   "ms": "2026-12-24",
   "epilepsy": "2026-12-04",
@@ -167,6 +170,28 @@
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43244282",
+   "title": "Effectiveness of Group Versus Combined Group and Individual Cognitive-Behavioral Therapy in Reducing Anxiety and Depression Among Cannabis Users.",
+   "journal": "Brain Behav",
+   "date": "2026-12-28",
+   "pubdate": "2027-01-01",
+   "first_author": "Alsulaiman",
+   "doi": "10.1002/brb3.72037",
+   "grade": "obs",
+   "grade_label": "Observational",
+   "plain": {
+    "did": "Researchers looked at data on 35 people (nobody was assigned a treatment).",
+    "found": "Group CBT and combined group and individual CBT appear promising for reducing anxiety and depressive symptoms among cannabis users. Nevertheless, these findings are preliminary because of the small sample size and the difference in treatment dosage between the intervention conditions.",
+    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244282/",
+   "conditions": [
+    "anxiety",
+    "mood",
+    "focus"
+   ]
+  },
   {
    "pmid": "43237360",
    "title": "Cannabis-based product use in multiple sclerosis: a Swiss nationwide, registry-based observational study.",
