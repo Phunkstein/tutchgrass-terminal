@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28 05:45 EST",
+ "generated": "2026-12-28 11:45 EST",
  "window": {
   "start": "2026-11-28",
   "end": "2026-12-28",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "b549750aa9fc2537",
+ "fingerprint": "87fd51eb22f7ab51",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -68,6 +68,7 @@
   ],
   "pain": [
    "43159570",
+   "43244726",
    "43128283",
    "43223819",
    "43197609",
@@ -99,6 +100,7 @@
    "43207504"
   ],
   "inflammation": [
+   "43244726",
    "43159251",
    "43180164",
    "43154077",
@@ -137,12 +139,12 @@
  },
  "pubmed_counts": {
   "sleep": 18,
-  "pain": 31,
+  "pain": 32,
   "anxiety": 39,
   "mood": 31,
   "ptsd": 4,
   "arthritis": 3,
-  "inflammation": 10,
+  "inflammation": 11,
   "nausea": 7,
   "appetite": 8,
   "focus": 14,
@@ -154,12 +156,12 @@
  },
  "newest": {
   "sleep": "2026-12-15",
-  "pain": "2026-12-21",
+  "pain": "2026-12-28",
   "anxiety": "2026-12-28",
   "mood": "2026-12-28",
   "ptsd": "2026-11-28",
   "arthritis": "2026-12-18",
-  "inflammation": "2026-12-23",
+  "inflammation": "2026-12-28",
   "nausea": null,
   "appetite": null,
   "focus": "2026-12-28",
@@ -170,6 +172,27 @@
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43244726",
+   "title": "Antagonism of the antihyperalgesic effects of delta-9-tetrahydrocannabinol by a transient receptor potential vanilloid 1 receptor antagonist in a model of inflammatory pain in rats.",
+   "journal": "Behav Pharmacol",
+   "date": "2026-12-28",
+   "pubdate": "2026-12-24",
+   "first_author": "Morris et al.",
+   "doi": "10.1097/FBP.0000000000000915",
+   "grade": "mice",
+   "grade_label": "Mice / rats only",
+   "plain": {
+    "did": "Experiments in mice or rats; no people were studied.",
+    "found": "However, capsazepine (at a dose of 5.6 mg/kg) did not antagonize the \u03948-THC-induced increases in paw-withdrawal threshold or paw-withdrawal temperature.",
+    "caveat": "Animal results often do not carry over to people."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244726/",
+   "conditions": [
+    "pain",
+    "inflammation"
+   ]
+  },
   {
    "pmid": "43244282",
    "title": "Effectiveness of Group Versus Combined Group and Individual Cognitive-Behavioral Therapy in Reducing Anxiety and Depression Among Cannabis Users.",
