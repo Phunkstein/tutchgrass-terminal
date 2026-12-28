@@ -7,7 +7,7 @@
    "url": "https://search.cannabis.ca.gov/",
    "status": "ok",
    "count": 18,
-   "checked": "2026-12-21 14:52 EST",
+   "checked": "2026-12-28 05:26 EST",
    "list_updated": null
   },
   {
@@ -16,7 +16,7 @@
    "url": "https://masscannabiscontrol.com/open-data/data-catalog/",
    "status": "ok",
    "count": 10,
-   "checked": "2026-12-21 14:52 EST",
+   "checked": "2026-12-28 05:26 EST",
    "list_updated": null
   },
   {
@@ -25,7 +25,7 @@
    "url": "https://med.colorado.gov/licensee-information-and-lookup-tool",
    "status": "ok",
    "count": 7,
-   "checked": "2026-12-21 14:52 EST",
+   "checked": "2026-12-28 05:26 EST",
    "list_updated": null
   },
   {
@@ -34,17 +34,18 @@
    "url": "https://data.oregon.gov/d/q32u-cmam",
    "status": "ok",
    "count": 9,
-   "checked": "2026-12-21 14:52 EST",
+   "checked": "2026-12-28 05:26 EST",
    "list_updated": null
   },
   {
    "id": "or_orelap",
    "name": "Oregon ORELAP cannabis laboratory accreditation list",
    "url": "https://www.oregon.gov/oha/PH/LABORATORYSERVICES/ENVIRONMENTALLABORATORYACCREDITATION/Pages/cannabis.aspx",
-   "status": "ok",
+   "status": "stale",
    "count": 9,
    "checked": "2026-12-21 14:52 EST",
-   "list_updated": "2026-06-04"
+   "list_updated": "2026-06-04",
+   "error": "ORELAP list not parsed"
   },
   {
    "id": "fl_ommu",
@@ -52,7 +53,7 @@
    "url": "https://knowthefactsmmj.com/cmtl/",
    "status": "ok",
    "count": 6,
-   "checked": "2026-12-21 14:52 EST",
+   "checked": "2026-12-28 05:26 EST",
    "list_updated": null
   },
   {
@@ -61,7 +62,7 @@
    "url": "https://www.michigan.gov/cra/verify-a-license-1",
    "status": "ok",
    "count": 18,
-   "checked": "2026-12-21 14:52 EST",
+   "checked": "2026-12-28 05:26 EST",
    "list_updated": null
   },
   {
@@ -70,7 +71,7 @@
    "url": "https://agr.wa.gov/departments/cannabis",
    "status": "ok",
    "count": 4,
-   "checked": "2026-12-21 14:52 EST",
+   "checked": "2026-12-28 05:26 EST",
    "list_updated": "2026-11-22"
   },
   {
@@ -78,8 +79,8 @@
    "name": "A2LA directory (ISO/IEC 17025 scopes mentioning cannabis or hemp)",
    "url": "https://customer.a2la.org/index.cfm?event=directory.index",
    "status": "ok",
-   "count": 266,
-   "checked": "2026-12-21 14:52 EST"
+   "count": 250,
+   "checked": "2026-12-28 05:26 EST"
   }
  ],
  "manual": [
@@ -1545,7 +1546,7 @@
    "license": "010-1002112892C",
    "status": "Active",
    "city": "Multnomah County",
-   "expires": "2026-12-15",
+   "expires": "2027-12-15",
    "panels": null,
    "source": "or_olcc",
    "url": "https://www.oregon.gov/olcc/marijuana/pages/default.aspx",
@@ -1702,51 +1703,6 @@
     "acs laboratory"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=EA5683BE-BD4B-418F-9938-BD66F71F5C3F"
-  },
-  {
-   "name": "ACT Laboratories",
-   "location": "Halfmoon, NY",
-   "country": "United States",
-   "cert": "7425.01",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2028-05-31",
-   "body": "A2LA",
-   "keys": [
-    "act laboratories"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=894B8BA7-E378-40B4-8DA6-32BA541CBBC8"
-  },
-  {
-   "name": "ACT Laboratories",
-   "location": "Davie, FL",
-   "country": "United States",
-   "cert": "7425.05",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2027-06-30",
-   "body": "A2LA",
-   "keys": [
-    "act laboratories"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=431F29D7-24DE-4504-808F-25E795ECA14B"
-  },
-  {
-   "name": "ACT Laboratories",
-   "location": "Harrisburg, PA",
-   "country": "United States",
-   "cert": "7425.07",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2027-08-31",
-   "body": "A2LA",
-   "keys": [
-    "act laboratories"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=4C6EC0D3-26EA-432B-B366-40AB5810AB44"
   },
   {
    "name": "AEMTEK, Inc.",
@@ -1916,21 +1872,6 @@
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=A0CE7FCF-CA49-4E2D-BDAF-01D03E714AC9"
   },
   {
-   "name": "Alamance Foods, Inc.",
-   "location": "Burlington, NC",
-   "country": "United States",
-   "cert": "7384.01",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2027-06-30",
-   "body": "A2LA",
-   "keys": [
-    "alamance foods"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=A5DA0AFE-B58D-42CA-87EF-02358AE654E5"
-  },
-  {
    "name": "Alkemist Labs",
    "location": "Garden Grove, CA",
    "country": "United States",
@@ -1974,21 +1915,6 @@
     "analytical testing center of central new york d b a mcr labs ny"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=1C6B46A6-6525-407C-BE3B-9C9974CBA411"
-  },
-  {
-   "name": "Anatek Labs, Inc.",
-   "location": "Spokane, WA",
-   "country": "United States",
-   "cert": "8000.01",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2028-04-30",
-   "body": "A2LA",
-   "keys": [
-    "anatek labs"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=C6B301F6-43CF-40E4-BA72-EA276F93C4AA"
   },
   {
    "name": "BCN Research Laboratories, Inc.",
@@ -2039,7 +1965,7 @@
    "name": "Bia Diagnostics, LLC",
    "location": "Colchester, VT",
    "country": "United States",
-   "cert": "3594.02",
+   "cert": "3594.01",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -2050,36 +1976,6 @@
     "bia diagnostics"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=E8E523A1-F8E6-4158-B3CE-C8070A357D31"
-  },
-  {
-   "name": "CARGILL MICROBIOLOGY LAB",
-   "location": "Mt. Crawford, VA",
-   "country": "United States",
-   "cert": "6840.04",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2027-12-31",
-   "body": "A2LA",
-   "keys": [
-    "cargill microbiology lab"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=2F1AE2E8-CADA-4690-BD86-7F2117F2AB88"
-  },
-  {
-   "name": "CMCR Reference Laboratory",
-   "location": "La Jolla, CA",
-   "country": "United States",
-   "cert": "7183.01",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2028-01-31",
-   "body": "A2LA",
-   "keys": [
-    "cmcr reference laboratory"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=609A5C77-EAF2-48C2-A00C-139588B3BC0F"
   },
   {
    "name": "CRLPA",
@@ -2172,21 +2068,6 @@
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=70D0B491-F3DA-4346-92D9-4C4FED6C1785"
   },
   {
-   "name": "Ceres Scientific",
-   "location": "Baton Rouge, LA",
-   "country": "United States",
-   "cert": "7016.01",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2027-10-31",
-   "body": "A2LA",
-   "keys": [
-    "ceres scientific"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=DA1E9AF8-BB3D-46EE-AD10-CBC926087F90"
-  },
-  {
    "name": "Certified Laboratories",
    "location": "Melville, NY",
    "country": "United States",
@@ -2264,21 +2145,6 @@
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=931BC70A-B953-4DCE-8996-0DD3F6785542"
   },
   {
-   "name": "Colorado Department of Agriculture",
-   "location": "Broomfield, CO",
-   "country": "United States",
-   "cert": "2851.01",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2027-06-30",
-   "body": "A2LA",
-   "keys": [
-    "colorado department of agriculture"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=702435F4-F0F5-4680-80EE-A3A8A4A790E7"
-  },
-  {
    "name": "Colorado Department of Public Health and Environment",
    "location": "Denver, CO",
    "country": "United States",
@@ -2327,7 +2193,7 @@
    "name": "DEMETER LABORATORY DBA METIS QA LABORATORY",
    "location": "Oklahoma City, OK",
    "country": "United States",
-   "cert": "5306.01",
+   "cert": "5306.04",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -2390,7 +2256,7 @@
    "name": "DHHS/FDA/HFP/OLOAS/ORTS/NYHAFL",
    "location": "Jamaica, NY",
    "country": "United States",
-   "cert": "5807.11",
+   "cert": "5807.12",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -2500,7 +2366,7 @@
    "name": "DHHS/FDA/OII/HFP/OLOAS/ORTS/ATLHAFL",
    "location": "Atlanta, GA",
    "country": "United States",
-   "cert": "5807.02",
+   "cert": "5807.01",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -2531,9 +2397,10 @@
    "name": "Danone North America",
    "location": "Louisville, CO",
    "country": "United States",
-   "cert": "2985.01",
+   "cert": "2985.02",
    "programs": [
-    "ISO/IEC 17025 : Biological"
+    "ISO/IEC 17025 : Biological",
+    "ISO/IEC 17025 : Chemical"
    ],
    "expires": "2028-05-31",
    "body": "A2LA",
@@ -2577,7 +2444,7 @@
    "name": "Deibel Laboratories of Illinois, Inc.",
    "location": "Niles, IL",
    "country": "United States",
-   "cert": "2833.05",
+   "cert": "2833.08",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -2669,7 +2536,7 @@
    "name": "Deibel Laboratories, Inc.",
    "location": "Madison, WI",
    "country": "United States",
-   "cert": "2833.04",
+   "cert": "2833.12",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -2727,21 +2594,6 @@
     "division of consolidated laboratory services dcls"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=6C1CF7BB-66C8-4B61-AE5F-BE230B40C303"
-  },
-  {
-   "name": "Dope Diagnostics, Inc.",
-   "location": "Pearl River, NY",
-   "country": "United States",
-   "cert": "7120.01",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2027-10-31",
-   "body": "A2LA",
-   "keys": [
-    "dope diagnostics"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=56BF5BA8-CCF3-4B11-9865-5D611CB20F78"
   },
   {
    "name": "ELISA Technologies, Inc.",
@@ -2865,13 +2717,27 @@
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=4B22CB8E-16AC-4A17-A259-0BACFA72425C"
   },
   {
+   "name": "Estherville Foods, Inc.",
+   "location": "Estherville, IA",
+   "country": "United States",
+   "cert": "7709.01",
+   "programs": [
+    "ISO/IEC 17025 : Biological"
+   ],
+   "expires": "2028-09-30",
+   "body": "A2LA",
+   "keys": [
+    "estherville foods"
+   ],
+   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=1EEBE44C-9C74-44AA-9528-96A74ABE0327"
+  },
+  {
    "name": "Eurofins Analytical Laboratories, Inc. dba Eurofins Central Analytical Laboratories and dba Eurofins GeneScan",
    "location": "New Orleans, LA",
    "country": "United States",
-   "cert": "2993.01",
+   "cert": "2993.02",
    "programs": [
-    "ISO/IEC 17025 : Biological",
-    "ISO/IEC 17025 : Chemical"
+    "ISO/IEC 17025 : Biological"
    ],
    "expires": "2028-05-31",
    "body": "A2LA",
@@ -3154,7 +3020,7 @@
    "name": "Felling Analytical Services and Technology (F.A.S.T.), LLC",
    "location": "Greenbrier, AR",
    "country": "United States",
-   "cert": "4473.03",
+   "cert": "4473.01",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -3241,21 +3107,6 @@
     "food safety net services"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=B0BD5FFC-D2E6-41B9-BE71-7777A93317C0"
-  },
-  {
-   "name": "Food Safety Net Services",
-   "location": "Dodge City, KS",
-   "country": "United States",
-   "cert": "1698.21",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2028-10-31",
-   "body": "A2LA",
-   "keys": [
-    "food safety net services"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=F243375F-1330-4D6E-A50F-24DDB6349908"
   },
   {
    "name": "Food Safety Net Services",
@@ -3459,7 +3310,7 @@
    "name": "Food Safety Net Services, Wisconsin, LLC.",
    "location": "De Pere, WI",
    "country": "United States",
-   "cert": "1698.25",
+   "cert": "1698.04",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -3475,7 +3326,7 @@
    "name": "Foundation Analytical Laboratory, Inc.",
    "location": "Cherokee, IA",
    "country": "United States",
-   "cert": "4733.01",
+   "cert": "4733.02",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -3591,36 +3442,6 @@
     "george s food safety and quality laboratory"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=3D5CABBC-E613-415E-9C63-6FB71848598C"
-  },
-  {
-   "name": "Givaudan Flavors Corp.",
-   "location": "Cincinnati, OH",
-   "country": "United States",
-   "cert": "7672.01",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2028-04-30",
-   "body": "A2LA",
-   "keys": [
-    "givaudan flavors"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=E17F83E1-E805-41D9-88A9-D842B3935DB2"
-  },
-  {
-   "name": "Glanbia Foods Inc.",
-   "location": "Twin Falls, ID",
-   "country": "United States",
-   "cert": "7577.01",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2028-08-31",
-   "body": "A2LA",
-   "keys": [
-    "glanbia foods"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=BE6B6AFD-5FFA-4341-BC57-AA96E98A87B2"
   },
   {
    "name": "Green Analytics",
@@ -3780,7 +3601,7 @@
    "name": "Harrens Lab Inc.",
    "location": "Hayward, CA",
    "country": "United States",
-   "cert": "4074.01",
+   "cert": "4074.02",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -3800,7 +3621,7 @@
    "programs": [
     "ISO/IEC 17025 : Chemical"
    ],
-   "expires": "2026-12-31",
+   "expires": "2027-01-31",
    "body": "A2LA",
    "keys": [
     "havard industries"
@@ -3854,21 +3675,6 @@
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=FC6107C3-339B-4907-B5A7-8FB71FAB0DAE"
   },
   {
-   "name": "IFF - International Flavors & Fragrances (Health Wright Products)",
-   "location": "Clackamas, OR",
-   "country": "United States",
-   "cert": "7442.01",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2028-12-31",
-   "body": "A2LA",
-   "keys": [
-    "iff international flavors and fragrances health wright products"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=F43DCA13-2EAD-493D-9635-BCF890BC24C7"
-  },
-  {
    "name": "Innovatical Laboratories, LLC",
    "location": "Montclair, CA",
    "country": "United States",
@@ -3887,7 +3693,7 @@
    "name": "Jones Dairy Farm",
    "location": "Fort Atkinson, WI",
    "country": "United States",
-   "cert": "1895.02",
+   "cert": "1895.01",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -3914,6 +3720,21 @@
     "kaycha colorado"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=FB30B427-4C07-4696-81A8-0616023F2C35"
+  },
+  {
+   "name": "Kappa Laboratories",
+   "location": "Miami, FL",
+   "country": "United States",
+   "cert": "3676.01",
+   "programs": [
+    "ISO/IEC 17025 : Biological"
+   ],
+   "expires": "2028-11-30",
+   "body": "A2LA",
+   "keys": [
+    "kappa laboratories"
+   ],
+   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=1659855F-BA22-4647-9293-08EDBBD349EF"
   },
   {
    "name": "Kaytee Products, Inc.",
@@ -3968,27 +3789,12 @@
    "programs": [
     "ISO/IEC 17025 : Chemical"
    ],
-   "expires": "2026-12-31",
+   "expires": "2027-01-31",
    "body": "A2LA",
    "keys": [
     "landau laboratories"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=F0A070B7-6BAE-4AB1-A6AC-7618D2119DC9"
-  },
-  {
-   "name": "Legend Technical Services, Inc.",
-   "location": "St. Paul, MN",
-   "country": "United States",
-   "cert": "2950.01",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2028-02-29",
-   "body": "A2LA",
-   "keys": [
-    "legend technical services"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=21599AA4-BC17-4740-99CD-07E850C3D7B4"
   },
   {
    "name": "Leprino Foods Company",
@@ -4025,7 +3831,7 @@
    "name": "MARYLAND CANNALYTICS, LLC.",
    "location": "WESTMINSTER, MD",
    "country": "United States",
-   "cert": "5470.05",
+   "cert": "5470.01",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -4086,7 +3892,7 @@
    "name": "Medallion Labs",
    "location": "Golden Valley, MN",
    "country": "United States",
-   "cert": "2769.02",
+   "cert": "2769.01",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -4302,7 +4108,7 @@
    "name": "Minnesota Valley Testing Laboratories Inc.",
    "location": "New Ulm, MN",
    "country": "United States",
-   "cert": "2459.01",
+   "cert": "2459.02",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -4378,7 +4184,7 @@
    "name": "Nebraska Department of Agriculture Laboratories",
    "location": "Lincoln, NE",
    "country": "United States",
-   "cert": "3888.01",
+   "cert": "3888.03",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -4419,21 +4225,6 @@
     "new jersey cannalytics us cannalytics nj"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=C5F676E4-5394-4A09-A700-B3B28BF3FEBA"
-  },
-  {
-   "name": "New Mexico State University Food Safety Laboratory",
-   "location": "Las Cruces, NM",
-   "country": "United States",
-   "cert": "7423.01",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2028-01-31",
-   "body": "A2LA",
-   "keys": [
-    "new mexico state university food safety laboratory"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=5E57CB53-021B-4AE3-8188-E2B8746E4727"
   },
   {
    "name": "New York State Department of Agriculture and Markets Food Laboratory Division",
@@ -4592,7 +4383,7 @@
    "name": "Pathogenia Inc",
    "location": "Dorval",
    "country": "Canada",
-   "cert": "4873.03",
+   "cert": "4873.04",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -4603,21 +4394,6 @@
     "pathogenia"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=A9AEDD65-5476-41C0-BBCC-39DD4F8A65A3"
-  },
-  {
-   "name": "Pinnacle Testing & Specialty Labs, LLC.",
-   "location": "Akron, OH",
-   "country": "United States",
-   "cert": "7085.01",
-   "programs": [
-    "ISO/IEC 17025 : Chemical"
-   ],
-   "expires": "2027-08-31",
-   "body": "A2LA",
-   "keys": [
-    "pinnacle testing and specialty labs"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=5C9D2BE2-2DDB-45A4-958B-E0B0E973FDDB"
   },
   {
    "name": "ProQuality Lab, LLC",
@@ -4789,7 +4565,7 @@
    "name": "Safe Food Alliance - A Division of DFA of California",
    "location": "Kingsburg, CA",
    "country": "United States",
-   "cert": "2754.02",
+   "cert": "2754.01",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -5200,6 +4976,21 @@
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=9C4BEC01-29E0-4F87-8793-AA8B4071B88A"
   },
   {
+   "name": "Smithfield Packaged Meats Corporation",
+   "location": "Kinston, NC",
+   "country": "United States",
+   "cert": "3001.02",
+   "programs": [
+    "ISO/IEC 17025 : Biological"
+   ],
+   "expires": "2029-01-31",
+   "body": "A2LA",
+   "keys": [
+    "smithfield packaged meats"
+   ],
+   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=D60EA69A-38F5-43E0-BEE9-B38F37343826"
+  },
+  {
    "name": "South Carolina Department of Agriculture Consumer Protection Division - Laboratory Services",
    "location": "West Columbia, SC",
    "country": "United States",
@@ -5213,21 +5004,6 @@
     "south carolina department of agriculture consumer protection division laboratory services"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=333B9F0E-A5F3-40BC-887A-215EA4F3906D"
-  },
-  {
-   "name": "South Carolina Department of Public Health",
-   "location": "Columbia, SC",
-   "country": "United States",
-   "cert": "4001.01",
-   "programs": [
-    "ISO/IEC 17025 : Biological"
-   ],
-   "expires": "2028-06-30",
-   "body": "A2LA",
-   "keys": [
-    "south carolina department of public health"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=B7222D42-2DBF-4D6F-A3F8-9C30108BE6F1"
   },
   {
    "name": "State of Wisconsin Department of Agriculture, Trade and Consumer Protection Bureau of Laboratory Services",
@@ -5400,7 +5176,7 @@
    "name": "Tyson Food Safety & Research Laboratory also doing business as WBA Analytical Laboratories",
    "location": "Springdale, AR",
    "country": "United States",
-   "cert": "1970.02",
+   "cert": "1970.01",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -5477,7 +5253,7 @@
    "name": "Tyson Foods, Inc",
    "location": "Dakota City, NE",
    "country": "United States",
-   "cert": "476.01",
+   "cert": "476.02",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -5508,7 +5284,7 @@
    "name": "Tyson Foods, Inc.",
    "location": "Amarillo, TX",
    "country": "United States",
-   "cert": "476.07",
+   "cert": "476.06",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -5586,7 +5362,7 @@
    "name": "USDA, FSIS, Midwestern Laboratory",
    "location": "Normandy, MO",
    "country": "United States",
-   "cert": "1898.04",
+   "cert": "1898.05",
    "programs": [
     "ISO/IEC 17025 : Biological",
     "ISO/IEC 17025 : Chemical"
@@ -5735,21 +5511,6 @@
     "wyoming department of agriculture analytical services laboratory"
    ],
    "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=28D9C1F6-D5E0-4215-AC76-379CBC4BCE4B"
-  },
-  {
-   "name": "Wyoming Police Department Forensic Science Unit",
-   "location": "Wyoming, MI",
-   "country": "United States",
-   "cert": "7196.01",
-   "programs": [
-    "ISO/IEC 17025 : Forensic Examination"
-   ],
-   "expires": "2028-01-31",
-   "body": "A2LA",
-   "keys": [
-    "wyoming police department forensic science unit"
-   ],
-   "url": "https://customer.a2la.org/index.cfm?event=directory.detail&labPID=C2633AE9-A179-4498-BB75-B473EAA2373D"
   }
  ],
  "limits": [
@@ -5775,7 +5536,7 @@
    },
    "status": "verified",
    "missing": null,
-   "verified": "2026-12-21"
+   "verified": "2026-12-28"
   },
   {
    "id": "ca_myco",
@@ -5791,7 +5552,7 @@
    },
    "status": "verified",
    "missing": null,
-   "verified": "2026-12-21"
+   "verified": "2026-12-28"
   },
   {
    "id": "ca_micro",
@@ -5803,7 +5564,7 @@
    "text": "Not detected in 1 g: STEC E. coli and Salmonella (all products); pathogenic Aspergillus fumigatus, flavus, niger, terreus (inhalable products).",
    "status": "verified",
    "missing": null,
-   "verified": "2026-12-21"
+   "verified": "2026-12-28"
   },
   {
    "id": "ca_drywt",
@@ -5815,7 +5576,7 @@
    "text": "Dry-weight % = wet-weight % / (1 - moisture % / 100).",
    "status": "verified",
    "missing": null,
-   "verified": "2026-12-21"
+   "verified": "2026-12-28"
   },
   {
    "id": "us_total_thc",
@@ -5830,7 +5591,7 @@
    "text": "Total THC = 0.877 \u00d7 THCA + \u03949-THC; hemp must test at or under 0.3% on a dry-weight basis (after measurement uncertainty).",
    "status": "verified",
    "missing": null,
-   "verified": "2026-12-21"
+   "verified": "2026-12-28"
   },
   {
    "id": "us_dec11",
@@ -5886,7 +5647,7 @@
    "pdf": "https://www.michigan.gov/cra/-/media/Project/Websites/cra/bulletin/5Technical/Sampling_and_Testing-_Technical_Guidance_for_Marijuana_Products_694124_7.pdf?rev=803d359db46747c6af70098aac62b3c8",
    "status": "verified",
    "missing": null,
-   "verified": "2026-12-21"
+   "verified": "2026-12-28"
   },
   {
    "id": "mi_micro",
@@ -5913,7 +5674,7 @@
    "pdf": "https://www.michigan.gov/cra/-/media/Project/Websites/cra/bulletin/5Technical/Sampling_and_Testing-_Technical_Guidance_for_Marijuana_Products_694124_7.pdf?rev=803d359db46747c6af70098aac62b3c8",
    "status": "verified",
    "missing": null,
-   "verified": "2026-12-21"
+   "verified": "2026-12-28"
   }
  ],
  "counts": {
@@ -5927,10 +5688,10 @@
    "OR",
    "WA"
   ],
-  "accredited": 266,
+  "accredited": 250,
   "limits_verified": 8,
   "limits": 8
  },
  "note": "Lists come straight from the regulators and accreditation bodies named in sources. A lab missing here may be licensed in a state we do not read yet.",
- "generated": "2026-12-21 14:53 EST"
+ "generated": "2026-12-28 05:27 EST"
 }
