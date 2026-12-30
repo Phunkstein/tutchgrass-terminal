@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30 11:45 EST",
+ "generated": "2026-12-30 17:45 EST",
  "window": {
   "start": "2026-11-30",
   "end": "2026-12-30",
   "days": 30
  },
  "source": "NCBI PubMed E-utilities (Entrez date)",
- "fingerprint": "c35b0621999d496c",
+ "fingerprint": "d9a4c082c23645e6",
  "grades": {
   "meta": {
    "label": "Meta-analysis / systematic review",
@@ -68,6 +68,7 @@
   ],
   "pain": [
    "43159570",
+   "43257758",
    "43244726",
    "43128283",
    "43223819",
@@ -78,8 +79,7 @@
    "43253887",
    "43176944",
    "43136167",
-   "43137866",
-   "43179622"
+   "43137866"
   ],
   "anxiety": [
    "43180026",
@@ -137,9 +137,9 @@
  },
  "pubmed_counts": {
   "sleep": 17,
-  "pain": 33,
+  "pain": 34,
   "anxiety": 42,
-  "mood": 32,
+  "mood": 34,
   "ptsd": 3,
   "arthritis": 3,
   "inflammation": 11,
@@ -154,7 +154,7 @@
  },
  "newest": {
   "sleep": "2026-12-15",
-  "pain": "2026-12-29",
+  "pain": "2026-12-30",
   "anxiety": "2026-12-29",
   "mood": "2026-12-28",
   "ptsd": null,
@@ -170,6 +170,26 @@
   "ibd": "2026-12-12"
  },
  "papers": [
+  {
+   "pmid": "43257758",
+   "title": "Cannabis and co-occurring substance use among older veteran patients receiving long-term opioid therapy.",
+   "journal": "Aging Ment Health",
+   "date": "2026-12-30",
+   "pubdate": "2026-12-30",
+   "first_author": "Woodhead et al.",
+   "doi": "10.1080/13607863.2026.2745112",
+   "grade": "obs",
+   "grade_label": "Observational",
+   "plain": {
+    "did": "Researchers looked at existing data on people (nobody was assigned a treatment).",
+    "found": "Older patients receiving LTOT who use cannabis are more likely to report using sedatives/benzodiazepines and alcohol which can increase the risk of adverse health consequences. They are also more likely to report using CAM for pain management.",
+    "caveat": "Shows a link, not cause and effect. People who choose cannabis can differ in other ways."
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257758/",
+   "conditions": [
+    "pain"
+   ]
+  },
   {
    "pmid": "43253887",
    "title": "Antiallodynic effects and receptor-selective actions of cannabielsoin and cannabifuran.",
@@ -471,26 +491,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43189664/",
    "conditions": [
     "focus"
-   ]
-  },
-  {
-   "pmid": "43179622",
-   "title": "Cannabidiol modulation of glycine receptors: An emerging mechanism for chronic pain treatment.",
-   "journal": "Mol Pharmacol",
-   "date": "2026-12-13",
-   "pubdate": "2026-11-02",
-   "first_author": "Han et al.",
-   "doi": "10.1016/j.molpha.2026.100161",
-   "grade": "review",
-   "grade_label": "Narrative review",
-   "plain": {
-    "did": "An expert overview of existing research.",
-    "found": "Cannabidiol, a nonpsychoactive phytocannabinoid, has been shown to potentiate GlyR function via positive allosteric modulation. Therefore, the pharmacological targeting of GlyRs by cannabidiol represents an emerging nonopioid therapeutic approach for chronic pain.",
-    "caveat": "An expert overview, not a systematic search. No new data."
-   },
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43179622/",
-   "conditions": [
-    "pain"
    ]
   },
   {
