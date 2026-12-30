@@ -3,7 +3,7 @@
   "start": "2025-06-29",
   "end": "2026-12-29"
  },
- "generated": "2026-12-29 00:45 EST",
+ "generated": "2026-12-29 20:45 EST",
  "source": "NCBI PubMed E-utilities",
  "conditions": {
   "sleep": {
@@ -14,7 +14,7 @@
     "insomnia"
    ],
    "cann_matches": 55,
-   "hol_matches": 344,
+   "hol_matches": 345,
    "cannabinoid": [
     {
      "pmid": "43164537",
@@ -637,6 +637,16 @@
      "conclusion": "Ginger appears to be safe for BC patients; however, its inhibitory effect on CINV remains inconclusive. Due to the limited number of available studies, accurate conclusions regarding the effectiveness of ginger in managing CINV in BC patients cannot be drawn. More rigorously designed, large-sample, high-quality randomized controlled trials are needed to validate the specific effects of ginger in this patient populati"
     },
     {
+     "pmid": "42490841",
+     "title": "Efficacy and safety of acupuncture for chemotherapy-induced nausea and vomiting: a systematic review and meta-analysis of randomized controlled trial.",
+     "journal": "Front Neurol",
+     "date": "2026-07-03",
+     "tag": "META-ANALYSIS",
+     "first_author": "Chen et al.",
+     "doi": "10.3389/fneur.2026.1774507",
+     "conclusion": "This study confirms that acupuncture is effective as an adjunctive therapy for CINV. While future large-scale, rigorously designed RCTs are warranted to further validate these findings, the current evidence provides a robust rationale for its integration into clinical practice."
+    },
+    {
      "pmid": "40862831",
      "title": "High Outcome-Reporting Bias in Randomized-Controlled Trials of Acupuncture for Cancer Chemotherapy-Induced Nausea and Vomiting: A Systematic Review and Meta-Epidemiological Study.",
      "journal": "Curr Oncol",
@@ -645,16 +655,6 @@
      "first_author": "Penati et al.",
      "doi": "10.3390/curroncol32080462",
      "conclusion": "No study reported complete outcomes as planned in the published protocol. Communication about the importance of prospective trial registration, including outcome details, should be enforced to reduce the risk of selective outcome reporting bias in oncology acupuncture studies."
-    },
-    {
-     "pmid": "40731916",
-     "title": "Effectiveness and Safety of Acupuncture for Nausea and Vomiting in Cancer Patients: A Systematic Review and Meta-Analysis.",
-     "journal": "Medicina (Kaunas)",
-     "date": "2025-07-17",
-     "tag": "META-ANALYSIS",
-     "first_author": "Kim et al.",
-     "doi": "10.3390/medicina61071287",
-     "conclusion": "Clinicians can anticipate optimal benefits from at least five days of treatment, particularly using acupoints PC6, ST36, CV12, LI4, LR3, and ST25. Further high-quality studies are needed to establish standardized treatment regimens and explore its comprehensive effects on NV."
     }
    ],
    "cann_query": "(cannabis[tiab] OR cannabinoid*[tiab] OR cannabidiol[tiab] OR THC[tiab] OR tetrahydrocannabinol[tiab] OR marijuana[tiab] OR dronabinol[tiab] OR nabiximols[tiab] OR nabilone[tiab] OR cannabigerol[tiab]) AND (nausea[tiab] OR vomiting[tiab] OR emesis[tiab] OR antiemetic[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) AND 2025/06/29:2026/12/29[dp] AND english[la] NOT (animals[mh] NOT humans[mh])",
