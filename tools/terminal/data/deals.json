@@ -2,30 +2,30 @@
  "schema": "deals/3",
  "test": true,
  "region": "United States (all legal markets)",
- "checked": "2026-12-31 14:01 EST",
- "count": 613,
- "chains": 54,
+ "checked": "2026-12-31 18:46 EST",
+ "count": 611,
+ "chains": 53,
  "states_with_deals": 26,
  "by_state": {
   "AK": 8,
   "AL": 0,
   "AR": 0,
-  "AZ": 41,
+  "AZ": 37,
   "CA": 31,
   "CO": 26,
-  "CT": 8,
+  "CT": 7,
   "DC": 9,
   "DE": 0,
   "FL": 10,
   "GA": 0,
   "HI": 0,
   "IA": 0,
-  "IL": 14,
+  "IL": 16,
   "KY": 0,
   "LA": 0,
   "MA": 25,
   "MD": 15,
-  "ME": 8,
+  "ME": 9,
   "MI": 244,
   "MN": 0,
   "MO": 29,
@@ -63,7 +63,7 @@
   "Catalyst Cannabis Co.": 8,
   "Nirvana Cannabis": 20,
   "The Superior Dispensary": 10,
-  "Sticky Saguaro": 10,
+  "Sticky Saguaro": 6,
   "YiLo": 1,
   "The Artist Tree": 10,
   "From the Earth": 1,
@@ -72,18 +72,17 @@
   "Lightshade": 6,
   "Del Mundo": 10,
   "Simply Pure": 10,
-  "Fine Fettle": 1,
   "Shangri-La": 7,
   "Firehouse DC": 9,
   "Trulieve": 19,
-  "Bud & Rita's": 4,
+  "Bud & Rita's": 6,
   "Altius": 10,
   "Caroline's Cannabis": 10,
   "Temescal Wellness": 2,
   "CommCan": 10,
   "NETA": 3,
   "Jenny's": 6,
-  "Green Truck Farm": 8,
+  "Green Truck Farm": 9,
   "Greenlight": 20,
   "Codes": 10,
   "Proper Cannabis": 9,
@@ -125,7 +124,7 @@
   "Lapeer, MI": 10,
   "Anchorage, AK": 8,
   "Phoenix, AZ": 31,
-  "Chandler, AZ": 10,
+  "Chandler, AZ": 6,
   "El Sobrante, CA": 10,
   "Fresno, CA": 10,
   "Hawthorne, CA": 10,
@@ -143,11 +142,11 @@
   "Federal Heights, CO": 6,
   "Waterbury, CT": 7,
   "Washington, DC": 9,
-  "Chicago, IL": 4,
-  "Niles, IL": 4,
-  "Wadsworth, IL": 4,
-  "Sycamore, IL": 4,
-  "Forsyth, IL": 4,
+  "Chicago, IL": 6,
+  "Niles, IL": 6,
+  "Wadsworth, IL": 6,
+  "Sycamore, IL": 6,
+  "Forsyth, IL": 6,
   "Round Lake Beach, IL": 10,
   "Uxbridge, MA": 10,
   "Hopedale, MA": 10,
@@ -159,9 +158,9 @@
   "Rehoboth, MA": 10,
   "Brookline, MA": 3,
   "Northampton, MA": 3,
-  "North Berwick, ME": 8,
-  "Sanford, ME": 8,
-  "Kittery, ME": 8,
+  "North Berwick, ME": 9,
+  "Sanford, ME": 9,
+  "Kittery, ME": 9,
   "Kansas City, MO": 10,
   "Oxford, MS": 6,
   "Whitefish, MT": 10,
@@ -212,7 +211,7 @@
    "code": "AZ",
    "name": "Arizona",
    "market": "adult-use + medical",
-   "deals": 41,
+   "deals": 37,
    "sources": 5
   },
   {
@@ -240,7 +239,7 @@
    "code": "CT",
    "name": "Connecticut",
    "market": "adult-use + medical",
-   "deals": 8,
+   "deals": 7,
    "sources": 2
   },
   {
@@ -282,7 +281,7 @@
    "code": "IL",
    "name": "Illinois",
    "market": "adult-use + medical",
-   "deals": 14,
+   "deals": 16,
    "sources": 3
   },
   {
@@ -310,7 +309,7 @@
    "code": "ME",
    "name": "Maine",
    "market": "adult-use + medical",
-   "deals": 8,
+   "deals": 9,
    "sources": 2
   },
   {
@@ -532,7 +531,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 15
+   "more": 16
   },
   {
    "state": "MI",
@@ -816,7 +815,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 63
+   "more": 59
   },
   {
    "state": "AZ",
@@ -842,8 +841,7 @@
    "url": "https://stickysaguaro.com/deals/",
    "robots": "allowed",
    "status": "ok",
-   "deals": 10,
-   "more": 10
+   "deals": 6
   },
   {
    "state": "AZ",
@@ -927,8 +925,8 @@
    "name": "Fine Fettle \u2013 Fine Fettle (Connecticut stores)",
    "url": "https://www.finefettle.com/ct-daily-deals/",
    "robots": "allowed",
-   "status": "ok",
-   "deals": 1
+   "status": "error: page is headed \u201cJanuary Deals\u201d, not this month; not used",
+   "deals": 0
   },
   {
    "state": "CT",
@@ -977,7 +975,7 @@
    "url": "https://budandritas.com/specials/",
    "robots": "allowed",
    "status": "ok",
-   "deals": 4
+   "deals": 6
   },
   {
    "state": "IL",
@@ -1026,7 +1024,7 @@
    "name": "Fine Fettle \u2013 Fine Fettle (Massachusetts stores)",
    "url": "https://www.finefettle.com/ma-daily-deals/",
    "robots": "allowed",
-   "status": "ok, but no current deals parsed (none stated, or layout changed)",
+   "status": "error: page is headed \u201cJanuary Deals\u201d, not this month; not used",
    "deals": 0
   },
   {
@@ -1091,7 +1089,7 @@
    "url": "https://greentruckfarm.com/specials/",
    "robots": "allowed",
    "status": "ok",
-   "deals": 8
+   "deals": 9
   },
   {
    "state": "ME",
@@ -1208,7 +1206,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 2
+   "more": 1
   },
   {
    "state": "NV",
@@ -1738,7 +1736,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL VAPES (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -1758,7 +1756,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL PREROLLS (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -1938,7 +1936,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL VAPES (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -1964,6 +1962,86 @@
    "note": "",
    "collected": "2026-12-31",
    "url": "https://www.kingofbudz.com/michigan/ferndale/deals/pro-gro-200mg-live-resin-gummies-bogo",
+   "loc": [
+    1
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
+   "cities": [
+    "Ferndale"
+   ],
+   "state": "MI",
+   "deal": "Pro Gro Disposables - 25% OFF",
+   "valid": "page said \u201c10 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/pro-gro-disposables-25-percent-off",
+   "loc": [
+    1
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
+   "cities": [
+    "Ferndale"
+   ],
+   "state": "MI",
+   "deal": "Hyman - 30% OFF 1g Live Resin Stylus",
+   "valid": "page said \u201c10 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/hyman-30-percent-off-1g-live-resin-stylus",
+   "loc": [
+    1
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
+   "cities": [
+    "Ferndale"
+   ],
+   "state": "MI",
+   "deal": "Heaterz - 20% OFF",
+   "valid": "page said \u201c10 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/heaterz-20-percent-off",
+   "loc": [
+    1
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
+   "cities": [
+    "Ferndale"
+   ],
+   "state": "MI",
+   "deal": "Chill Medicated Topicals ONLY - 40% OFF",
+   "valid": "page said \u201c10 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/chill-medicated-topicals-only-40-percent-off",
    "loc": [
     1
    ],
@@ -2051,86 +2129,6 @@
   },
   {
    "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
-   "deal": "Cannalicious - 2g Disposable - 2 for $34.99 (Buy 2 for $34)",
-   "valid": "page said \u201c10 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/cannalicious-2g-disposable-2-for-3499",
-   "loc": [
-    1
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
-   "deal": "Pro Gro Disposables - 25% OFF",
-   "valid": "page said \u201c10 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/pro-gro-disposables-25-percent-off",
-   "loc": [
-    1
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
-   "deal": "Hyman - 30% OFF 1g Live Resin Stylus",
-   "valid": "page said \u201c10 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/hyman-30-percent-off-1g-live-resin-stylus",
-   "loc": [
-    1
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
-   "deal": "Heaterz - 20% OFF",
-   "valid": "page said \u201c10 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/heaterz-20-percent-off",
-   "loc": [
-    1
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
    "store": "King of Budz Inkster",
    "city": "Inkster",
    "cities": [
@@ -2138,7 +2136,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL VAPES (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2158,7 +2156,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL PREROLLS (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2338,7 +2336,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL VAPES (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2358,7 +2356,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL PREROLLS (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2538,7 +2536,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL VAPES (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -2558,7 +2556,7 @@
    ],
    "state": "MI",
    "deal": "Jeeter - 50% OFF ALL PREROLLS (EXCLUDES D WADE / C MELO DROP)",
-   "valid": "page said \u201c9 Hours Left\u201d when checked",
+   "valid": "page said \u201c4 Hours Left\u201d when checked",
    "until": "",
    "kind": "limited",
    "note": "",
@@ -7271,7 +7269,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "Percent off 22 Like 50% off a brand",
+   "deal": "Percent off 3 Like 50% off a brand",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7311,7 +7309,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "50% Off Timeless",
+   "deal": "50% off Storewide (Excludes Green Dot Labs/Smoking Accessories/Sticky Merch)",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7331,7 +7329,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "50% Off Lunchbox",
+   "deal": "55% off STIIIZY",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7351,87 +7349,7 @@
     "Chandler"
    ],
    "state": "AZ",
-   "deal": "50% Off Leafers",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://stickysaguaro.com/deals/",
-   "loc": [
-    34
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Sticky Saguaro",
-   "store": "Sticky Saguaro",
-   "city": "Chandler",
-   "cities": [
-    "Chandler"
-   ],
-   "state": "AZ",
-   "deal": "50% Off Stiiizy AIO Vapes",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://stickysaguaro.com/deals/",
-   "loc": [
-    34
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Sticky Saguaro",
-   "store": "Sticky Saguaro",
-   "city": "Chandler",
-   "cities": [
-    "Chandler"
-   ],
-   "state": "AZ",
-   "deal": "45% Off Stiiizy 40s Pre-Rolls",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://stickysaguaro.com/deals/",
-   "loc": [
-    34
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Sticky Saguaro",
-   "store": "Sticky Saguaro",
-   "city": "Chandler",
-   "cities": [
-    "Chandler"
-   ],
-   "state": "AZ",
-   "deal": "40% Off Wyld (Excludes Wyld Ones)",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://stickysaguaro.com/deals/",
-   "loc": [
-    34
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Sticky Saguaro",
-   "store": "Sticky Saguaro",
-   "city": "Chandler",
-   "cities": [
-    "Chandler"
-   ],
-   "state": "AZ",
-   "deal": "50% off IO Extracts",
+   "deal": "55% off Leafers",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7894,7 +7812,7 @@
     "San Francisco"
    ],
    "state": "CA",
-   "deal": "2 for $20.99 10 products",
+   "deal": "2 for $20.99 9 products",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7914,7 +7832,7 @@
     "San Francisco"
    ],
    "state": "CA",
-   "deal": "2 for $38.99 12 products",
+   "deal": "2 for $38.99 10 products",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7954,7 +7872,7 @@
     "San Francisco"
    ],
    "state": "CA",
-   "deal": "From 3 for $42.98 16 products",
+   "deal": "From 3 for $42.98 15 products",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -8811,22 +8729,6 @@
    "geo": "store"
   },
   {
-   "chain": "Fine Fettle",
-   "store": "Fine Fettle (Connecticut stores)",
-   "city": "",
-   "cities": [],
-   "state": "CT",
-   "deal": "10% OFF, Every Day",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://www.finefettle.com/ct-daily-deals/",
-   "loc": [],
-   "geo": "statewide"
-  },
-  {
    "chain": "Shangri-La",
    "store": "Shangri-La Waterbury",
    "city": "Waterbury",
@@ -9318,36 +9220,6 @@
     "Forsyth"
    ],
    "state": "IL",
-   "deal": "High Noon Discount \u2013 NGW Concentrates 2.5g+ at 40% Off",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://budandritas.com/specials/",
-   "loc": [
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Bud & Rita's",
-   "store": "Bud & Rita's",
-   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
-   "cities": [
-    "Chicago",
-    "Niles",
-    "Wadsworth",
-    "Sycamore",
-    "Forsyth"
-   ],
-   "state": "IL",
    "deal": "Outlet Pricing \u2013 50% Off Select Items",
    "valid": "",
    "until": "",
@@ -9411,6 +9283,96 @@
    "deal": "Outlet Pricing \u2013 20% Off Select Items",
    "valid": "",
    "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://budandritas.com/specials/",
+   "loc": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Bud & Rita's",
+   "store": "Bud & Rita's",
+   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
+   "cities": [
+    "Chicago",
+    "Niles",
+    "Wadsworth",
+    "Sycamore",
+    "Forsyth"
+   ],
+   "state": "IL",
+   "deal": "Mozey 1g Vapes (Carts & Disposables) 2 for $56",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://budandritas.com/specials/",
+   "loc": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Bud & Rita's",
+   "store": "Bud & Rita's",
+   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
+   "cities": [
+    "Chicago",
+    "Niles",
+    "Wadsworth",
+    "Sycamore",
+    "Forsyth"
+   ],
+   "state": "IL",
+   "deal": "Weekly Sale \u2013 30% Off Storewide!",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://budandritas.com/specials/",
+   "loc": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Bud & Rita's",
+   "store": "Bud & Rita's",
+   "city": "Chicago \u00b7 Niles \u00b7 Wadsworth \u00b7 Sycamore \u00b7 Forsyth",
+   "cities": [
+    "Chicago",
+    "Niles",
+    "Wadsworth",
+    "Sycamore",
+    "Forsyth"
+   ],
+   "state": "IL",
+   "deal": "HOLIDAY RE-UP (12/28 \u2013 1/3) \u2013 BOGO for a penny NGW MACRO Chocolates",
+   "valid": "",
+   "until": "2027-01-03",
    "kind": "limited",
    "note": "",
    "collected": "2026-12-31",
@@ -10463,6 +10425,30 @@
    ],
    "state": "ME",
    "deal": "20% OFF 1ST-TIME CUSTOMERS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://greentruckfarm.com/specials/",
+   "loc": [
+    79,
+    80,
+    81
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Green Truck Farm",
+   "store": "Green Truck Farm",
+   "city": "North Berwick \u00b7 Sanford \u00b7 Kittery",
+   "cities": [
+    "North Berwick",
+    "Sanford",
+    "Kittery"
+   ],
+   "state": "ME",
+   "deal": "Cannabis Specials at Green Truck: Brave Boat Flower: 2 for $50",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -12185,26 +12171,6 @@
     "Las Vegas"
    ],
    "state": "NV",
-   "deal": "2 for $30 Sundae Co. 8th - Locals Only",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2026-12-31",
-   "url": "https://planet13.com/deals",
-   "loc": [
-    120
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "Planet 13",
-   "store": "Planet 13 Las Vegas",
-   "city": "Las Vegas",
-   "cities": [
-    "Las Vegas"
-   ],
-   "state": "NV",
    "deal": "2 for $45 8th's Mix & Match Medizin & Range - Locals Only",
    "valid": "",
    "until": "",
@@ -12366,6 +12332,26 @@
    ],
    "state": "NV",
    "deal": "2 for $30 Beverages",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2026-12-31",
+   "url": "https://planet13.com/deals",
+   "loc": [
+    120
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Planet 13",
+   "store": "Planet 13 Las Vegas",
+   "city": "Las Vegas",
+   "cities": [
+    "Las Vegas"
+   ],
+   "state": "NV",
+   "deal": "2 for $30 Camino Gummies",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -13893,7 +13879,7 @@
     "Norfolk"
    ],
    "state": "VA",
-   "deal": "400mg [10pk] Soft Chew: 20% OFF",
+   "deal": "3.5g Flower: 20% OFF",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -13913,7 +13899,7 @@
     "Norfolk"
    ],
    "state": "VA",
-   "deal": "3.5g Flower: 20% OFF",
+   "deal": "400mg [10pk] Soft Chew: 20% OFF",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -15956,9 +15942,9 @@
   "locations": 148,
   "store_points": 124,
   "city_points": 24,
-  "deals_store": 463,
+  "deals_store": 462,
   "deals_city": 111,
-  "deals_statewide": 39
+  "deals_statewide": 38
  },
  "geo_note": "Store addresses come from each chain's own site and were geocoded with the US Census Bureau geocoder (OpenStreetMap Nominatim as a fallback). 'city' locations are the city centre where the exact store address isn't known. Distances are worked out in your browser; your location stays on your device.",
  "state_note": "Nebraska has a medical law but no operating dispensaries yet, so it is not listed. Georgia (low-THC oil) and Texas (TCUP) are limited medical programs.",
@@ -15969,5 +15955,5 @@
   "note": "Paid placement slot (not live). Sponsored deals will always be labeled and kept separate from, never ranked above, the free list."
  },
  "disclaimer": "21+ only. For adults 21 and older (or registered medical patients). Deals change often and can differ by store: always confirm with the store before you go. Listed from each dispensary's own public page; not an endorsement.",
- "generated": "2026-12-31 14:01 EST"
+ "generated": "2026-12-31 18:46 EST"
 }
