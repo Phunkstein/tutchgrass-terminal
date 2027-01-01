@@ -2,15 +2,15 @@
  "schema": "deals/3",
  "test": true,
  "region": "United States (all legal markets)",
- "checked": "2027-01-01 06:46 EST",
- "count": 617,
+ "checked": "2027-01-01 12:46 EST",
+ "count": 634,
  "chains": 56,
  "states_with_deals": 26,
  "by_state": {
   "AK": 8,
   "AL": 0,
   "AR": 0,
-  "AZ": 20,
+  "AZ": 37,
   "CA": 22,
   "CO": 25,
   "CT": 9,
@@ -62,7 +62,7 @@
   "Wayne Releaf": 10,
   "Flavors Detroit": 1,
   "Catalyst Cannabis Co.": 8,
-  "Nirvana Cannabis": 3,
+  "Nirvana Cannabis": 20,
   "The Superior Dispensary": 10,
   "Sticky Saguaro": 6,
   "YiLo": 1,
@@ -128,7 +128,7 @@
   "Traverse City, MI": 10,
   "Lapeer, MI": 10,
   "Anchorage, AK": 8,
-  "Phoenix, AZ": 14,
+  "Phoenix, AZ": 31,
   "Chandler, AZ": 6,
   "El Sobrante, CA": 10,
   "Fresno, CA": 10,
@@ -217,7 +217,7 @@
    "code": "AZ",
    "name": "Arizona",
    "market": "adult-use + medical",
-   "deals": 20,
+   "deals": 37,
    "sources": 5
   },
   {
@@ -645,7 +645,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 19
+   "more": 17
   },
   {
    "state": "MI",
@@ -654,7 +654,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 51
+   "more": 45
   },
   {
    "state": "MI",
@@ -681,7 +681,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 49
+   "more": 47
   },
   {
    "state": "MI",
@@ -690,7 +690,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 40
+   "more": 47
   },
   {
    "state": "MI",
@@ -699,7 +699,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 45
+   "more": 33
   },
   {
    "state": "MI",
@@ -708,7 +708,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 35
+   "more": 32
   },
   {
    "state": "MI",
@@ -717,7 +717,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 50
+   "more": 33
   },
   {
    "state": "MI",
@@ -726,7 +726,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 44
+   "more": 34
   },
   {
    "state": "MI",
@@ -735,7 +735,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 40
+   "more": 33
   },
   {
    "state": "MI",
@@ -744,7 +744,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 45
+   "more": 38
   },
   {
    "state": "MI",
@@ -753,7 +753,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 33
+   "more": 40
   },
   {
    "state": "MI",
@@ -762,7 +762,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 18
+   "more": 44
   },
   {
    "state": "MI",
@@ -780,7 +780,7 @@
    "robots": "allowed",
    "status": "ok",
    "deals": 10,
-   "more": 52
+   "more": 48
   },
   {
    "state": "MI",
@@ -821,15 +821,17 @@
    "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
    "robots": "allowed",
    "status": "ok",
-   "deals": 3
+   "deals": 10,
+   "more": 77
   },
   {
    "state": "AZ",
    "name": "Nirvana Cannabis \u2013 Nirvana North Phoenix",
    "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
    "robots": "allowed",
-   "status": "error: page is headed \u201cDecember 2026 Daily Deals\u201d, not this month; not used",
-   "deals": 0
+   "status": "ok",
+   "deals": 10,
+   "more": 94
   },
   {
    "state": "AZ",
@@ -2758,6 +2760,86 @@
     "Ferndale"
    ],
    "state": "MI",
+   "deal": "Pro Gro Disposables - 25% OFF",
+   "valid": "page said \u201c9 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/pro-gro-disposables-25-percent-off",
+   "loc": [
+    6
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
+   "cities": [
+    "Ferndale"
+   ],
+   "state": "MI",
+   "deal": "Hyman - 30% OFF 1g Live Resin Stylus",
+   "valid": "page said \u201c9 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/hyman-30-percent-off-1g-live-resin-stylus",
+   "loc": [
+    6
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
+   "cities": [
+    "Ferndale"
+   ],
+   "state": "MI",
+   "deal": "Heaterz - 20% OFF",
+   "valid": "page said \u201c9 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/heaterz-20-percent-off",
+   "loc": [
+    6
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
+   "cities": [
+    "Ferndale"
+   ],
+   "state": "MI",
+   "deal": "Chill Medicated Topicals ONLY - 40% OFF",
+   "valid": "page said \u201c9 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/chill-medicated-topicals-only-40-percent-off",
+   "loc": [
+    6
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Ferndale",
+   "city": "Ferndale",
+   "cities": [
+    "Ferndale"
+   ],
+   "state": "MI",
    "deal": "Zaaz - BOGO (12/28-01/10) (Buy 1, Get 1 Free)",
    "valid": "page said \u201c9 Days Left\u201d when checked",
    "until": "",
@@ -2852,86 +2934,6 @@
   },
   {
    "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
-   "deal": "Pro Gro Disposables - 25% OFF",
-   "valid": "page said \u201c9 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/pro-gro-disposables-25-percent-off",
-   "loc": [
-    6
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
-   "deal": "Hyman - 30% OFF 1g Live Resin Stylus",
-   "valid": "page said \u201c9 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/hyman-30-percent-off-1g-live-resin-stylus",
-   "loc": [
-    6
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
-   "deal": "Heaterz - 20% OFF",
-   "valid": "page said \u201c9 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/heaterz-20-percent-off",
-   "loc": [
-    6
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Ferndale",
-   "city": "Ferndale",
-   "cities": [
-    "Ferndale"
-   ],
-   "state": "MI",
-   "deal": "Chill Medicated Topicals ONLY - 40% OFF",
-   "valid": "page said \u201c9 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/ferndale/deals/chill-medicated-topicals-only-40-percent-off",
-   "loc": [
-    6
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
    "store": "King of Budz Inkster",
    "city": "Inkster",
    "cities": [
@@ -2945,106 +2947,6 @@
    "note": "",
    "collected": "2027-01-01",
    "url": "https://www.kingofbudz.com/michigan/inkster/deals/pro-gro-200mg-live-resin-gummies-bogo",
-   "loc": [
-    7
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Inkster",
-   "city": "Inkster",
-   "cities": [
-    "Inkster"
-   ],
-   "state": "MI",
-   "deal": "Zaaz - BOGO (12/28-01/10) (Buy 1, Get 1 Free)",
-   "valid": "page said \u201c9 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/inkster/deals/zaaz-bogo-1228-0110",
-   "loc": [
-    7
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Inkster",
-   "city": "Inkster",
-   "cities": [
-    "Inkster"
-   ],
-   "state": "MI",
-   "deal": "MKX - 25% OFF",
-   "valid": "page said \u201c2 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/inkster/deals/mkx-25-percent-off",
-   "loc": [
-    7
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Inkster",
-   "city": "Inkster",
-   "cities": [
-    "Inkster"
-   ],
-   "state": "MI",
-   "deal": "Weed Snobs 1.2g Liquid Diamond Infused / 200mg Rosin Gummies - B2G1 (Buy 2, Get 1 Free)",
-   "valid": "page said \u201c9 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/inkster/deals/weed-snobs-12g-liquid-diamond-infused-200mg-rosin-gummies-b2g1",
-   "loc": [
-    7
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Inkster",
-   "city": "Inkster",
-   "cities": [
-    "Inkster"
-   ],
-   "state": "MI",
-   "deal": "Banned 200mg Gummies (4packs) AND Potcorn- BOGO (Buy 1, Get 1 Free)",
-   "valid": "page said \u201c9 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/inkster/deals/banned-200mg-gummies-4packs-and-potcorn-bogo",
-   "loc": [
-    7
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "King of Budz",
-   "store": "King of Budz Inkster",
-   "city": "Inkster",
-   "cities": [
-    "Inkster"
-   ],
-   "state": "MI",
-   "deal": "Cannalicious - 2g Disposable - 2 for $34.99 (Buy 2 for $34)",
-   "valid": "page said \u201c9 Days Left\u201d when checked",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://www.kingofbudz.com/michigan/inkster/deals/cannalicious-2g-disposable-2-for-3499",
    "loc": [
     7
    ],
@@ -3125,6 +3027,106 @@
    "note": "",
    "collected": "2027-01-01",
    "url": "https://www.kingofbudz.com/michigan/inkster/deals/chill-medicated-topicals-only-40-percent-off",
+   "loc": [
+    7
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Inkster",
+   "city": "Inkster",
+   "cities": [
+    "Inkster"
+   ],
+   "state": "MI",
+   "deal": "Zaaz - BOGO (12/28-01/10) (Buy 1, Get 1 Free)",
+   "valid": "page said \u201c9 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/inkster/deals/zaaz-bogo-1228-0110",
+   "loc": [
+    7
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Inkster",
+   "city": "Inkster",
+   "cities": [
+    "Inkster"
+   ],
+   "state": "MI",
+   "deal": "Doob Squad - 20% OFF",
+   "valid": "page said \u201c9 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/inkster/deals/doob-squad-20-percent-off",
+   "loc": [
+    7
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Inkster",
+   "city": "Inkster",
+   "cities": [
+    "Inkster"
+   ],
+   "state": "MI",
+   "deal": "MKX - 25% OFF",
+   "valid": "page said \u201c2 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/inkster/deals/mkx-25-percent-off",
+   "loc": [
+    7
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Inkster",
+   "city": "Inkster",
+   "cities": [
+    "Inkster"
+   ],
+   "state": "MI",
+   "deal": "Weed Snobs 1.2g Liquid Diamond Infused / 200mg Rosin Gummies - B2G1 (Buy 2, Get 1 Free)",
+   "valid": "page said \u201c9 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/inkster/deals/weed-snobs-12g-liquid-diamond-infused-200mg-rosin-gummies-b2g1",
+   "loc": [
+    7
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "King of Budz",
+   "store": "King of Budz Inkster",
+   "city": "Inkster",
+   "cities": [
+    "Inkster"
+   ],
+   "state": "MI",
+   "deal": "Banned 200mg Gummies (4packs) AND Potcorn- BOGO (Buy 1, Get 1 Free)",
+   "valid": "page said \u201c9 Days Left\u201d when checked",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://www.kingofbudz.com/michigan/inkster/deals/banned-200mg-gummies-4packs-and-potcorn-bogo",
    "loc": [
     7
    ],
@@ -3819,49 +3821,28 @@
     "Detroit"
    ],
    "state": "MI",
+   "deal": "30% OFF - POTPOTS 100MG",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-gratiot",
+   "loc": [
+    14,
+    15
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Gratiot",
+   "city": "Detroit",
+   "cities": [
+    "Detroit"
+   ],
+   "state": "MI",
    "deal": "BOGO FREE - MUHA MEDS LIVE RESIN INFUSED PRE-ROLL.6G 5PK",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-gratiot",
-   "loc": [
-    14,
-    15
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Gratiot",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "BOGO FREE - NORTH COAST DONUTS",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-gratiot",
-   "loc": [
-    14,
-    15
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Gratiot",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "BOGO FREE - NORTH COAST PIXIE STICKS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -3966,7 +3947,7 @@
     "Detroit"
    ],
    "state": "MI",
-   "deal": "40% OFF - Swisher",
+   "deal": "40% OFF - GLO DELI",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -3987,7 +3968,28 @@
     "Detroit"
    ],
    "state": "MI",
-   "deal": "40% OFF - Stiiizy",
+   "deal": "40% OFF - Grasshopper Farms",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-gratiot",
+   "loc": [
+    14,
+    15
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Gratiot",
+   "city": "Detroit",
+   "cities": [
+    "Detroit"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - Humblebee",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4028,6 +4030,46 @@
     "Detroit"
    ],
    "state": "MI",
+   "deal": "\u203c\ufe0f15% OFF ALL REGULAR PRICED ITEMS\u203c\ufe0f",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-recreational-cannabis-8-mile",
+   "loc": [
+    14
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank 8 Mile",
+   "city": "Detroit",
+   "cities": [
+    "Detroit"
+   ],
+   "state": "MI",
+   "deal": "25% & 50% OFF SELECT STRAINS ALL DAY EVERY DAY!",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-recreational-cannabis-8-mile",
+   "loc": [
+    14
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank 8 Mile",
+   "city": "Detroit",
+   "cities": [
+    "Detroit"
+   ],
+   "state": "MI",
    "deal": "20% OFF - WIZARD TREES (WEDNESDAYS ONLY)",
    "valid": "",
    "until": "",
@@ -4048,7 +4090,7 @@
     "Detroit"
    ],
    "state": "MI",
-   "deal": "30% OFF - MONOPOLY MELTS HASH HOLES (EXCL. FRACTAL, PRESSURE PACK) (WEDNESDAYS + SATURDAYS ONLY)",
+   "deal": "30% OFF - MONOPOLY MELTS HASH HOLES (EXCL. FRACTAL,PRESSURE PACK) (WEDNESDAYS + SATURDAYS ONLY)",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4108,7 +4150,7 @@
     "Detroit"
    ],
    "state": "MI",
-   "deal": "30% OFF - JEETER 2G VAPES",
+   "deal": "40% OFF - ELEMENT DISPOSABLES",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4128,7 +4170,7 @@
     "Detroit"
    ],
    "state": "MI",
-   "deal": "40% OFF - MONOPOLY MELTS EDIBLES, ROSIN, & VAPES (WEDNESDAYS & SATURDAYS ONLY)",
+   "deal": "50% OFF - ARMADA CANNABIS CO.",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4148,47 +4190,7 @@
     "Detroit"
    ],
    "state": "MI",
-   "deal": "50% OFF - ARMADA CANNABIS CO. (THURSDAYS ONLY)",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-recreational-cannabis-8-mile",
-   "loc": [
-    14
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank 8 Mile",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "50% OFF - BEST DIRTY LEMONADE (THURSDAYS ONLY)",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-recreational-cannabis-8-mile",
-   "loc": [
-    14
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank 8 Mile",
-   "city": "Detroit",
-   "cities": [
-    "Detroit"
-   ],
-   "state": "MI",
-   "deal": "50% OFF - FEEL ENERGY (THURSDAYS ONLY)",
+   "deal": "50% OFF - FEEL ENERGY",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4728,7 +4730,7 @@
     "Lansing"
    ],
    "state": "MI",
-   "deal": "30% OFF - JOINTMAN",
+   "deal": "40% OFF - GRASSHOPPER FARMS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4748,7 +4750,7 @@
     "Lansing"
    ],
    "state": "MI",
-   "deal": "40% OFF - SWISHER",
+   "deal": "40% OFF - HUMBLEBEE",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4768,7 +4770,7 @@
     "Lansing"
    ],
    "state": "MI",
-   "deal": "50% OFF - DOPE DEPARTMENT DISPOSABLES (12.31 - 1.2)",
+   "deal": "40% OFF - MONOPOLY MELTS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4788,7 +4790,7 @@
     "Lansing"
    ],
    "state": "MI",
-   "deal": "50% OFF - MAD PACKS BOOM CHAKA LAKA TARANTULAS",
+   "deal": "40% OFF - PEAK EXTRACTS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4848,7 +4850,7 @@
     "Grand Rapids"
    ],
    "state": "MI",
-   "deal": "30% OFF -MAD PACKS DELI FLOWER",
+   "deal": "30% OFF - MAD PACKS DELI FLOWER",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -4948,6 +4950,26 @@
     "Grand Rapids"
    ],
    "state": "MI",
+   "deal": "40% OFF - HUMBLEBEE",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-grand-rapids",
+   "loc": [
+    18
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Grand Rapids",
+   "city": "Grand Rapids",
+   "cities": [
+    "Grand Rapids"
+   ],
+   "state": "MI",
    "deal": "40% OFF - MONOPOLY MELTS",
    "valid": "",
    "until": "",
@@ -4969,26 +4991,6 @@
    ],
    "state": "MI",
    "deal": "40% OFF - PEAK EXTRACTS",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-grand-rapids",
-   "loc": [
-    18
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Grand Rapids",
-   "city": "Grand Rapids",
-   "cities": [
-    "Grand Rapids"
-   ],
-   "state": "MI",
-   "deal": "40% OFF - STIIIZY 40'S",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5028,7 +5030,7 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "30% OFF - MAD PACKS DELI FLOWER",
+   "deal": "20% OFF - WIZARD TREES (WEDNESDAYS ONLY)",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5048,7 +5050,7 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "40% OFF - APEX SOLVENTLESS",
+   "deal": "30% OFF - MONOPOLY MELTS HASH HOLES (EXCL. FRACTAL,",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5068,7 +5070,7 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "40% OFF - BUBBLEMAN",
+   "deal": "30% OFF - STIIIZY INFUSED FLOWER 7G (SATURDAYS ONLY)",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5088,7 +5090,7 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "40% OFF - EASTSIDE ALCHEMY",
+   "deal": "30% OFF - STIIIZY VAPES (SATURDAYS ONLY)",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5108,7 +5110,7 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "40% OFF - GRASSHOPPER FARMS",
+   "deal": "40% OFF - ELEMENT DISPOSABLES",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5128,7 +5130,7 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "40% OFF - HUMBLEBEE",
+   "deal": "40% OFF - MONOPOLY MELTS EDIBLES, ROSIN & VAPES",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5148,10 +5150,10 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "40% OFF - LIT LABS",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - ARMADA CANNABIS CO.",
    "valid": "",
    "until": "",
-   "kind": "limited",
+   "kind": "everyday",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-kalamazoo-rec",
@@ -5168,10 +5170,10 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "40% OFF - MADE BY A FARMER",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - FEEL ENERGY",
    "valid": "",
    "until": "",
-   "kind": "limited",
+   "kind": "everyday",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-kalamazoo-rec",
@@ -5188,10 +5190,10 @@
     "Kalamazoo"
    ],
    "state": "MI",
-   "deal": "40% OFF - MONOPOLY MELTS",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - HIGHLY CASUAL",
    "valid": "",
    "until": "",
-   "kind": "limited",
+   "kind": "everyday",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-kalamazoo-rec",
@@ -5268,26 +5270,6 @@
     "Ann Arbor"
    ],
    "state": "MI",
-   "deal": "40% OFF - BUBBLEMAN",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-ann-arbor-rec",
-   "loc": [
-    20
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Ann Arbor",
-   "city": "Ann Arbor",
-   "cities": [
-    "Ann Arbor"
-   ],
-   "state": "MI",
    "deal": "40% OFF - EASTSIDE ALCHEMY",
    "valid": "",
    "until": "",
@@ -5348,47 +5330,67 @@
     "Ann Arbor"
    ],
    "state": "MI",
-   "deal": "40% OFF - LIT LABS",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-ann-arbor-rec",
-   "loc": [
-    20
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Ann Arbor",
-   "city": "Ann Arbor",
-   "cities": [
-    "Ann Arbor"
-   ],
-   "state": "MI",
-   "deal": "40% OFF - MADE BY A FARMER",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-ann-arbor-rec",
-   "loc": [
-    20
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Ann Arbor",
-   "city": "Ann Arbor",
-   "cities": [
-    "Ann Arbor"
-   ],
-   "state": "MI",
    "deal": "40% OFF - MONOPOLY MELTS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-ann-arbor-rec",
+   "loc": [
+    20
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Ann Arbor",
+   "city": "Ann Arbor",
+   "cities": [
+    "Ann Arbor"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - PEAK EXTRACTS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-ann-arbor-rec",
+   "loc": [
+    20
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Ann Arbor",
+   "city": "Ann Arbor",
+   "cities": [
+    "Ann Arbor"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - SWISHER",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-ann-arbor-rec",
+   "loc": [
+    20
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Ann Arbor",
+   "city": "Ann Arbor",
+   "cities": [
+    "Ann Arbor"
+   ],
+   "state": "MI",
+   "deal": "50% OFF - ARMADA CANNABIS CO.",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5508,7 +5510,7 @@
     "Ypsilanti"
    ],
    "state": "MI",
-   "deal": "40% OFF - MONOPOLY MELTS EDIBLES, ROSIN & VAPES (WEDNESDAYS + SATURDAYS ONLY)",
+   "deal": "40% OFF - ELEMENT DISPOSABLES",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5528,7 +5530,7 @@
     "Ypsilanti"
    ],
    "state": "MI",
-   "deal": "50% OFF - ARMADA CANNABIS CO. (THURSDAYS ONLY)",
+   "deal": "40% OFF - MONOPOLY MELTS EDIBLES, ROSIN & VAPES",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5548,10 +5550,10 @@
     "Ypsilanti"
    ],
    "state": "MI",
-   "deal": "50% OFF - BEST DIRTY LEMONADE (THURSDAYS ONLY)",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - ARMADA CANNABIS CO.",
    "valid": "",
    "until": "",
-   "kind": "limited",
+   "kind": "everyday",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-ypsilanti",
@@ -5568,10 +5570,10 @@
     "Ypsilanti"
    ],
    "state": "MI",
-   "deal": "50% OFF - FEEL ENERGY (THURSDAYS ONLY)",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - FEEL ENERGY",
    "valid": "",
    "until": "",
-   "kind": "limited",
+   "kind": "everyday",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-ypsilanti",
@@ -5588,10 +5590,10 @@
     "Ypsilanti"
    ],
    "state": "MI",
-   "deal": "50% OFF - HIGHLY CASUAL (THURSDAYS ONLY)",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - HIGHLY CASUAL",
    "valid": "",
    "until": "",
-   "kind": "limited",
+   "kind": "everyday",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-ypsilanti",
@@ -5612,6 +5614,26 @@
    "valid": "",
    "until": "",
    "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-centerline",
+   "loc": [
+    22
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Center Line",
+   "city": "Center Line",
+   "cities": [
+    "Center Line"
+   ],
+   "state": "MI",
+   "deal": "30% OFF - MAD PACKS FLOWER",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-centerline",
@@ -5728,7 +5750,27 @@
     "Center Line"
    ],
    "state": "MI",
-   "deal": "40% OFF - PEAK ETXRACTS COLD CURE ROSIN 1G",
+   "deal": "40% OFF - PEAK ETRACTS COLD CURE ROSIN 1G",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-centerline",
+   "loc": [
+    22
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Center Line",
+   "city": "Center Line",
+   "cities": [
+    "Center Line"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - STIIIZY 40'S",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5749,46 +5791,6 @@
    ],
    "state": "MI",
    "deal": "40% OFF - SWISHER",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-centerline",
-   "loc": [
-    22
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Center Line",
-   "city": "Center Line",
-   "cities": [
-    "Center Line"
-   ],
-   "state": "MI",
-   "deal": "40% OFF - ARMADA CANNABIS CO.",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-centerline",
-   "loc": [
-    22
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Center Line",
-   "city": "Center Line",
-   "cities": [
-    "Center Line"
-   ],
-   "state": "MI",
-   "deal": "50% OFF - HIGHLY CASUAL",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5868,26 +5870,6 @@
     "Garden City"
    ],
    "state": "MI",
-   "deal": "40% OFF -BUBBLEMAN",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-garden-city",
-   "loc": [
-    23
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Garden City",
-   "city": "Garden City",
-   "cities": [
-    "Garden City"
-   ],
-   "state": "MI",
    "deal": "40% OFF -EASTSIDE ALCHEMY",
    "valid": "",
    "until": "",
@@ -5948,7 +5930,7 @@
     "Garden City"
    ],
    "state": "MI",
-   "deal": "40% OFF -LIT LABS",
+   "deal": "40% OFF -MONOPOLY MELTS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -5966,146 +5948,6 @@
    "city": "Garden City",
    "cities": [
     "Garden City"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -MADE BY A FARMER",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-garden-city",
-   "loc": [
-    23
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Garden City",
-   "city": "Garden City",
-   "cities": [
-    "Garden City"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -MONOPOLY MELTS",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-garden-city",
-   "loc": [
-    23
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
-   "cities": [
-    "Saginaw"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -GRASSHOPPER FARMS",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-saginaw",
-   "loc": [
-    24
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
-   "cities": [
-    "Saginaw"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -HUMBLEBEE",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-saginaw",
-   "loc": [
-    24
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
-   "cities": [
-    "Saginaw"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -LIT LABS",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-saginaw",
-   "loc": [
-    24
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
-   "cities": [
-    "Saginaw"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -MADE BY A FARMER",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-saginaw",
-   "loc": [
-    24
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
-   "cities": [
-    "Saginaw"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -MONOPOLY MELTS",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-saginaw",
-   "loc": [
-    24
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
-   "cities": [
-    "Saginaw"
    ],
    "state": "MI",
    "deal": "40% OFF -PEAK EXTRACTS",
@@ -6114,58 +5956,18 @@
    "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "url": "https://shophod.com/stores/house-of-dank-garden-city",
    "loc": [
-    24
+    23
    ],
    "geo": "store"
   },
   {
    "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
+   "store": "House of Dank Garden City",
+   "city": "Garden City",
    "cities": [
-    "Saginaw"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -STIIIZY 40'S",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-saginaw",
-   "loc": [
-    24
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
-   "cities": [
-    "Saginaw"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -STIIIZY VAPES",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-saginaw",
-   "loc": [
-    24
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Saginaw",
-   "city": "Saginaw",
-   "cities": [
-    "Saginaw"
+    "Garden City"
    ],
    "state": "MI",
    "deal": "40% OFF -SWISHER",
@@ -6174,6 +5976,46 @@
    "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-garden-city",
+   "loc": [
+    23
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Garden City",
+   "city": "Garden City",
+   "cities": [
+    "Garden City"
+   ],
+   "state": "MI",
+   "deal": "50% OFF -ARMADA CANNABIS CO.",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-garden-city",
+   "loc": [
+    23
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "20% OFF - WIZARD TREES (WEDNESDAYS ONLY)",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-saginaw",
    "loc": [
     24
@@ -6188,10 +6030,170 @@
     "Saginaw"
    ],
    "state": "MI",
-   "deal": "50% OFF -ARMADA CANNABIS CO.",
+   "deal": "30% OFF - MONOPOLY MELTS HASH HOLES (EXCL. FRACTAL,",
    "valid": "",
    "until": "",
    "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "loc": [
+    24
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "30% OFF - STIIIZY INFUSED FLOWER 7G (SATURDAYS ONLY)",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "loc": [
+    24
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "30% OFF - STIIIZY VAPES (SATURDAYS ONLY)",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "loc": [
+    24
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - ELEMENT DISPOSABLES",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "loc": [
+    24
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - MONOPOLY MELTS EDIBLES, ROSIN & VAPES",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "loc": [
+    24
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - ARMADA CANNABIS CO.",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "loc": [
+    24
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - FEEL ENERGY",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "loc": [
+    24
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - HIGHLY CASUAL",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-saginaw",
+   "loc": [
+    24
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Saginaw",
+   "city": "Saginaw",
+   "cities": [
+    "Saginaw"
+   ],
+   "state": "MI",
+   "deal": "50% OFF - MAD LABS DISPOSABLE 2G (MONDAYS ONLY)",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-saginaw",
@@ -6228,7 +6230,7 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "20% OFF - WIZARD TREES (WEDNESDAYS ONLY)",
+   "deal": "40% OFF -APEX SOLVENTLESS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -6248,7 +6250,7 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "30% OFF - MONOPOLY MELTS HASH HOLES (EXCL. FRACTAL,",
+   "deal": "40% OFF -BUBBLEMAN",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -6268,7 +6270,7 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "30% OFF - STIIIZY INFUSED FLOWER 7G (SATURDAYS ONLY)",
+   "deal": "40% OFF -EASTSIDE ALCHEMY",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -6288,7 +6290,7 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "30% OFF - STIIIZY VAPES (SATURDAYS ONLY)",
+   "deal": "40% OFF -GRASSHOPPER FARMS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -6308,7 +6310,7 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "40% OFF - ELEMENT DISPOSABLES",
+   "deal": "40% OFF -HUMBLEBEE",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -6328,7 +6330,7 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "40% OFF - MONOPOLY MELTS EDIBLES, ROSIN & VAPES",
+   "deal": "40% OFF -MONOPOLY MELTS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -6348,10 +6350,10 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - ARMADA CANNABIS CO.",
+   "deal": "40% OFF -SWISHER",
    "valid": "",
    "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-traverse-city-rec",
@@ -6368,10 +6370,10 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - FEEL ENERGY",
+   "deal": "50% OFF -ARMADA CANNABIS CO.",
    "valid": "",
    "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-traverse-city-rec",
@@ -6388,10 +6390,10 @@
     "Traverse City"
    ],
    "state": "MI",
-   "deal": "(WEDNESDAYS + SATURDAYS ONLY): 50% OFF - HIGHLY CASUAL",
+   "deal": "50% OFF -FEEL ENERGY",
    "valid": "",
    "until": "",
-   "kind": "everyday",
+   "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
    "url": "https://shophod.com/stores/house-of-dank-traverse-city-rec",
@@ -6448,7 +6450,7 @@
     "Lapeer"
    ],
    "state": "MI",
-   "deal": "40% OFF - APEX SOLVENTLESS",
+   "deal": "40% OFF -APEX SOLVENTLESS",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -6548,47 +6550,47 @@
     "Lapeer"
    ],
    "state": "MI",
-   "deal": "40% OFF -LIT LABS",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-lapeer",
-   "loc": [
-    26
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Lapeer",
-   "city": "Lapeer",
-   "cities": [
-    "Lapeer"
-   ],
-   "state": "MI",
-   "deal": "40% OFF -MADE BY A FARMER",
-   "valid": "",
-   "until": "",
-   "kind": "limited",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-lapeer",
-   "loc": [
-    26
-   ],
-   "geo": "store"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank Lapeer",
-   "city": "Lapeer",
-   "cities": [
-    "Lapeer"
-   ],
-   "state": "MI",
    "deal": "40% OFF -MONOPOLY MELTS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-lapeer",
+   "loc": [
+    26
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Lapeer",
+   "city": "Lapeer",
+   "cities": [
+    "Lapeer"
+   ],
+   "state": "MI",
+   "deal": "40% OFF -PEAK EXTRACTS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-lapeer",
+   "loc": [
+    26
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank Lapeer",
+   "city": "Lapeer",
+   "cities": [
+    "Lapeer"
+   ],
+   "state": "MI",
+   "deal": "40% OFF -SWISHER",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -6848,86 +6850,6 @@
     "New Buffalo"
    ],
    "state": "MI",
-   "deal": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE: PROMO: 40% Off",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-new-buffalo",
-   "loc": [
-    28
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank New Buffalo",
-   "city": "New Buffalo",
-   "cities": [
-    "New Buffalo"
-   ],
-   "state": "MI",
-   "deal": "40's 1G Pre-roll and Blunt - Buy 4 get a 1G OG AIO",
-   "valid": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-new-buffalo",
-   "loc": [
-    28
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank New Buffalo",
-   "city": "New Buffalo",
-   "cities": [
-    "New Buffalo"
-   ],
-   "state": "MI",
-   "deal": "40's Multi- Pack Joints and Blunts, and 2G Blunts: Buy 2 get a 1G OG AIO",
-   "valid": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-new-buffalo",
-   "loc": [
-    28
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank New Buffalo",
-   "city": "New Buffalo",
-   "cities": [
-    "New Buffalo"
-   ],
-   "state": "MI",
-   "deal": "MONDAY-THURSDAY | OPEN-12PM | IN-STORE & CURBSIDE: New STIIIZY Customers - Buy any STIIIZY Pod get a Lite or BIIIG Battery (While Supplies Last)",
-   "valid": "",
-   "until": "",
-   "kind": "everyday",
-   "note": "",
-   "collected": "2027-01-01",
-   "url": "https://shophod.com/stores/house-of-dank-new-buffalo",
-   "loc": [
-    28
-   ],
-   "geo": "city"
-  },
-  {
-   "chain": "House of Dank",
-   "store": "House of Dank New Buffalo",
-   "city": "New Buffalo",
-   "cities": [
-    "New Buffalo"
-   ],
-   "state": "MI",
    "deal": "30% OFF - MAD PACKS DELI FLOWER",
    "valid": "",
    "until": "",
@@ -6989,6 +6911,86 @@
    ],
    "state": "MI",
    "deal": "40% OFF - EASTSIDE ALCHEMY",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-new-buffalo",
+   "loc": [
+    28
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank New Buffalo",
+   "city": "New Buffalo",
+   "cities": [
+    "New Buffalo"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - GRASSHOPPER FARMS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-new-buffalo",
+   "loc": [
+    28
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank New Buffalo",
+   "city": "New Buffalo",
+   "cities": [
+    "New Buffalo"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - MONOPOLY MELTS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-new-buffalo",
+   "loc": [
+    28
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank New Buffalo",
+   "city": "New Buffalo",
+   "cities": [
+    "New Buffalo"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - PEAK EXTRACTS",
+   "valid": "",
+   "until": "",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://shophod.com/stores/house-of-dank-new-buffalo",
+   "loc": [
+    28
+   ],
+   "geo": "city"
+  },
+  {
+   "chain": "House of Dank",
+   "store": "House of Dank New Buffalo",
+   "city": "New Buffalo",
+   "cities": [
+    "New Buffalo"
+   ],
+   "state": "MI",
+   "deal": "40% OFF - STIIIZY 40'S",
    "valid": "",
    "until": "",
    "kind": "limited",
@@ -7412,9 +7414,9 @@
     "Phoenix"
    ],
    "state": "AZ",
-   "deal": "1st Visit - 40% Off any Regular Priced Medicated Item (up to 3.5g)",
-   "valid": "",
-   "until": "",
+   "deal": "Storewide up to 50% off + 60% off select skus, Free weed to the first 100 (preroll)",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
    "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
@@ -7434,9 +7436,9 @@
     "Phoenix"
    ],
    "state": "AZ",
-   "deal": "15% Off Military",
-   "valid": "",
-   "until": "",
+   "deal": "60% Off \u2013 Loud Pax & Nirvana 14g bag ($40)",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
    "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
@@ -7456,13 +7458,387 @@
     "Phoenix"
    ],
    "state": "AZ",
-   "deal": "10% Off With Referral",
+   "deal": "60% Off \u2013 Lunchbox 14g Flower ($40)",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana West Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "60% Off \u2013 Jet Life 3.5g ($20)",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana West Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "50% Off \u2013 *NEW* Savvy 7g ($25)",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana West Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "50% Off \u2013 Premium Deli Style Flower",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana West Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "50% Off \u2013 Infused Deli Flower",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana West Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "50% Off \u2013 Lunchbox 3.5g Flower ($15)",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana West Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "50% Off \u2013 Loud pax 3.5g Infused Asteroids",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana West Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "50% Off \u2013 Loud Pax 3.5g Frost Bites",
+   "valid": "Friday, January 1st New Year\u2019s Day! \ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "Storewide up to 50% off + 60% off select skus",
+   "valid": "Friday, January 1st New Year\u2019s Day!\ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "50% Off \u2013 Grow Sciences 3.7g",
+   "valid": "Friday, January 1st New Year\u2019s Day!\ud83c\udf86",
+   "until": "2027-01-01",
+   "kind": "limited",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "$8 Eighths \u2013 Everyday and Stash",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "$15 | 2 for $25 \u2013 Everyday 7g Smalls",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "$10 3.5g | $30 14g| *Select strains, no double discounts",
+   "valid": "Everyday | The Pharm | Stash",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "$15 | 2 for $25 \u2013 14g Goodies Shake Everyday | Shango Trim",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "$25 | 2 for $40 \u2013 14g Select Tier Infused Shake: Loud Pax Infused Shake / Shango Infused Trim",
+   "valid": "Everyday | The Pharm | Stash",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "Everyday | The Pharm | Stash: $25 | 2 for $45 \u2013 Ayah 3.5g",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "Everyday | The Pharm | Stash: $30 2 for $50 \u2013 Ayah 7g Smalls",
+   "valid": "",
+   "until": "",
+   "kind": "everyday",
+   "note": "",
+   "collected": "2027-01-01",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
+   "loc": [
+    35,
+    36,
+    37
+   ],
+   "geo": "store"
+  },
+  {
+   "chain": "Nirvana Cannabis",
+   "store": "Nirvana North Phoenix",
+   "city": "Phoenix",
+   "cities": [
+    "Phoenix"
+   ],
+   "state": "AZ",
+   "deal": "20% Off! Green Dot 3.5g when you buy 4",
    "valid": "",
    "until": "",
    "kind": "limited",
    "note": "",
    "collected": "2027-01-01",
-   "url": "https://nirvanacannabis.com/deals/west-phoenix-az/",
+   "url": "https://nirvanacannabis.com/deals/north-phoenix-az/",
    "loc": [
     35,
     36,
@@ -16046,7 +16422,7 @@
   "locations": 154,
   "store_points": 130,
   "city_points": 24,
-  "deals_store": 467,
+  "deals_store": 484,
   "deals_city": 110,
   "deals_statewide": 40
  },
@@ -16059,5 +16435,5 @@
   "note": "Paid placement slot (not live). Sponsored deals will always be labeled and kept separate from, never ranked above, the free list."
  },
  "disclaimer": "21+ only. For adults 21 and older (or registered medical patients). Deals change often and can differ by store: always confirm with the store before you go. Listed from each dispensary's own public page; not an endorsement.",
- "generated": "2027-01-01 06:46 EST"
+ "generated": "2027-01-01 12:46 EST"
 }
