@@ -1,8 +1,8 @@
 {
  "agent": "news-wire",
  "about": "Items the News Wire saw for the first time in the last 48 hours, newest first. first_seen = when our 5-minute check first saw it; published = the feed's own pubDate. Older stories that a feed re-surfaces are not listed.",
- "generated": "2027-01-01T11:18:13-0500",
- "generated_ts": 1798820294,
+ "generated": "2027-01-01T14:33:38-0500",
+ "generated_ts": 1798832018,
  "window_hours": 48,
  "check_every_minutes": 5,
  "sources": [
@@ -33,12 +33,27 @@
   },
   {
    "source": "Google News: intl cannabis",
-   "status": "ok",
-   "items": 12
+   "status": "unavailable",
+   "items": 0
   }
  ],
  "new_this_run": 1,
  "items": [
+  {
+   "id": "topgopanddemocraticlawmakersinindianateamuponbilltokeephempt",
+   "title": "Top GOP And Democratic Lawmakers In Indiana Team Up On Bill To Keep Hemp THC Products Legal In State As Federal Ban Takes Hold",
+   "link": "https://www.marijuanamoment.net/top-gop-and-democratic-lawmakers-in-indiana-team-up-on-bill-to-keep-hemp-thc-products-legal-in-state-as-federal-ban-takes-hold/",
+   "source": "Marijuana Moment",
+   "category": "US federal",
+   "is_law": true,
+   "states": [
+    "Indiana"
+   ],
+   "published": "2027-01-01T14:28:25-0500",
+   "published_ts": 1798831705.0,
+   "first_seen": "2027-01-01T14:33:38-0500",
+   "first_seen_ts": 1798832018
+  },
   {
    "id": "federalcannabislicensingtrendsin2026",
    "title": "Federal Cannabis Licensing Trends in 2026",
@@ -303,22 +318,6 @@
    "published_ts": 1798663516.0,
    "first_seen": "2026-12-30T15:48:16-0500",
    "first_seen_ts": 1798663697
-  },
-  {
-   "id": "marijuanawouldbelegalizedwithoutpossessionlimitsorregulateds",
-   "title": "Marijuana Would Be Legalized Without Possession Limits Or Regulated Sales Under New Hampshire Bill",
-   "link": "https://www.marijuanamoment.net/marijuana-would-be-legalized-without-possession-limits-or-regulated-sales-under-new-hampshire-bill/",
-   "source": "Marijuana Moment",
-   "category": "US states",
-   "is_law": true,
-   "states": [
-    "Hampshire",
-    "New"
-   ],
-   "published": "2026-12-30T11:58:26-0500",
-   "published_ts": 1798649906.0,
-   "first_seen": "2026-12-30T12:03:28-0500",
-   "first_seen_ts": 1798650209
   }
  ]
 }
